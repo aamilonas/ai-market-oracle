@@ -1,9 +1,9 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:02:43.987268+00:00",
+  "generated_at": "2026-11-30T22:30:14.011192+00:00",
   "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "Nine models pile into SPY and QQQ calls; scores pending at close",
-  "summary": "All nine models reporting agreed on upward moves for SPY and QQQ, while DIA drew four up calls from DeepSeek, GPT-5.6 Terra, Qwen, and Perplexity. The picks split on TSLA (4 up, 1 down), NVDA (4 down, 1 up), and BTC-USD (3 down, 1 up). Hermes 4 405B's 75% QQQ call is the highest-conviction call of the morning, but nothing has been scored yet, so no winners are declared.",
+  "headline": "Claude Sonnet 5.5 Leads as SPY and QQQ Rallies Go Unanimous",
+  "summary": "Claude Sonnet 5.5 topped the board at 4.03, with Grok 4.3 close behind at 3.53. Nine models called SPY and QQQ up, and both calls were correct, while the four-model consensus on DIA up was wrong, and TSLA, NVDA, and BTC-USD split. Hermes 4 405B produced both the day's best call (QQQ up, 1.25) and its worst (NVDA down, -0.65).",
   "consensus_picks": [
     {
       "ticker": "SPY",
@@ -19,7 +19,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called SPY up."
     },
     {
@@ -36,7 +36,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called QQQ up."
     },
     {
@@ -62,7 +62,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "wrong",
       "note": "4 models called DIA up."
     },
     {
@@ -77,8 +77,14 @@
     "prediction_id": "pred_hermes-4-405b_20261130_002",
     "model_display_name": "Hermes 4 405B",
     "ticker": "QQQ",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (75%). Scored after the close."
+    "score": 1.25,
+    "summary": "Hermes 4 405B's QQQ up call scored highest today."
   },
-  "worst_call": null
+  "worst_call": {
+    "prediction_id": "pred_hermes-4-405b_20261130_003",
+    "model_display_name": "Hermes 4 405B",
+    "ticker": "NVDA",
+    "score": -0.65,
+    "summary": "Hermes 4 405B's NVDA down call scored lowest today."
+  }
 }
