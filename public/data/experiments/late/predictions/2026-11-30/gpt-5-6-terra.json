@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-11-30T15:00:35.871525+00:00",
+  "market_context": "U.S. equities opened higher after the S&P 500's best week since April 2025, led by a rebound in AI-linked shares, but the 10:00 ET snapshot shows both SPY and QQQ already well off their morning highs. Nvidia remains a notable laggard ahead of CEO Jensen Huang's congressional appearances, while the Chicago PMI has passed and the Dallas Fed manufacturing survey is due at 10:30 ET; Friday payrolls and the December 8-9 Fed meeting remain the larger macro risks. (apnews.com)",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 729.6,
+      "model_reported_price": 730.85,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "SPY is only modestly above its prior close but has retraced most of the opening push from the $733.47 high to $730.85 by 10:00 ET. After a roughly 6.0% five-day surge and with a 4.95% 10-year yield, late-session profit-taking is more likely than a sustained extension; premarket technical commentary identified the $728.5-$730.5 area as the nearby support/gap-fill zone. ([metatradingclub.com)",
+      "current_price_at_prediction": 730.85,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 652.8,
+      "model_reported_price": 654.93,
+      "timeframe": "end_of_day",
+      "confidence": 0.59,
+      "reasoning": "QQQ opened strongly but has already fallen from $658.30 to $654.93, a reversal after a 7.6% five-day advance. The AI rebound is uneven because Nvidia is lower amid scrutiny of Jensen Huang, and the cited QQQ support zone is $651-$653, which makes a close nearer that area plausible. (apnews.com)",
+      "current_price_at_prediction": 654.93,
+      "prev_close": 650.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261130_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 147.15,
+      "model_reported_price": 148.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "Nvidia is down 1.18% despite the broader tech-led rally and has failed to sustain its early bounce, unlike several other semiconductor names. Reports specifically attribute the relative weakness to Huang's upcoming Capitol Hill interviews and heightened scrutiny, a company-specific overhang likely to persist through the close. (apnews.com)",
+      "current_price_at_prediction": 148.72,
+      "prev_close": 150.49,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261130_004",
+      "ticker": "GOOGL",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 279.9,
+      "model_reported_price": 282.15,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Alphabet's 2.61% opening gain is the largest among the listed megacaps and follows a 6.4% five-day run, leaving it exposed if the early AI rebound continues to fade. With volatility still elevated and rate expectations restrictive, I expect some of the opening gap to be sold rather than extended. (unusual-whales.ghost.io)",
+      "current_price_at_prediction": 282.15,
+      "prev_close": 274.96,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [
+      "https://apnews.com/article/stocks-markets-oil-8957deb2d799308d1aeada9f4f2dd158",
+      "https://www.metatradingclub.com/premarket-brief-nov-30-2026-chip-stocks-nvidia-lags/",
+      "https://unusual-whales.ghost.io/unusual_blog/post/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30/"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 24.8,
+    "prompt_tokens": 26987,
+    "completion_tokens": 1387,
+    "cost_usd": 0.103528,
+    "finished_at": "2026-11-30T15:00:35.871525+00:00",
+    "normalization_issues": []
+  }
+}

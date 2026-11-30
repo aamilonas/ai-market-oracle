@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-11-30T15:00:52.600065+00:00",
+  "market_context": "U.S. equities opened higher on month-end rebalancing and momentum following a strong Thanksgiving week rebound, but pulled back mid-morning after a hotter-than-expected Chicago PMI print of 57.4 kept 10-year Treasury yields elevated at 4.95%. Tech leadership remains mixed as strength in memory semiconductors, Alphabet, and Amazon offsets drag in Nvidia from new export restrictions. Meanwhile, crypto remains under selling pressure following weekend liquidations and high interest rate headwinds.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 732.2,
+      "model_reported_price": 730.85,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "SPY tested morning support near $730.50 after the Chicago PMI beat of 57.4 briefly spurred rate concerns. With the VIX down 2.8% to 23.15 and institutional window dressing supporting broad equities on the final trading day of November, the index is positioned to rebound off its morning lows toward the midpoint of the day's range into the close.",
+      "current_price_at_prediction": 730.85,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 656.8,
+      "model_reported_price": 654.93,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Despite elevated bond yields, tech sentiment is bolstered by strong performances across memory and storage suppliers as well as a 2.6% advance in Alphabet. After digesting an early gap to $658.30 and finding firm buyers near $654.20, Nasdaq-100 constituents should see renewed afternoon dip-buying into month-end rebalancing.",
+      "current_price_at_prediction": 654.93,
+      "prev_close": 650.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261130_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 401.8,
+      "model_reported_price": 405.17,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "Tesla surged to $417.00 shortly after the open to extend its 17% 5-day advance, but encountered heavy institutional selling and swiftly surrendered over $11 of that morning gain. With 10-year yields near 4.95% weighing on high-multiple growth and technical momentum rolling over intraday, the stock is poised to drift back toward $400 support by the closing bell.",
+      "current_price_at_prediction": 405.17,
+      "prev_close": 400.0,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261130_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 58650.0,
+      "model_reported_price": 59009.27,
+      "timeframe": "end_of_day",
+      "confidence": 0.63,
+      "reasoning": "Bitcoin remains pressured following weekend forced liquidations and loan collateral unwinds that triggered sharp declines across digital assets. With Treasury yields hovering near 5.0% curbing speculative risk appetite, BTC-USD is struggling to hold $59000 and looks likely to retest the lower end of its intraday range near $58600 by equity market close.",
+      "current_price_at_prediction": 59009.27,
+      "prev_close": 59959.48,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 43.8,
+    "prompt_tokens": 1678,
+    "completion_tokens": 4587,
+    "cost_usd": 0.07445975,
+    "finished_at": "2026-11-30T15:00:52.600065+00:00",
+    "normalization_issues": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-11-30T15:00:17.723277+00:00",
+  "market_context": "US stocks are extending last week's rebound, which was the S&P 500's best week since April 2025 after a roughly 11.6% drawdown into the Nov 20 low. Futures pointed up, led by AI and chip names, though Nvidia is weak ahead of CEO Huang's congressional testimony this week. The VIX is 23, the 10Y yield is high at 4.95%, and the November jobs report on Friday is the main macro risk before the Dec 8-9 Fed meeting. Today's data is light (Chicago PMI and Dallas Fed).",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 733.0,
+      "model_reported_price": 730.85,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Futures were up 0.3-0.5% and the market is holding gains near the top of the day's range after the best week since April 2025. Month-end flows and positioning are light, since hedge fund exposure is well below peak, and VIX is falling, which favors a modest grind higher. Bullish seasonal and history stats after a Q4 drawdown also help.",
+      "current_price_at_prediction": 730.85,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 658.0,
+      "model_reported_price": 654.93,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "Nasdaq 100 futures led (+0.6-0.9%) as AI and memory chip names bounced back, and QQQ is trading near the high of its range. Short positioning in semiconductors is extreme, which supports more short covering. Nvidia's weakness and the Huang testimony are the main offsets.",
+      "current_price_at_prediction": 654.93,
+      "prev_close": 650.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 58200.0,
+      "model_reported_price": 59009.27,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "BTC is down 1.6% on the day and 2.3% over 5 days, and it hasn't joined the equity rebound. The 10Y yield near 4.95% and a firm dollar (DXY about 104.3) are headwinds for crypto. It is trading near the low of its day range, so momentum is negative.",
+      "current_price_at_prediction": 59009.27,
+      "prev_close": 59959.48,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 9.0,
+    "prompt_tokens": 23314,
+    "completion_tokens": 1003,
+    "cost_usd": 0.066658,
+    "finished_at": "2026-11-30T15:00:17.723277+00:00",
+    "normalization_issues": []
+  }
+}

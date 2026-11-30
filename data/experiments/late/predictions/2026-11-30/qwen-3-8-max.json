@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-30",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-11-30T15:04:03.749465+00:00",
+  "market_context": "U.S. equities opened higher after the S&P 500's best week since April 2025, with tech/AI names rebounding and early breadth strong finance.yahoo.com, oosalpha.com. By 10:00 ET SPY and QQQ had faded from opening highs on light volume while investors waited for Friday's jobs report, and Nvidia remained pressured by CEO Jensen Huang's upcoming congressional questioning finance.yahoo.com, tradepatternlab.com.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 731.45,
+      "model_reported_price": 730.85,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "SPY is still holding above Friday's close after a positive risk-on setup, and early breadth showed 84% advancers, suggesting the pullback toward the day's low may be bought into the close [finance.yahoo.com, oosalpha.com. However, volume is light and the market is waiting for the jobs report, so the expected close is only modestly above the 10:00 ET price oosalpha.com, tradepatternlab.com.",
+      "current_price_at_prediction": 730.85,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261130_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 147.8,
+      "model_reported_price": 148.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nvidia is weaker as newly reinstated CEO Jensen Huang faces congressional questioning over alleged national-security risks, creating headline risk that can offset the broader AI bounce finance.yahoo.com. After a large five-day run and negative premarket action, profit-taking may keep shares below the current level into the close unusualwhales.com.",
+      "current_price_at_prediction": 148.72,
+      "prev_close": 150.49,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261130_003",
+      "ticker": "GOOGL",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 282.7,
+      "model_reported_price": 282.15,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Alphabet has relative strength today while AI-linked and hyperscaler names are described as steadying or higher, supporting a modest positive close unusualwhales.com. The broader market fade limits conviction, so the target is a small gain from the current price finance.yahoo.com.",
+      "current_price_at_prediction": 282.15,
+      "prev_close": 274.96,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-131105513.html",
+      "https://news.openbell.live/news/spy-sp-500-etf-spy-is-trading-03-up-on-renewed-ai-stock-interest-2026-11-30",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://tradepatternlab.com/briefing",
+      "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30",
+      "https://oosalpha.com/en/us-stocks"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 233.0,
+    "prompt_tokens": 5916,
+    "completion_tokens": 9684,
+    "cost_usd": 0.076936,
+    "finished_at": "2026-11-30T15:04:03.749465+00:00",
+    "normalization_issues": []
+  }
+}

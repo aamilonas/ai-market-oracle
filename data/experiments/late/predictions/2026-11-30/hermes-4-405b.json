@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-30",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-11-30T15:00:22.536288+00:00",
+  "market_context": "Markets opened moderately higher following last week's strong gains, with tech stocks showing continued recovery from recent AI-related sell-offs. However, trading remains cautious ahead of Friday's key jobs report, with major indices giving back some early gains by mid-morning.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 732.5,
+      "model_reported_price": 730.85,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "SPY is building on last week's strong momentum and tech sector recovery, with futures indicating further upside potential. The ETF is likely to close near session highs as dip-buying continues, though gains may be capped by pre-jobs report caution.",
+      "current_price_at_prediction": 730.85,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 657.5,
+      "model_reported_price": 654.93,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nasdaq futures are leading gains with tech stocks rebounding from oversold conditions. With AI worries subsiding and multiple tech earnings reports due this week, QQQ should extend morning gains to close near 657.50.",
+      "current_price_at_prediction": 654.93,
+      "prev_close": 650.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261130_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 147.0,
+      "model_reported_price": 148.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Nvidia is underperforming the broader market amid ongoing concerns about CEO Jensen Huang's congressional testimony later this week. The stock is likely to see continued pressure, potentially testing session lows near 147.00 by the close.",
+      "current_price_at_prediction": 148.72,
+      "prev_close": 150.49,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T10:00:05.314859-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261130_004",
+      "ticker": "VIX",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 22.5,
+      "model_reported_price": 23.15,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Volatility is easing as markets stabilize following last week's strong rebound. With no major economic data today and futures indicating further gains, the VIX should continue drifting lower toward 22.50 by the close.",
+      "current_price_at_prediction": 23.13,
+      "price_source": "yfinance_live",
+      "price_fetched_at": "2026-11-30T15:00:22.629156+00:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-131105513.html",
+      "https://news.openbell.live/news/spy-sp-500-etf-spy-is-trading-03-up-on-renewed-ai-stock-interest-2026-11-30",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://tradepatternlab.com/briefing",
+      "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30",
+      "https://oosalpha.com/en/us-stocks"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 13.7,
+    "prompt_tokens": 5013,
+    "completion_tokens": 516,
+    "cost_usd": 0.013561,
+    "finished_at": "2026-11-30T15:00:22.536288+00:00",
+    "normalization_issues": []
+  }
+}
