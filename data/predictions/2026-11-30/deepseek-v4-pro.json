@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-11-30T14:00:43.066685+00:00",
+  "market_context": "U.S. stock futures rose pre-market, with S&P 500 up ~0.4% and Nasdaq 100 up ~0.7%. AI-linked shares steadied after a volatile November, led by memory chip strength, though Nvidia shares slipped ahead of its D.C. conference and CEO testimony. Monday's calendar is light, with manufacturing data, keeping focus on the broader tech recovery and Friday's jobs report.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 733.5,
+      "model_reported_price": 728.32,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Pre-market gains in SPY to $731.34 and broadly positive futures suggest follow-through buying. AI steadiness and chip sector gains provide a constructive backdrop, despite Nvidia's pre-market dip.",
+      "current_price_at_prediction": 728.32,
+      "prev_close": 716.7,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 656.0,
+      "model_reported_price": 650.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "QQQ pre-market was up 0.7% at $655.59, driven by rebounds in AMD, Micron, and other AI-exposed stocks. The Nasdaq-100 is recovering from November losses as AI fears abate.",
+      "current_price_at_prediction": 650.99,
+      "prev_close": 633.93,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261130_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 509.0,
+      "model_reported_price": 507.6,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "DJIA futures were modestly higher pre-market, with the Dow coming off its best week in years. Positive sentiment from tech recovery and memory stock gains supports a mild advance.",
+      "current_price_at_prediction": 507.6,
+      "prev_close": 501.27,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261130_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 412.0,
+      "model_reported_price": 400.0,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "TSLA was up over 3% pre-market at $412.68, extending last week's sharp gains. Investor optimism around AI-exposed growth names and strong momentum should carry into the close.",
+      "current_price_at_prediction": 400.0,
+      "prev_close": 380.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Baidu",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://www.investopedia.com/5-things-to-know-stock-market-november-30-2026-12279377",
+      "https://instinqai.com/markets",
+      "https://asleepace.com/daily-report",
+      "https://www.investing.com/equities/pre-market",
+      "https://www.investing.com/analysis/volatile-stocks-face-fresh-tests-jobs-data-rates-and-ai-earnings-200692513",
+      "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30",
+      "https://www.streetinsider.com/news_quotes.php?id=26516768"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 33.2,
+    "prompt_tokens": 4608,
+    "completion_tokens": 1757,
+    "cost_usd": 0.01386309,
+    "finished_at": "2026-11-30T14:00:43.066685+00:00",
+    "normalization_issues": []
+  }
+}

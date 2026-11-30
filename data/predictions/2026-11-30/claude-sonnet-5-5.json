@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-11-30T14:00:20.075099+00:00",
+  "market_context": "S&P 500 futures are up about 0.4-0.5% and Nasdaq-100 futures are up about 0.75-1%. This follows the S&P's best week since April 2025, and tech is rebounding on AI optimism. Premarket SPY was around $731.9 and QQQ around $655.9. Risks: the Fed is priced for a December hike, the 10-year yield is near 4.93%, Jensen Huang testifies to Congress this week, and Friday's jobs report is the next big data point. Tesla is up on a WSJ report of a SpaceX merger.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 731.5,
+      "model_reported_price": 728.32,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Futures are up about 0.45% and SPY was at $731.87 premarket. Asian and European tech rallied overnight, and Monday follows the best week since April 2025. A high VIX (23.8) and a 4.9% 10-year yield limit how far it can run.",
+      "current_price_at_prediction": 728.32,
+      "prev_close": 716.7,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 655.5,
+      "model_reported_price": 650.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Nasdaq-100 futures are up 0.75-1% and QQQ was at $655.9 premarket. Chip and AI names (memory, TSMC, SK Hynix) are leading as AI worries ease before the Huang testimony.",
+      "current_price_at_prediction": 650.99,
+      "prev_close": 633.93,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 408.0,
+      "model_reported_price": 400.0,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "The WSJ reported Sunday that Tesla and SpaceX are nearing an all-stock merger, and Tesla was up about 3% premarket. Momentum is strong after Friday's +5%, though a gap-fade is possible.",
+      "current_price_at_prediction": 400.0,
+      "prev_close": 380.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261130_004",
+      "ticker": "META",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 633.0,
+      "model_reported_price": 628.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "Meta, Alphabet and Amazon are all indicated higher premarket in the tech rebound. Follow-through is likely, but Friday's +3% already priced in part of it.",
+      "current_price_at_prediction": 628.96,
+      "prev_close": 609.89,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 10.3,
+    "prompt_tokens": 25089,
+    "completion_tokens": 1097,
+    "cost_usd": 0.071148,
+    "finished_at": "2026-11-30T14:00:20.075099+00:00",
+    "normalization_issues": []
+  }
+}

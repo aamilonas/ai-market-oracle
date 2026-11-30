@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-11-30T14:02:39.749276+00:00",
+  "market_context": "US equity futures are higher Monday after Friday's strong rebound, with SPY premarket around $731 and QQQ up about 0.7% as AI/chip names stabilize unusualwhales.com, finance.yahoo.com. However, VIX remains elevated and the session is described as two-sided, while Fed-hike pricing and Nvidia's Washington scrutiny create fade risk asleepace.com, unusualwhales.com.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 730.8,
+      "model_reported_price": 728.32,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "S&P futures are up 0.5% and SPY premarket was around $731.34, +0.4% versus Friday's $728.32 close [unusualwhales.com, finance.yahoo.com. But the daily report warns of a possible fade with VIX near 23.8 and a one-day implied move of about $11, so I expect only a partial hold of the gains asleepace.com.",
+      "current_price_at_prediction": 728.32,
+      "prev_close": 716.7,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 654.0,
+      "model_reported_price": 650.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "Nasdaq-100 futures rose 1% and QQQ premarket was up 0.7% as Micron, AMD and other AI-linked names rebounded finance.yahoo.com, unusualwhales.com. Nvidia's premarket weakness and congressional scrutiny should cap the rally, pointing to a modest positive close investing.com, unusualwhales.com.",
+      "current_price_at_prediction": 650.99,
+      "prev_close": 633.93,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261130_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 508.25,
+      "model_reported_price": 507.6,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "Dow futures were up only 0.2% and DIA premarket showed a small +0.2% gain, indicating a positive but restrained session finance.yahoo.com, unusualwhales.com. The Monday calendar is light, with the Chicago Business Barometer due late in the day, so the index should stay near premarket levels morningstar.com.",
+      "current_price_at_prediction": 507.6,
+      "prev_close": 501.27,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261130_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 148.2,
+      "model_reported_price": 150.49,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "NVDA premarket was down 2.4% to about $146.87 even as broader tech steadied, and CEO Jensen Huang faces congressional questioning this week investing.com, finance.yahoo.com. Developer-conference news could limit selling, but the political risk makes a down close more likely than an up one unusualwhales.com.",
+      "current_price_at_prediction": 150.49,
+      "prev_close": 149.3,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://asleepace.com/daily-report",
+      "https://instinqai.com/markets",
+      "https://www.morningstar.com/news/dow-jones/202611302193/north-american-morning-briefing-stocks-set-for-gains-extending-fridays-rebound-2",
+      "https://www.investing.com/equities/pre-market",
+      "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30",
+      "https://www.streetinsider.com/news_quotes.php?id=26516768",
+      "https://askmelon.com/beta/premarket-research"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 147.3,
+    "prompt_tokens": 5732,
+    "completion_tokens": 6817,
+    "cost_usd": 0.059366,
+    "finished_at": "2026-11-30T14:02:39.749276+00:00",
+    "normalization_issues": []
+  }
+}

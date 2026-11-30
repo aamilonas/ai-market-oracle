@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-11-27T22:30:09.785957+00:00",
+  "updated_at": "2026-11-30T14:02:39.763892+00:00",
   "arms": {
     "premarket": {
       "balance": 24117.89,
@@ -121,6 +121,30 @@
           "pnl": -232.0,
           "pnl_pct": -0.95,
           "balance_after": 24117.89
+        },
+        {
+          "date": "2026-11-30",
+          "ticker": "TSLA",
+          "signal_ticker": "TSLA",
+          "direction": "up",
+          "models": [
+            "Kimi K3.1 Pro",
+            "Claude Sonnet 5.5",
+            "Grok 4.3",
+            "DeepSeek V4 Pro"
+          ],
+          "model_count": 4,
+          "confidence": 0.6,
+          "picked_at": "2026-11-30T09:02:39-05:00",
+          "entry_price": null,
+          "entry_rule": "open",
+          "entry_at": null,
+          "exit_price": null,
+          "status": "OPEN",
+          "shares": null,
+          "pnl": null,
+          "pnl_pct": null,
+          "balance_after": null
         }
       ],
       "skipped": []

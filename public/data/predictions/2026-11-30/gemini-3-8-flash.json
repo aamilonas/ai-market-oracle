@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-11-30T14:00:45.433594+00:00",
+  "market_context": "Global equities carried positive momentum into Monday morning as Asian and European indices posted solid gains following last week's sharp rebound on Wall Street. U.S. index futures are pointing to an open roughly 0.3% to 0.5% higher, supported by renewed dip-buying across mega-cap tech and semiconductor equities. With the VIX easing back down toward 23 and Treasury yields steady, market conditions favor a sustained risk-on extension into the month-end close.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261130_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 731.8,
+      "model_reported_price": 728.32,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "S&P 500 futures are trading up roughly 0.5% in pre-market action as global equity markets build on last week's holiday recovery. Easing volatility with the VIX dropping toward 23 provides favorable backdrop for month-end portfolio rebalancing. Broad participation across cyclicals and tech should help SPY advance toward 731.80 into the close.",
+      "current_price_at_prediction": 728.32,
+      "prev_close": 716.7,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261130_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 654.5,
+      "model_reported_price": 650.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Pre-market trading indicates active dip-buying in large-cap tech, with pre-market prints already testing above the 653 level. Momentum from Friday's strong 2.7% surge is continuing as global tech shares rally in Asia and Europe. Sustained buying across key constituents should drive QQQ up to roughly 654.50 by 4:00 PM ET.",
+      "current_price_at_prediction": 650.99,
+      "prev_close": 633.93,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261130_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 60150.0,
+      "model_reported_price": 59092.11,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "Bitcoin is recovering alongside global risk assets on Monday morning, with spot action already testing the $60000 threshold. The return of positive market sentiment following last week's heavy selling is tempering recent outflow pressures. Stabilizing macro cues should keep BTC supported above key psychological support through the U.S. cash session.",
+      "current_price_at_prediction": 59092.11,
+      "prev_close": 59959.48,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261130_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 152.2,
+      "model_reported_price": 150.49,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Semiconductor equities received an overnight boost from strong performances across Asian chip supply chains, including Korea and Taiwan. Investors are stepping back into leading AI hardware names following a volatile consolidation. Holding firm above the $150 support line should enable NVDA to test 152.20 by the closing bell.",
+      "current_price_at_prediction": 150.49,
+      "prev_close": 149.3,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-11-30T09:00:06.663611-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxoYyUGQ7sLEDnVIWFxQVZYkdeZ-GvKH-6Hr3vSZQQ5QYi9HCvGefgCzDPy4YQCM_H7D5OXXO7Ruf_ECAknQ6Tuh1FSHFIkbmMVUoxmP6kS0iC9uzo8zeZZ2jwajHQvlwzv-qPA-U_Yc3WEj_zFEWkcxzO-SV__npt6ODCvFrrDNpDwVLCj02x",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfb0fTgNfi5LWMwVgkdkg9USlOo4cvDhwvN2mYy9Bvv5Gce0ReiYLoAc2QdqZcgrO1rsm07nLggTTiz0mdvg2bxCndX70VCAvB62iy5rFm95ApHhtXCj-li01ZTIy42cXhXU-lV9ByFP2swciw7O4W8b3UTz7TOVQI6LfLhITV7U_Y_geC4anolwelOO0D4G_0uAZ274OT-4Wfpa-SANAWWXYM64YukDAg-e3S3iuIhXX5V6Wr-Q==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqZnNiuhqqmHJAxR6NxyUtTFsuTmRSpPvaWU0grXuK1gfmQz57SXEEO9fUSRpOIJljMPQsRIqTcxdCPhZ9cDWn5u17rsmCekVQQ_t42NgUDTv56Ncas68KWqckEpiSV7u_3z_Bbx8jePl6KFqYlaRL2PQB7j3TFtbjNidUPdbHkticaXk-",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxOLVJpPT1GcPRxQs4e_kyJGQ9bh_MGyl0A8jzScYObGJQ4dDxIIOB6MqRKrEqkpDZjxtPhNv2tWWrXIYb_was9uzkdeeM2wV2vfUY1Kzvr26S_pZ3F_uG0482CZ5sa-ZPKGUgvKZie-7ofORvgTHGDgIjy94LYnde66LP_ZvRa4nBIikkP6Wac3XzSLfVy8wXjToJ0RBo",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd6c9LpGIC6PC80biQri88DgPaZ3gJnmNua_aWcEN1oZwFtOJ5NAUpUtPBvE9ozJ3QyWXi-kqMd2UyxNJzfmiGz2YAKlVohSBwgZmEff5M2ChHSBOftF4lbCt89OkR_YgBaYBKlJ629_gm"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 35.5,
+    "prompt_tokens": 1358,
+    "completion_tokens": 2399,
+    "cost_usd": 0.03801475,
+    "finished_at": "2026-11-30T14:00:45.433594+00:00",
+    "normalization_issues": []
+  }
+}

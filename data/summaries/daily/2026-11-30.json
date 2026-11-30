@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T14:02:43.987268+00:00",
+  "narrator": "anthropic/claude-haiku-5.5",
+  "headline": "Nine models pile into SPY and QQQ calls; scores pending at close",
+  "summary": "All nine models reporting agreed on upward moves for SPY and QQQ, while DIA drew four up calls from DeepSeek, GPT-5.6 Terra, Qwen, and Perplexity. The picks split on TSLA (4 up, 1 down), NVDA (4 down, 1 up), and BTC-USD (3 down, 1 up). Hermes 4 405B's 75% QQQ call is the highest-conviction call of the morning, but nothing has been scored yet, so no winners are declared.",
+  "consensus_picks": [
+    {
+      "ticker": "SPY",
+      "models_agreeing": [
+        "Claude Sonnet 5.5",
+        "DeepSeek V4 Pro",
+        "Gemini 3.8 Flash",
+        "GPT-5.6 Terra",
+        "Grok 4.3",
+        "Hermes 4 405B",
+        "Kimi K3.1 Pro",
+        "Qwen 3.8 Max",
+        "Perplexity Sonar Pro"
+      ],
+      "agreed_direction": "up",
+      "outcome": "pending",
+      "note": "9 models called SPY up."
+    },
+    {
+      "ticker": "QQQ",
+      "models_agreeing": [
+        "Claude Sonnet 5.5",
+        "DeepSeek V4 Pro",
+        "Gemini 3.8 Flash",
+        "GPT-5.6 Terra",
+        "Grok 4.3",
+        "Hermes 4 405B",
+        "Kimi K3.1 Pro",
+        "Qwen 3.8 Max",
+        "Perplexity Sonar Pro"
+      ],
+      "agreed_direction": "up",
+      "outcome": "pending",
+      "note": "9 models called QQQ up."
+    },
+    {
+      "ticker": "TSLA",
+      "models_agreeing": [],
+      "agreed_direction": "disagree",
+      "outcome": "split",
+      "note": "4 up, 1 down across 5 models."
+    },
+    {
+      "ticker": "NVDA",
+      "models_agreeing": [],
+      "agreed_direction": "disagree",
+      "outcome": "split",
+      "note": "4 down, 1 up across 5 models."
+    },
+    {
+      "ticker": "DIA",
+      "models_agreeing": [
+        "DeepSeek V4 Pro",
+        "GPT-5.6 Terra",
+        "Qwen 3.8 Max",
+        "Perplexity Sonar Pro"
+      ],
+      "agreed_direction": "up",
+      "outcome": "pending",
+      "note": "4 models called DIA up."
+    },
+    {
+      "ticker": "BTC-USD",
+      "models_agreeing": [],
+      "agreed_direction": "disagree",
+      "outcome": "split",
+      "note": "3 down, 1 up across 4 models."
+    }
+  ],
+  "best_call": {
+    "prediction_id": "pred_hermes-4-405b_20261130_002",
+    "model_display_name": "Hermes 4 405B",
+    "ticker": "QQQ",
+    "score": null,
+    "summary": "Highest-conviction call of the morning (75%). Scored after the close."
+  },
+  "worst_call": null
+}
