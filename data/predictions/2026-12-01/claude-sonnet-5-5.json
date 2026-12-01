@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-01",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-01T14:00:17.955594+00:00",
+  "market_context": "US futures are higher pre-market as AI and chip stocks extend a rebound after a rough November. Nasdaq-100 futures are up about 0.9-1.1% and S&P futures about 0.6%. The 10-year yield is near 5% and traders price roughly 95% odds of a 25bp Fed hike next week. Today's data are ISM manufacturing and JOLTS at 10:00 ET. Jensen Huang's closed-door House meeting is also today, ahead of Thursday's public testimony, and Marvell and MongoDB report earnings.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 736.0,
+      "model_reported_price": 732.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "S&P futures are up about 0.6% and SPY traded near $735 pre-market, above the $732.92 baseline. Dip-buying in AI stocks is continuing. Rate-hike odds and the 5% 10-year yield are the main risk.",
+      "current_price_at_prediction": 732.92,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261201_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 662.0,
+      "model_reported_price": 658.15,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Nasdaq-100 futures are up about 0.9-1.1% as chip and AI names rebound, and QQQ was around $661 pre-market. The Nasdaq is still more than 11% below its October high, so there is room for more dip-buying.",
+      "current_price_at_prediction": 658.15,
+      "prev_close": 650.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261201_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 156.5,
+      "model_reported_price": 152.55,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "NVDA is up about 3-4% pre-market (about $156.7) ahead of Huang's closed-door House meeting. The stock is volatile on headline risk, and a hostile hearing leak could reverse the gain, so confidence is moderate.",
+      "current_price_at_prediction": 152.55,
+      "prev_close": 150.49,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 10.2,
+    "prompt_tokens": 23773,
+    "completion_tokens": 1009,
+    "cost_usd": 0.067636,
+    "finished_at": "2026-12-01T14:00:17.955594+00:00",
+    "normalization_issues": []
+  }
+}

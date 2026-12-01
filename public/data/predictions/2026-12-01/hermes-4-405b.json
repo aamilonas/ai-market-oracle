@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-01",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-01T14:00:21.037923+00:00",
+  "market_context": "Markets are positioned for a tech-led advance following strong semiconductor performance and cooler Eurozone inflation data. SPY and QQQ show pre-market gains extending yesterday's rally, supported by Nvidia's momentum ahead of congressional testimony and positive chip sector sentiment.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 740.0,
+      "model_reported_price": 732.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.78,
+      "reasoning": "SPY is building on yesterday's 0.63% gain with pre-market strength, supported by semiconductor leadership and positive sentiment from cooler Eurozone inflation. The index is likely to extend gains toward the $740 level as tech momentum continues through the session.",
+      "current_price_at_prediction": 732.92,
+      "prev_close": 728.32,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261201_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 670.0,
+      "model_reported_price": 658.15,
+      "timeframe": "end_of_day",
+      "confidence": 0.82,
+      "reasoning": "Nasdaq futures indicate strong follow-through from yesterday's 1.10% gain, with semiconductor stocks leading the advance. Nvidia's pre-market surge and positive chip sector sentiment should propel QQQ toward $670 resistance.",
+      "current_price_at_prediction": 658.15,
+      "prev_close": 650.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261201_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 157.5,
+      "model_reported_price": 152.55,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Nvidia is extending yesterday's 1.37% gain with strong pre-market momentum ahead of CEO Jensen Huang's congressional testimony. Positive sentiment from new product announcements and sector leadership should drive shares toward $157.50.",
+      "current_price_at_prediction": 152.55,
+      "prev_close": 150.49,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261201_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 510.0,
+      "model_reported_price": 507.43,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "The Dow is likely to see modest gains as broad market sentiment improves, though its advance may lag tech-heavy indices. A break above yesterday's flat close could see DIA test $510 resistance.",
+      "current_price_at_prediction": 507.43,
+      "prev_close": 507.6,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T09:00:05.213969-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://www.benzinga.com/quote/SPY",
+      "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+      "https://asleepace.com/daily-report",
+      "https://finance.yahoo.com/quotes/SMH,QQQ,SPY,SOXX,DIA,IJR,IWM,FGXXX/",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-1-2026",
+      "https://www.tipranks.com/news/wall-street-awaits-key-factory-data-and-jolts-job-openings-as-december-trading-begins-heres-what-to-expect"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 13.2,
+    "prompt_tokens": 4615,
+    "completion_tokens": 511,
+    "cost_usd": 0.013148,
+    "finished_at": "2026-12-01T14:00:21.037923+00:00",
+    "normalization_issues": []
+  }
+}
