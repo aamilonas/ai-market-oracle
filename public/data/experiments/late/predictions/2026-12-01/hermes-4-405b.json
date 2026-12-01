@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-01T15:02:11.855861+00:00",
+  "market_context": "Market is currently showing mixed signals with tech leading slightly, but overall consolidation is expected heading into the afternoon session.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 600.0,
+      "model_reported_price": 598.0,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Strong support found at the 597.50 level with increasing volume on the buy side, pointing to a late-day rally towards the 600 psychological resistance.",
+      "current_price_at_prediction": 737.96,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://tradytics.com/markets?snapshot=1",
+      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+higher+as+AI+stocks+continue+to+recover/27419324.html",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-132829623.html",
+      "https://finance.yahoo.com/quotes/QQQ,SOXX,DJD,SMH,SOXQ,DIA,SPY,ILCV,SPYM/",
+      "https://previct.ai/terminal",
+      "https://www.investing.com/analysis/us-ism-and-jolts-to-test-the-stock-market-recovery-200692618",
+      "https://www.streetinsider.com/news_quotes.php?id=25322367",
+      "https://tradytics.com/markets"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 123.3,
+    "prompt_tokens": 5164,
+    "completion_tokens": 7,
+    "cost_usd": 0.007,
+    "finished_at": "2026-12-01T15:02:11.855861+00:00",
+    "normalization_issues": []
+  }
+}

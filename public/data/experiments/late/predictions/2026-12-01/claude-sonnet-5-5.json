@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-01",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-01T15:00:15.158326+00:00",
+  "market_context": "US stocks are rebounding for a third day after the Nasdaq's worst November since 2008. Nvidia is leading on GTC news and a report that Trump floated a US government stake. Headwinds are the 10Y yield at about 5.0%, a Fed hike expected December 9, Brent above $90, and ISM and JOLTS data due today. Futures gains have faded somewhat since the early session, and Jensen Huang faces a closed-door congressional hearing today.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 739.5,
+      "model_reported_price": 737.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "The rebound has momentum, with the S&P back above its 200-day moving average near 7356 and VIX falling to about 20.5. Rising yields near 5% and fading early gains limit the upside, so I expect only a modest further advance.",
+      "current_price_at_prediction": 737.96,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261201_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 157.5,
+      "model_reported_price": 159.46,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "NVDA is already up about 4.5%, against pre-market gains of about 5%, so the move is partly priced in. The report of a government stake is unconfirmed, and the Huang congressional hearing on China chip diversion could trigger some profit-taking into the close.",
+      "current_price_at_prediction": 159.46,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261201_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 61500.0,
+      "model_reported_price": 60979.06,
+      "timeframe": "end_of_day",
+      "confidence": 0.5,
+      "reasoning": "Bitcoin is up about 2.4% alongside equities in a risk-on tape, and the dollar has eased from its 20-month highs. Yields near 5% and the Fed hike risk cap the upside, so this is close to a coin flip.",
+      "current_price_at_prediction": 60979.06,
+      "prev_close": 59535.66,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 8.2,
+    "prompt_tokens": 25412,
+    "completion_tokens": 906,
+    "cost_usd": 0.069884,
+    "finished_at": "2026-12-01T15:00:15.158326+00:00",
+    "normalization_issues": []
+  }
+}

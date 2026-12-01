@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-01",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-01T15:05:02.407329+00:00",
+  "market_context": "US futures and the open were higher on Dec 1 as investors bought the dip in AI and chip names after a rough November, with Nvidia rising ahead of Jensen Huang's testimony finance.yahoo.com, streetinsider.com. At 10:00 ET SPY and QQQ are already near intraday highs, while ISM and JOLTS data can test the durability of the recovery investing.com. One market brief warns that much of the chip-led move is already reflected, making gap-fade risk the nearer asymmetry into the close previct.ai.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 737.3,
+      "model_reported_price": 737.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "SPY has already risen 0.69% from the prior close and sits near the top of its intraday range after the AI-led gap [tradytics.com. The same setup is described as a firm open that may give back part of the gain, with ISM and JOLTS releases as potential catalysts previct.ai, investing.com.",
+      "current_price_at_prediction": 737.96,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261201_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.7,
+      "model_reported_price": 665.89,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "QQQ is up 1.18% and trading near its intraday high after chip-led strength, leaving it vulnerable to profit taking tradytics.com. The market brief specifically flags gap-fade risk as the nearer asymmetry once the premarket AI move is fully priced previct.ai.",
+      "current_price_at_prediction": 665.89,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261201_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 158.9,
+      "model_reported_price": 159.46,
+      "timeframe": "end_of_day",
+      "confidence": 0.52,
+      "reasoning": "NVDA is already up about 4.5% as traders front-run Jensen Huang's Washington appearance, but closed-door testimony creates headline risk after a large intraday move finance.yahoo.com. If QQQ fades into the close, NVDA can give back part of its gain while still holding above the prior close previct.ai.",
+      "current_price_at_prediction": 159.46,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://tradytics.com/markets?snapshot=1",
+      "https://finance.yahoo.com/quote/SPY/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+      "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+higher+as+AI+stocks+continue+to+recover/27419324.html",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-132829623.html",
+      "https://finance.yahoo.com/quotes/QQQ,SOXX,DJD,SMH,SOXQ,DIA,SPY,ILCV,SPYM/",
+      "https://previct.ai/terminal",
+      "https://www.investing.com/analysis/us-ism-and-jolts-to-test-the-stock-market-recovery-200692618",
+      "https://www.streetinsider.com/news_quotes.php?id=25322367",
+      "https://tradytics.com/markets"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 293.5,
+    "prompt_tokens": 6005,
+    "completion_tokens": 11590,
+    "cost_usd": 0.08855,
+    "finished_at": "2026-12-01T15:05:02.407329+00:00",
+    "normalization_issues": []
+  }
+}

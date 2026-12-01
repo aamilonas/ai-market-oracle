@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-01T15:00:56.851125+00:00",
+  "market_context": "U.S. equities opened higher on Tuesday driven by an AI-led rebound, with Nvidia rallying on SpaceX and Cerebras collaboration headlines, while QQQ gained over 1%. However, underlying market breadth remains tepid with the 10-year Treasury yield holding at 5.00%, key mega-caps Apple and Microsoft trading lower, and macro caution prevailing around incoming ISM manufacturing and JOLTS labor data.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 735.5,
+      "model_reported_price": 737.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "SPY is hovering near its morning high of $738.60, but market breadth is narrow with small caps (IWM +0.07%) and the Dow (+0.22%) lagging significantly. With the 10-year Treasury yield anchored at 5.00% and macro sensitivity high ahead of the December FOMC meeting, broad market indices are poised to retrace early gains. A modest fade toward the $735.50 area is expected by the closing bell.",
+      "current_price_at_prediction": 737.96,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261201_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 662.8,
+      "model_reported_price": 665.89,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "QQQ surged to test the $666.66 high on early semiconductor momentum, but performance across the 'Magnificent Seven' is diverging sharply, with Apple down 1.04% and Microsoft down 1.13%. High 5.00% benchmark yields and congressional committee interviews for Jensen Huang should limit further expansion of morning tech multiples. Midday momentum should moderate, pulling QQQ back toward $662.80.",
+      "current_price_at_prediction": 665.89,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261201_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 157.0,
+      "model_reported_price": 159.46,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Nvidia rallied over 4.5% to an intraday high of $159.98 following announcements of an orbital computing system with SpaceX and a partnership with Cerebras. However, the stock faces stiff technical and psychological resistance at the $160.00 round number, and transcribed congressional testimony by CEO Jensen Huang on Capitol Hill regarding China and security matters introduces headline risk. Normal morning-spike fade and profit-taking are likely to bring the share price back toward $157.00 by 4:00 PM.",
+      "current_price_at_prediction": 159.46,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261201_004",
+      "ticker": "AMZN",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 254.5,
+      "model_reported_price": 257.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Amazon announced a sizable $13 billion offering of convertible notes due 2030 prior to the market open. While the stock rebounded from an early low of $251.15, institutional convertible arbitrage strategies routinely involve continuous delta-hedging short sales throughout the pricing session. This structural selling pressure should cap further recovery attempts and drift the stock down toward $254.50 into the close.",
+      "current_price_at_prediction": 257.05,
+      "prev_close": 258.74,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiKuLJ2UGPX0x6KE-Tp20WbhAIafNGjVOj-YQX_3biwtJJDNhas7oR5UDVpqq8lPAwxX7UO5dXZggPq4EDtxis6mrE5XxnySciasFFB6Zz11dxPUx3qlgd-l_c6XcW2jZ3E-P63AK6iyzNUfTaHRKTPcc4IeuEk7Z-lKBHr4HAozOJjrUOPg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxb_KMVSgvZQ7Jw8aZuzyqZGftGDxWuP9m783vmr-JnQBn2fPDgpyL-_gr58dyEbcFdzT7ZtylX2sj9YBLJx1zqVOmyLNLV2GQvekkbvIw-uXcYTCPxkNV6ZsyCeJkvtDZT7uS2XEQ0gnCDlD40jgSqDzPsyAYGyPfQix-pVeQidOUn67iZlPLitehtGyrTp6kQe0blACe030h1vczfNOsjxFYIEQuCwx4K7oSF6tXTSiXOWDxLPpPvyU18-824lXQ5Q==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_D_ywEPRUktyt9yehQaWeMpu4gtCvPpy_2WTm5jRYfRwwHh_STyrNIwHo7KNJlmvADDAnuoYRJ1U_A1CgOTdRBcvPbohLRSWoQAkXYNLf-I9g8KKaAEx3j2K2pDVA7X8dSmZBg5sVQguqYhqUjVzHSFuWI2303JaOAp6cg_xxQEoXW8TtudqcOfRjcqKTnkI3_nXp6ttQRSDVtm9s-A8="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 49.9,
+    "prompt_tokens": 1674,
+    "completion_tokens": 5368,
+    "cost_usd": 0.1053855,
+    "finished_at": "2026-12-01T15:00:56.851125+00:00",
+    "normalization_issues": []
+  }
+}

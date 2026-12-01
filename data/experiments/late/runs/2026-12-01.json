@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-01",
+  "prompted_at_et": "Tuesday 2026-12-01 10:00 AM",
+  "models": {
+    "claude-sonnet-5-5": {
+      "ok": true,
+      "predictions": 3,
+      "web_search": "native",
+      "citations": 0,
+      "cost_usd": 0.069884,
+      "latency_seconds": 8.2
+    },
+    "deepseek-v4-pro": {
+      "ok": true,
+      "predictions": 4,
+      "web_search": "exa",
+      "citations": 10,
+      "cost_usd": 0.01835981145,
+      "latency_seconds": 56.2
+    },
+    "gemini-3-8-flash": {
+      "ok": true,
+      "predictions": 4,
+      "web_search": "native",
+      "citations": 3,
+      "cost_usd": 0.1053855,
+      "latency_seconds": 49.9
+    },
+    "gpt-5-6-terra": {
+      "ok": true,
+      "predictions": 4,
+      "web_search": "native",
+      "citations": 0,
+      "cost_usd": 0.08112,
+      "latency_seconds": 26.7
+    },
+    "grok-4-3": {
+      "ok": true,
+      "predictions": 4,
+      "web_search": "native",
+      "citations": 15,
+      "cost_usd": 0.05394475,
+      "latency_seconds": 25.4
+    },
+    "hermes-4-405b": {
+      "ok": true,
+      "predictions": 1,
+      "web_search": "exa",
+      "citations": 10,
+      "cost_usd": 0.007,
+      "latency_seconds": 123.3
+    },
+    "kimi-k3-1-pro": {
+      "ok": true,
+      "predictions": 4,
+      "web_search": "exa",
+      "citations": 10,
+      "cost_usd": 0.0791746,
+      "latency_seconds": 217.3
+    },
+    "qwen-3-8-max": {
+      "ok": true,
+      "predictions": 3,
+      "web_search": "exa",
+      "citations": 10,
+      "cost_usd": 0.08855,
+      "latency_seconds": 293.5
+    },
+    "sonar-pro": {
+      "ok": true,
+      "predictions": 5,
+      "web_search": "built_in",
+      "citations": 15,
+      "cost_usd": 0.01966,
+      "latency_seconds": 13.1
+    }
+  },
+  "market_snapshot": {
+    "fetched_at": "2026-12-01T10:00:04.124994-05:00",
+    "session": "open",
+    "trading_day": "2026-12-01",
+    "quotes": {
+      "SPY": {
+        "last": 737.96,
+        "prev_close": 732.92,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 0.69,
+        "open": 735.52,
+        "high": 738.6,
+        "low": 734.42,
+        "pct_5d": 2.17
+      },
+      "QQQ": {
+        "last": 665.89,
+        "prev_close": 658.15,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 1.18,
+        "open": 661.37,
+        "high": 666.66,
+        "low": 659.5,
+        "pct_5d": 2.28
+      },
+      "DIA": {
+        "last": 508.57,
+        "prev_close": 507.43,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 0.22,
+        "open": 508.34,
+        "high": 509.36,
+        "low": 507.36,
+        "pct_5d": 2.58
+      },
+      "IWM": {
+        "last": 273.78,
+        "prev_close": 273.6,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 0.07,
+        "open": 274.19,
+        "high": 274.95,
+        "low": 273.6,
+        "pct_5d": 3.03
+      },
+      "AAPL": {
+        "last": 350.32,
+        "prev_close": 354.0,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": -1.04,
+        "open": 350.93,
+        "high": 351.72,
+        "low": 348.45,
+        "pct_5d": 0.36
+      },
+      "MSFT": {
+        "last": 481.68,
+        "prev_close": 487.2,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": -1.13,
+        "open": 484.42,
+        "high": 484.8,
+        "low": 479.0,
+        "pct_5d": -2.2
+      },
+      "NVDA": {
+        "last": 159.46,
+        "prev_close": 152.55,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 4.53,
+        "open": 157.1,
+        "high": 159.98,
+        "low": 155.83,
+        "pct_5d": -3.39
+      },
+      "TSLA": {
+        "last": 418.18,
+        "prev_close": 413.73,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 1.08,
+        "open": 417.69,
+        "high": 421.07,
+        "low": 413.13,
+        "pct_5d": 8.49
+      },
+      "AMZN": {
+        "last": 257.05,
+        "prev_close": 258.74,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": -0.65,
+        "open": 254.15,
+        "high": 257.64,
+        "low": 251.15,
+        "pct_5d": 0.65
+      },
+      "GOOGL": {
+        "last": 299.34,
+        "prev_close": 295.16,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 1.42,
+        "open": 295.05,
+        "high": 299.8,
+        "low": 294.55,
+        "pct_5d": 6.11
+      },
+      "META": {
+        "last": 645.91,
+        "prev_close": 633.47,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 1.96,
+        "open": 633.85,
+        "high": 647.48,
+        "low": 631.79,
+        "pct_5d": 8.08
+      },
+      "^VIX": {
+        "last": 20.49,
+        "prev_close": 21.96,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": -6.69,
+        "open": 21.37,
+        "high": 21.41,
+        "low": 20.28,
+        "pct_5d": -22.27
+      },
+      "^TNX": {
+        "last": 5.0,
+        "prev_close": 4.92,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 1.63,
+        "open": 5.0,
+        "high": 5.01,
+        "low": 4.99,
+        "pct_5d": 1.67
+      },
+      "BTC-USD": {
+        "last": 60979.06,
+        "prev_close": 59535.66,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 2.42,
+        "open": 59542.01,
+        "high": 61414.05,
+        "low": 59228.43,
+        "pct_5d": 0.8
+      },
+      "ETH-USD": {
+        "last": 1706.84,
+        "prev_close": 1663.07,
+        "is_intraday": true,
+        "as_of_date": "2026-12-01",
+        "pct_today": 2.63,
+        "open": 1663.25,
+        "high": 1718.0,
+        "low": 1653.06,
+        "pct_5d": 1.13
+      }
+    }
+  },
+  "market_context": "=== MARKET DATA (Yahoo Finance live snapshot, 10:00 ET — market OPEN) ===\n\nThe first price on each line is the LIVE intraday price at the moment of this\nsnapshot, NOT a previous close. The previous close is given separately so you can\nsee how far today has already moved. Any gap or news-driven drop earlier today is\nALREADY reflected in the live price — do not subtract it again.\n\nINDICES / ETFs:\n  SPY: $737.96  |  prev close $732.92  |  +0.69% today  |  day range $734.42-$738.60  |  5-day +2.2%\n  QQQ: $665.89  |  prev close $658.15  |  +1.18% today  |  day range $659.50-$666.66  |  5-day +2.3%\n  DIA: $508.57  |  prev close $507.43  |  +0.22% today  |  day range $507.36-$509.36  |  5-day +2.6%\n  IWM: $273.78  |  prev close $273.60  |  +0.07% today  |  day range $273.60-$274.95  |  5-day +3.0%\n\nKEY STOCKS:\n  AAPL: $350.32  |  prev close $354.00  |  -1.04% today  |  day range $348.45-$351.72  |  5-day +0.4%\n  MSFT: $481.68  |  prev close $487.20  |  -1.13% today  |  day range $479.00-$484.80  |  5-day -2.2%\n  NVDA: $159.46  |  prev close $152.55  |  +4.53% today  |  day range $155.83-$159.98  |  5-day -3.4%\n  TSLA: $418.18  |  prev close $413.73  |  +1.08% today  |  day range $413.13-$421.07  |  5-day +8.5%\n  AMZN: $257.05  |  prev close $258.74  |  -0.65% today  |  day range $251.15-$257.64  |  5-day +0.7%\n  GOOGL: $299.34  |  prev close $295.16  |  +1.42% today  |  day range $294.55-$299.80  |  5-day +6.1%\n  META: $645.91  |  prev close $633.47  |  +1.96% today  |  day range $631.79-$647.48  |  5-day +8.1%\n\nCRYPTO (24h market):\n  BTC-USD: $60,979.06  |  prev close $59,535.66  |  +2.42% today  |  day range $59,228.43-$61,414.05  |  5-day +0.8%\n  ETH-USD: $1,706.84  |  prev close $1,663.07  |  +2.63% today  |  day range $1,653.06-$1,718.00  |  5-day +1.1%\n\nMARKET INDICATORS:\n  VIX: 20.49  (-6.69% today)\n  10Y Treasury Yield: 5.00%\n\nThese live prices are the baseline your direction is scored against. Predict where each ticker closes at 4:00 PM ET relative to the live price above.\n===",
+  "post_answer_snapshot": {
+    "fetched_at": "2026-12-01T10:05:02.409906-05:00",
+    "quotes": {
+      "SPY": {
+        "last": 736.51
+      },
+      "QQQ": {
+        "last": 663.28
+      },
+      "DIA": {
+        "last": 508.57
+      },
+      "IWM": {
+        "last": 273.34
+      },
+      "AAPL": {
+        "last": 350.64
+      },
+      "MSFT": {
+        "last": 480.94
+      },
+      "NVDA": {
+        "last": 157.76
+      },
+      "TSLA": {
+        "last": 417.27
+      },
+      "AMZN": {
+        "last": 256.38
+      },
+      "GOOGL": {
+        "last": 298.61
+      },
+      "META": {
+        "last": 645.23
+      },
+      "^VIX": {
+        "last": 20.14
+      },
+      "^TNX": {
+        "last": 5.0
+      },
+      "BTC-USD": {
+        "last": 60841.85
+      },
+      "ETH-USD": {
+        "last": 1699.92
+      }
+    }
+  }
+}

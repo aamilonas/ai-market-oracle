@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-01T14:03:30.195116+00:00",
+  "updated_at": "2026-12-01T15:05:04.793172+00:00",
   "arms": {
     "premarket": {
       "balance": 24030.89,
@@ -309,6 +309,31 @@
           "pnl": -558.4,
           "pnl_pct": -2.34,
           "balance_after": 23292.66
+        },
+        {
+          "date": "2026-12-01",
+          "ticker": "SPXL",
+          "signal_ticker": "SPY",
+          "direction": "up",
+          "models": [
+            "Hermes 4 405B",
+            "Claude Sonnet 5.5",
+            "Grok 4.3",
+            "Perplexity Sonar Pro",
+            "GPT-5.6 Terra"
+          ],
+          "model_count": 5,
+          "confidence": 0.602,
+          "picked_at": "2026-12-01T10:05:04-05:00",
+          "entry_price": 242.09,
+          "entry_rule": "pick_time",
+          "entry_at": "2026-12-01T10:05:04-05:00",
+          "exit_price": null,
+          "status": "OPEN",
+          "shares": 96,
+          "pnl": null,
+          "pnl_pct": null,
+          "balance_after": null
         }
       ],
       "skipped": []

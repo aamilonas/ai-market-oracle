@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-01",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-01T15:00:33.691387+00:00",
+  "market_context": "Risk appetite is constructive but narrow at 10:00 ET: SPY and QQQ are higher while DIA and IWM lag, the VIX is down 6.69%, and leadership is concentrated in AI-linked megacaps. November ISM manufacturing and October JOLTS were scheduled for 10:00 ET, while Nvidia CEO Jensen Huang's congressional appearance remains a source of company-specific headline risk after the opening rally.",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261201_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 740.25,
+      "model_reported_price": 737.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "SPY is holding close to its morning high despite the 10-year yield sitting at 5.00%, while the VIX decline signals reduced demand for intraday hedges. The positive index tone and strong Nasdaq leadership should support a modest grind higher, though weak Dow and small-cap breadth limits the expected gain.",
+      "current_price_at_prediction": 737.96,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261201_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 668.75,
+      "model_reported_price": 665.89,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "QQQ is outperforming SPY by roughly half a percentage point, with NVDA, GOOGL, META, and TSLA providing concentrated support. The AI-stock rebound reported ahead of the open remains the dominant catalyst, and QQQ is trading near its session high rather than showing a sharp post-data reversal.",
+      "current_price_at_prediction": 665.89,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261201_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 157.4,
+      "model_reported_price": 159.46,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "NVDA has already surged 4.53% from the prior close and is within about 0.3% of its intraday high, making profit-taking risk elevated after a large opening move. Huang's congressional questioning is a clearing event but also leaves headline and regulatory uncertainty that can cap a further same-day advance.",
+      "current_price_at_prediction": 159.46,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261201_004",
+      "ticker": "MSFT",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 479.9,
+      "model_reported_price": 481.68,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "MSFT is lagging the Nasdaq despite the broader technology rally and entered the session down 2.2% over five days, indicating persistent relative weakness. With the stock already below its prior close and near the lower half of its intraday range, it is more likely to remain a funding source if investors continue rotating toward higher-beta AI names.",
+      "current_price_at_prediction": 481.68,
+      "prev_close": 487.2,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-01T10:00:04.124994-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 26.7,
+    "prompt_tokens": 20975,
+    "completion_tokens": 1355,
+    "cost_usd": 0.08112,
+    "finished_at": "2026-12-01T15:00:33.691387+00:00",
+    "normalization_issues": []
+  }
+}
