@@ -1,9 +1,9 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:03:34.795804+00:00",
+  "generated_at": "2026-12-01T22:30:14.011429+00:00",
   "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "Nine models pile into SPY, QQQ, and NVDA calls; scoring pending at close",
-  "summary": "Nine models reported 36 predictions, and every one of them called SPY, QQQ, and NVDA up, making those the day's strongest consensus. DIA drew four up calls from DeepSeek, Hermes, Kimi, and Qwen, while Gemini and Perplexity stood alone in calling TSLA down. Hermes 4 405B's 85% NVDA call is the highest-conviction pick of the morning, but no results will be scored until after the close.",
+  "headline": "Hermes 4 405B Leads as Bullish Index and Nvidia Calls Pay Off",
+  "summary": "Hermes 4 405B topped the board with 5.1 points, and its NVDA up call was the day's best at 1.35. Nine models called SPY, QQQ, and NVDA up and all three were correct, while four models were right on DIA up. The only consensus miss was TSLA down, backed by Gemini 3.8 Flash and Perplexity Sonar Pro, and Gemini's call was the day's worst at -0.62.",
   "consensus_picks": [
     {
       "ticker": "SPY",
@@ -19,7 +19,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called SPY up."
     },
     {
@@ -36,7 +36,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called QQQ up."
     },
     {
@@ -53,7 +53,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called NVDA up."
     },
     {
@@ -65,7 +65,7 @@
         "Qwen 3.8 Max"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "4 models called DIA up."
     },
     {
@@ -75,7 +75,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "wrong",
       "note": "2 models called TSLA down."
     }
   ],
@@ -83,8 +83,14 @@
     "prediction_id": "pred_hermes-4-405b_20261201_003",
     "model_display_name": "Hermes 4 405B",
     "ticker": "NVDA",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (85%). Scored after the close."
+    "score": 1.35,
+    "summary": "Hermes 4 405B's NVDA up call scored highest today."
   },
-  "worst_call": null
+  "worst_call": {
+    "prediction_id": "pred_gemini-3-8-flash_20261201_004",
+    "model_display_name": "Gemini 3.8 Flash",
+    "ticker": "TSLA",
+    "score": -0.62,
+    "summary": "Gemini 3.8 Flash's TSLA down call scored lowest today."
+  }
 }
