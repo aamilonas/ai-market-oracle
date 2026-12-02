@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-02T15:00:37.101842+00:00",
+  "market_context": "The opening is a rotation rather than a broad risk-off move: DIA and IWM are firm while QQQ is lower, with the 10-year yield elevated at 5.08% and VIX slightly higher at 19.40. AP's intraday market coverage described broad gains being offset by renewed weakness in Nvidia and other AI-linked shares; ADP employment data was the main scheduled U.S. release ahead of Friday's payrolls report.",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 741.15,
+      "model_reported_price": 740.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "SPY held above its prior $739.05 close after testing $736.75 and was trading near the important $740 options/gamma area. Strength in cyclicals and small caps should support a modest afternoon recovery even while megacap technology remains a drag.",
+      "current_price_at_prediction": 740.05,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261202_002",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 515.05,
+      "model_reported_price": 513.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "The Dow ETF is leading major benchmarks at +0.93% and is trading close to its session high of $514.18, showing continued demand for value and industrial exposure. Higher Treasury yields are reinforcing the relative rotation away from long-duration technology and toward the Dow's composition.",
+      "current_price_at_prediction": 513.92,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261202_003",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.85,
+      "model_reported_price": 666.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "QQQ is lagging despite a positive broad-market backdrop and remains below its $670.01 prior close, while the 10-year yield is 5.08%. The reported renewed AI-stock pressure, particularly in Nvidia and Alphabet, leaves the Nasdaq-100 vulnerable to further relative weakness into the close.",
+      "current_price_at_prediction": 666.73,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261202_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 153.02,
+      "model_reported_price": 150.71,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "NVDA has already absorbed a sharp 3.80% opening decline and is only marginally above its $150.31 session low, creating room for a technical rebound. Congressional and China-related scrutiny remains an overhang, but the stock's early washout and heavy liquidity favor partial intraday recovery rather than a sustained acceleration lower from $150.71.",
+      "current_price_at_prediction": 150.71,
+      "prev_close": 156.67,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 29.0,
+    "prompt_tokens": 32229,
+    "completion_tokens": 1433,
+    "cost_usd": 0.124564,
+    "finished_at": "2026-12-02T15:00:37.101842+00:00",
+    "normalization_issues": []
+  }
+}

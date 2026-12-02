@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-02",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-02T15:00:51.942185+00:00",
+  "market_context": "Markets are exhibiting a pronounced rotation out of technology and semiconductors into cyclical and value sectors, driven by elevated 10-year Treasury yields near 5.08% and an impending Fed policy decision. Semiconductor equities, led downward by Nvidia amid heightened regulatory and congressional scrutiny over China chip diversions, are weighing heavily on tech benchmarks while the Dow remains buoyant.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261202_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 663.8,
+      "model_reported_price": 666.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Elevated 10-year Treasury yields at 5.08% continue to pressure valuation multiples across large-cap tech. Broad weakness in the semiconductor complex following disappointing supplier guidance and regulatory headwinds will keep index heavyweight buyers sidelined through the afternoon.",
+      "current_price_at_prediction": 666.73,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261202_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 738.8,
+      "model_reported_price": 740.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "SPY is confronting notable technical resistance around the $740 level after a sharp multi-day bounce. With semiconductor and megacap software components under sustained selling, broader market breadth is insufficient to keep the fund above $740 by the closing bell.",
+      "current_price_at_prediction": 740.05,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261202_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 148.8,
+      "model_reported_price": 150.71,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nvidia faces intense pressure following congressional committee announcements of deeper investigations and DOJ subpoena reports concerning chip diversions to China. Hovering near its intraday lows with negative volume flow, the stock is poised to test key psychological support below $150 before the close.",
+      "current_price_at_prediction": 150.71,
+      "prev_close": 156.67,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261202_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 515.2,
+      "model_reported_price": 513.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "The Dow is the clear beneficiary of intraday defensive and cyclical rotation, with capital shifting into financials, industrials, and energy. Strong relative strength against the tech-laden indices should help DIA maintain its upward momentum into 4:00 PM.",
+      "current_price_at_prediction": 513.92,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBWpC3rZhOzgB_lfh-ihGj1pw1kxUpg1ko6vSDyzODJqnrlZAANDwwfEy5x1rCRblTK6_xmnRjbo7CY-aipA6LCqNjJ0mlK3vyPl7WVUYgZewde_KTwuYRT8wg0fcbeIns7zEYzW8LeVvc",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv_3CgDCZpFoiJviUmXOR40VApzFmDIwdliqOJ8ah6UlC_rwmTrAm-Mu28YbOZg__KkSyMZZdlyPiSaCdae2Ygf1sl3UZVweUKTK1zjC53w8YIRMjWmTXNK2fW0pwSSGwzo4O1tLhalzXFrrxbhFzDdtrJ9gZ3Uc0T04lmkYuEQMxhn0APw0fQco28ePhIbCX8QGtZXdpjXE3cS4MDfBKC",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6luk2h9rZsI3ywZLtstFDErag7XrWEGTgUNWRBDNbNR5pHxCt_YsLTkTG-dcvdScLMdU6cW1dL_YMb76ECFjrjzeI1eZMhfhlbrg6rNaSf7740hFl6zoHRB79PlvQxxK5gJHc6XXP5Q5Qyi-B3h65SIvsBUen1C3LvQCiRJpW7HcIL9W6QNMD9BoCUzPJQIvGd-mfa_2Gq3ephoKJH5s5CDksE5TUsLrmDeYX-P1uiAU=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6R5MR123fVNmhPsgQBR9DpOLixKGLioqRaTvOnVzkERKTsCqDM5ssKExSxxzQ5fmGCgYAHoFtPo5MSWHi9m-jk5PFlKVvGmDBqJiO4ME3OSVWOqmXKUj50sVYvAz_xglU5dCrpxoNyjK8YhFbKLDZiWUw_Yf267N2wBS8i_UpStdMGTI9s3pYago1aUaQCiNl2j_f2qa3CR69224YLAnyK6QK27r63o3xHM3BH4U=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7S9w3BWwq8r1M9XyF49faWPKvOrGkea7-o1W_lrr7__DVXJl0FLXx0K1orAs1iMvfW09tJIMz-Rxhs3xvtLBiqb4x4xxw_ODVO8RibeWastvm3kpt2taK_72kblawi7vfZfPH_OVVWoji6zpwtxdb5DlCfLHYfR0V_GAue10="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 43.8,
+    "prompt_tokens": 1674,
+    "completion_tokens": 2899,
+    "cost_usd": 0.11012675,
+    "finished_at": "2026-12-02T15:00:51.942185+00:00",
+    "normalization_issues": []
+  }
+}

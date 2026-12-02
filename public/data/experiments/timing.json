@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-02T14:05:26.348596+00:00",
+  "updated_at": "2026-12-02T15:03:48.170254+00:00",
   "arms": {
     "premarket": {
       "balance": 23965.53,
@@ -363,6 +363,34 @@
           "pnl": 229.44,
           "pnl_pct": 0.99,
           "balance_after": 23522.1
+        },
+        {
+          "date": "2026-12-02",
+          "ticker": "NVDA",
+          "signal_ticker": "NVDA",
+          "direction": "down",
+          "models": [
+            "Kimi K3.1 Pro",
+            "Hermes 4 405B",
+            "Claude Sonnet 5.5",
+            "Qwen 3.8 Max",
+            "Gemini 3.8 Flash",
+            "Grok 4.3",
+            "DeepSeek V4 Pro",
+            "Perplexity Sonar Pro"
+          ],
+          "model_count": 8,
+          "confidence": 0.6487,
+          "picked_at": "2026-12-02T10:03:48-05:00",
+          "entry_price": 150.48,
+          "entry_rule": "pick_time",
+          "entry_at": "2026-12-02T10:03:48-05:00",
+          "exit_price": null,
+          "status": "OPEN",
+          "shares": 156,
+          "pnl": null,
+          "pnl_pct": null,
+          "balance_after": null
         }
       ],
       "skipped": []

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-02T15:03:45.263868+00:00",
+  "market_context": "U.S. stocks are mixed after Warren Buffett's death and as AI names retreat following scrutiny of Nvidia CEO Jensen Huang, while Treasury yields rise ahead of an expected Fed hike finance.yahoo.com. Rotation into Dow and value names is offsetting some tech weakness, leaving the S&P near flat and the Nasdaq lower apnews.com.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 740.35,
+      "model_reported_price": 740.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.53,
+      "reasoning": "SPY has recovered from its open low and is slightly green despite Nvidia weakness, with Dow and small caps outperforming [finance.yahoo.com. Rotation into value and cyclical names, along with strength outside megacap tech, could keep the broad ETF modestly above its 10:00 ET level into the close apnews.com.",
+      "current_price_at_prediction": 740.05,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.9,
+      "model_reported_price": 666.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "The Nasdaq opened lower as the AI rebound fizzles and lawmakers criticize Nvidia CEO Jensen Huang, creating pressure on tech-heavy funds streetinsider.com. With NVDA down nearly 4% and MSFT and GOOGL also lower, QQQ is likely to finish below its current intraday level finance.yahoo.com.",
+      "current_price_at_prediction": 666.73,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261202_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 514.3,
+      "model_reported_price": 513.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "The Dow entered the session on a six-day winning streak and was poised for a seventh straight gain, supported by non-tech strength finance.yahoo.com. Even with AI shares lagging, value and cyclical buying should help DIA stay above its 10:00 ET price by the close apnews.com.",
+      "current_price_at_prediction": 513.92,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261202_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 149.5,
+      "model_reported_price": 150.71,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nvidia remains under pressure after CEO Jensen Huang faced criticism in closed-door congressional testimony and before a public Senate appearance later this week finance.yahoo.com. Semiconductor weakness and continued reassessment of AI exposure suggest further de-risking could keep NVDA below its current intraday level apnews.com.",
+      "current_price_at_prediction": 150.71,
+      "prev_close": 156.67,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+      "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-point-132528264.html",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://previct.ai/terminal",
+      "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-mixed-as-us-dollar-holds-gains-on-hawkish-fed/",
+      "https://www.benzinga.com/quote/SPY",
+      "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+lower+as+AI+rebound+fizzles%2C+Fed+in+focus/27425917.html"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 214.8,
+    "prompt_tokens": 4823,
+    "completion_tokens": 8715,
+    "cost_usd": 0.068936,
+    "finished_at": "2026-12-02T15:03:45.263868+00:00",
+    "normalization_issues": []
+  }
+}

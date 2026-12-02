@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-02T15:00:24.892484+00:00",
+  "market_context": "Markets show mixed sentiment with tech stocks under pressure due to Nvidia's ongoing scrutiny and AI sector concerns, while the Dow remains resilient. Treasury yields continue to climb amid expectations of a potential Fed rate hike next week, creating a cautious environment for growth stocks.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 741.5,
+      "model_reported_price": 740.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "The S&P 500 ETF (SPY) is showing modest gains early in the session. Despite tech sector headwinds, broader market resilience and a slight uptick in energy and financials may support a gradual climb toward the 741.50 level by the close.",
+      "current_price_at_prediction": 740.05,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 663.0,
+      "model_reported_price": 666.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Nasdaq-heavy QQQ is under pressure as Nvidia and other AI stocks face scrutiny and regulatory concerns. With ongoing weakness in major tech components like Microsoft and Google, further downside toward 663.00 appears likely by the close.",
+      "current_price_at_prediction": 666.73,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261202_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 148.5,
+      "model_reported_price": 150.71,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nvidia continues to face selling pressure amid regulatory scrutiny and negative sentiment following CEO Jensen Huang's testimony. With the stock already down sharply in early trading, additional downside toward 148.50 is expected as investors remain cautious.",
+      "current_price_at_prediction": 150.71,
+      "prev_close": 156.67,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261202_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 515.0,
+      "model_reported_price": 513.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "The Dow Jones ETF (DIA) is outperforming amid strength in non-tech sectors. With positive momentum from financials and industrials, and a broader market divergence favoring value stocks, DIA is poised to extend gains toward 515.00 by the close.",
+      "current_price_at_prediction": 513.92,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+      "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-point-132528264.html",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://www.investing.com/etfs/spdr-s-p-500",
+      "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+lower+as+AI+rebound+fizzles%2C+Fed+in+focus/27425917.html",
+      "https://previct.ai/terminal"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 16.8,
+    "prompt_tokens": 4278,
+    "completion_tokens": 531,
+    "cost_usd": 0.012871,
+    "finished_at": "2026-12-02T15:00:24.892484+00:00",
+    "normalization_issues": []
+  }
+}

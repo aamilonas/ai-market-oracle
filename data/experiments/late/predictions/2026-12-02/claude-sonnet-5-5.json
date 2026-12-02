@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-02T15:00:16.642819+00:00",
+  "market_context": "Chip stocks are being sold again. Nvidia is down about 3.8% after CEO Huang's House testimony, in which he acknowledged some chips were diverted to China, and a new probe starts in January. Money is rotating from semiconductors into industrial and value names, so the Dow is up about 0.9% while the QQQ is down about 0.5%. The 10-year yield is near 5.1%, a larger Fed hike is a risk next week, and Salesforce and Snowflake report after the close.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261202_001",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 515.0,
+      "model_reported_price": 513.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Futures and early trading show a rotation out of chips into industrials and blue chips. The Dow is already up about 0.9% and trading near the top of its day range. Rotation days like this often hold into the close, though the yield and Fed-hike risk limit the upside.",
+      "current_price_at_prediction": 513.92,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.5,
+      "model_reported_price": 666.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "Nasdaq-100 futures were down about 1% overnight on Nvidia and chip weakness, with congressional scrutiny and a hawkish rate outlook as added pressure. The 10-year yield near 5.1% also weighs on high-multiple tech, and the Salesforce and Snowflake earnings after the close may keep buyers cautious. The QQQ is near the low of its range, so I expect only modest further drift lower.",
+      "current_price_at_prediction": 666.73,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261202_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 149.5,
+      "model_reported_price": 150.71,
+      "timeframe": "end_of_day",
+      "confidence": 0.52,
+      "reasoning": "The stock is already down 3.8%, so this is a near coin-flip. The overhang continues: a new Democratic probe in January, DOJ subpoenas, and the proposed Remote Access Security Act. It is trading well below its 20- and 50-day averages after a death cross, and the Huang testimony headlines are still fresh.",
+      "current_price_at_prediction": 150.71,
+      "prev_close": 156.67,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 8.5,
+    "prompt_tokens": 26111,
+    "completion_tokens": 934,
+    "cost_usd": 0.071562,
+    "finished_at": "2026-12-02T15:00:16.642819+00:00",
+    "normalization_issues": []
+  }
+}

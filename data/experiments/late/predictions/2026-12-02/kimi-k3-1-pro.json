@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-02T15:01:58.975812+00:00",
+  "market_context": "Trading is sharply split between Dow-led rotation and renewed AI pressure: the Dow was up about 400 points while Nvidia and other chip stocks fell, and the 10-year Treasury yield moved back above 5% (marketwatch.com). ADP reported 76000 November private-sector jobs, and FedWatch odds favored a 25-basis-point hike next week; strength in healthcare, energy and financials is offsetting some of the technology drag (finance.yahoo.com, previct.ai).",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 741.2,
+      "model_reported_price": 740.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "SPY has recovered from its $736.75 session low while DIA is up 0.93% and IWM 0.58%, indicating substantial buying outside technology. Reported strength in healthcare, energy and financials should support a modest additional gain, although the 5.08% Treasury yield limits confidence ([previct.ai).",
+      "current_price_at_prediction": 740.05,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_002",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 515.25,
+      "model_reported_price": 513.92,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "The Dow's roughly 400-point advance and reported buying in healthcare, energy and financials point to persistent sector rotation rather than only an opening spike. With DIA near its session high and oil prices firm, a modest extension above the 10 a.m. baseline is favored (marketwatch.com, previct.ai).",
+      "current_price_at_prediction": 513.92,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_003",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.5,
+      "model_reported_price": 666.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "The AI rebound is fading: Nasdaq-100 futures were down 0.7%, SOXX fell more than 2% premarket, and Nvidia remains under political scrutiny. A 5.08% 10-year yield and next week's Fed meeting should keep the intraday QQQ bounce contained (finance.yahoo.com, apnews.com).",
+      "current_price_at_prediction": 666.73,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 149.6,
+      "model_reported_price": 150.71,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "Nvidia is already down 3.8% and trading near its session low after lawmakers criticized Jensen Huang's closed-door testimony, with another public Capitol appearance scheduled for Thursday. That unresolved headline risk and broad semiconductor weakness favor a close below the current baseline (apnews.com, finance.yahoo.com).",
+      "current_price_at_prediction": 150.71,
+      "prev_close": 156.67,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T10:00:04.703377-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nex AGI",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+      "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-point-132528264.html",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://www.investing.com/etfs/spdr-s-p-500",
+      "https://www.streetinsider.com/Reuters/S%26P+500%2C+Nasdaq+open+lower+as+AI+rebound+fizzles%2C+Fed+in+focus/27425917.html",
+      "https://previct.ai/terminal"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 108.2,
+    "prompt_tokens": 4372,
+    "completion_tokens": 6465,
+    "cost_usd": 0.080394,
+    "finished_at": "2026-12-02T15:01:58.975812+00:00",
+    "normalization_issues": []
+  }
+}
