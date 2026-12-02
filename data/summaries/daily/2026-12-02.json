@@ -1,9 +1,9 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T14:05:31.818490+00:00",
-  "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "Nine Models Bet Against Nasdaq and Nvidia; Scoring Awaits the Close",
-  "summary": "Nine models reported 35 predictions, and all nine called QQQ and NVDA down, making them the day's strongest consensus, though no leader can be named until scoring. Hermes 4 405B posted the highest-conviction call of the morning, a down bet on NVDA at 80%, which will be scored after the close. Elsewhere, six models called DIA up, while SPY drew a split of five down and two up across seven models.",
+  "generated_at": "2026-12-02T22:30:14.215060+00:00",
+  "narrator": null,
+  "headline": "35 AI market calls scored for 2026-12-02",
+  "summary": "9 models made 35 predictions across 8 tickers.",
   "consensus_picks": [
     {
       "ticker": "QQQ",
@@ -19,7 +19,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called QQQ down."
     },
     {
@@ -36,7 +36,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called NVDA down."
     },
     {
@@ -57,7 +57,7 @@
         "Qwen 3.8 Max"
       ],
       "agreed_direction": "up",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "6 models called DIA up."
     }
   ],
@@ -65,8 +65,14 @@
     "prediction_id": "pred_hermes-4-405b_20261202_003",
     "model_display_name": "Hermes 4 405B",
     "ticker": "NVDA",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (80%). Scored after the close."
+    "score": 1.3,
+    "summary": "Hermes 4 405B's NVDA down call scored highest today."
   },
-  "worst_call": null
+  "worst_call": {
+    "prediction_id": "pred_hermes-4-405b_20261202_001",
+    "model_display_name": "Hermes 4 405B",
+    "ticker": "SPY",
+    "score": -0.7,
+    "summary": "Hermes 4 405B's SPY up call scored lowest today."
+  }
 }

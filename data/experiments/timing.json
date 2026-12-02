@@ -2,10 +2,10 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-02T15:03:48.170254+00:00",
+  "updated_at": "2026-12-02T22:30:09.371779+00:00",
   "arms": {
     "premarket": {
-      "balance": 23965.53,
+      "balance": 24176.13,
       "trades": [
         {
           "date": "2026-11-23",
@@ -194,21 +194,21 @@
           "model_count": 9,
           "confidence": 0.6656,
           "picked_at": "2026-12-02T09:05:26-05:00",
-          "entry_price": null,
+          "entry_price": 153.07,
           "entry_rule": "open",
-          "entry_at": null,
-          "exit_price": null,
-          "status": "OPEN",
-          "shares": null,
-          "pnl": null,
-          "pnl_pct": null,
-          "balance_after": null
+          "entry_at": "2026-12-02T09:30:00-05:00",
+          "exit_price": 151.72,
+          "status": "CLOSED",
+          "shares": 156,
+          "pnl": 210.6,
+          "pnl_pct": 0.88,
+          "balance_after": 24176.13
         }
       ],
       "skipped": []
     },
     "late": {
-      "balance": 23522.1,
+      "balance": 23328.66,
       "trades": [
         {
           "date": "2026-11-23",
@@ -385,18 +385,18 @@
           "entry_price": 150.48,
           "entry_rule": "pick_time",
           "entry_at": "2026-12-02T10:03:48-05:00",
-          "exit_price": null,
-          "status": "OPEN",
+          "exit_price": 151.72,
+          "status": "CLOSED",
           "shares": 156,
-          "pnl": null,
-          "pnl_pct": null,
-          "balance_after": null
+          "pnl": -193.44,
+          "pnl_pct": -0.82,
+          "balance_after": 23328.66
         }
       ],
       "skipped": []
     },
     "spy": {
-      "balance": 25769.74,
+      "balance": 25800.68,
       "trades": [
         {
           "date": "2026-11-23",
@@ -469,12 +469,24 @@
           "pnl": 120.02,
           "pnl_pct": 0.48,
           "balance_after": 25769.74
+        },
+        {
+          "date": "2026-12-02",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 737.95,
+          "exit_price": 738.86,
+          "status": "CLOSED",
+          "shares": 34,
+          "pnl": 30.94,
+          "pnl_pct": 0.12,
+          "balance_after": 25800.68
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 24348.54,
+      "balance": 24133.89,
       "trades": [
         {
           "date": "2026-11-23",
@@ -553,6 +565,19 @@
           "pnl": 399.33,
           "pnl_pct": 1.67,
           "balance_after": 24348.54
+        },
+        {
+          "date": "2026-12-02",
+          "ticker": "NVDA",
+          "direction": "up",
+          "signal": "NVDA +2.70% the day before",
+          "entry_price": 153.07,
+          "exit_price": 151.72,
+          "status": "CLOSED",
+          "shares": 159,
+          "pnl": -214.65,
+          "pnl_pct": -0.88,
+          "balance_after": 24133.89
         }
       ],
       "skipped": []
@@ -799,47 +824,94 @@
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 1.5126
+          "ret": 1.5491
         },
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 3,
-          "ret": 1.1888
+          "ret": 1.2253
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -0.1082
+          "ret": -0.0571
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 2,
-          "ret": -0.1583
+          "ret": -0.0392
         },
         "grok-4-3": {
           "n": 3,
           "hits": 2,
-          "ret": 1.5126
+          "ret": 1.5491
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6739
+          "ret": 1.7104
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6739
+          "ret": 1.7104
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6739
+          "ret": 1.7104
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -0.1082
+          "ret": -0.0571
+        }
+      },
+      "2026-12-02": {
+        "claude-sonnet-5-5": {
+          "n": 3,
+          "hits": 2,
+          "ret": 1.2606
+        },
+        "deepseek-v4-pro": {
+          "n": 4,
+          "hits": 2,
+          "ret": 1.1373
+        },
+        "gemini-3-8-flash": {
+          "n": 4,
+          "hits": 2,
+          "ret": 1.1373
+        },
+        "gpt-5-6-terra": {
+          "n": 4,
+          "hits": 1,
+          "ret": 0.5114
+        },
+        "grok-4-3": {
+          "n": 4,
+          "hits": 2,
+          "ret": 1.1373
+        },
+        "hermes-4-405b": {
+          "n": 3,
+          "hits": 2,
+          "ret": 0.882
+        },
+        "kimi-k3-1-pro": {
+          "n": 4,
+          "hits": 3,
+          "ret": 1.3839
+        },
+        "qwen-3-8-max": {
+          "n": 3,
+          "hits": 2,
+          "ret": 1.2606
+        },
+        "sonar-pro": {
+          "n": 5,
+          "hits": 1,
+          "ret": -0.4996
         }
       }
     },
@@ -1119,6 +1191,53 @@
           "n": 5,
           "hits": 2,
           "ret": 0.0871
+        }
+      },
+      "2026-12-02": {
+        "claude-sonnet-5-5": {
+          "n": 3,
+          "hits": 1,
+          "ret": -0.8748
+        },
+        "deepseek-v4-pro": {
+          "n": 5,
+          "hits": 3,
+          "ret": -0.6154
+        },
+        "gemini-3-8-flash": {
+          "n": 4,
+          "hits": 2,
+          "ret": -0.6695
+        },
+        "gpt-5-6-terra": {
+          "n": 4,
+          "hits": 2,
+          "ret": 0.4341
+        },
+        "grok-4-3": {
+          "n": 4,
+          "hits": 2,
+          "ret": -0.6695
+        },
+        "hermes-4-405b": {
+          "n": 4,
+          "hits": 1,
+          "ret": -1.0801
+        },
+        "kimi-k3-1-pro": {
+          "n": 4,
+          "hits": 1,
+          "ret": -1.0801
+        },
+        "qwen-3-8-max": {
+          "n": 4,
+          "hits": 1,
+          "ret": -1.0801
+        },
+        "sonar-pro": {
+          "n": 5,
+          "hits": 1,
+          "ret": -1.8925
         }
       }
     }
