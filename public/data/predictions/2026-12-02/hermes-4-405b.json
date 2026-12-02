@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-02T14:00:23.650089+00:00",
+  "market_context": "Markets face mixed signals: Futures indicate slight gains for SPY and DIA but declines for QQQ, reflecting tech sector pressure from Nvidia's regulatory scrutiny and rising Treasury yields ahead of Friday's jobs report. The ADP private payrolls data came in slightly below expectations at 76000, maintaining uncertainty about the labor market's strength.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 742.0,
+      "model_reported_price": 739.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "SPY futures are up 0.09% in pre-market, and the ETF closed strong yesterday with a 0.84% gain. With the Dow futures up 0.52% and only mild tech weakness, the broad market is likely to extend yesterday's gains modestly, supported by the ADP report showing continued job growth.",
+      "current_price_at_prediction": 739.05,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 665.0,
+      "model_reported_price": 670.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nasdaq futures are down 0.48% in pre-market, pressured by Nvidia's 1.53% decline amid regulatory scrutiny and rising Treasury yields. The ADP report's slight miss may dampen tech sentiment further, leading to a pullback from yesterday's strong 1.80% gain.",
+      "current_price_at_prediction": 670.01,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261202_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 152.5,
+      "model_reported_price": 156.67,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Nvidia is down 1.53% in pre-market after lawmakers criticized CEO Jensen Huang's testimony regarding national security risks. With ongoing regulatory pressure and a second Capitol appearance scheduled for Thursday, the stock is likely to extend losses today.",
+      "current_price_at_prediction": 156.67,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261202_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 60050.0,
+      "model_reported_price": 59776.24,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Bitcoin is up 0.26% today and showing resilience despite market uncertainty. With the VIX down 0.99% and some risk appetite remaining, Bitcoin may continue its gradual upward drift toward the $60000 level.",
+      "current_price_at_prediction": 59776.24,
+      "prev_close": 59621.58,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://asleepace.com/daily-report",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://www.qqqwatcher.com/forecast/board/",
+      "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus",
+      "https://chartexchange.com/symbol/nyse-spy/historical/"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 16.0,
+    "prompt_tokens": 4621,
+    "completion_tokens": 582,
+    "cost_usd": 0.013367,
+    "finished_at": "2026-12-02T14:00:23.650089+00:00",
+    "normalization_issues": []
+  }
+}

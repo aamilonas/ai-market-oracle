@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-02",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-02T14:00:27.784640+00:00",
+  "market_context": "Pre-market action shows a distinct risk-off rotation out of tech and semiconductors following soft guidance from Marvell and continued Congressional scrutiny of AI chip exports. Broad markets are weighed down by the 10-year Treasury yield holding firm above 5.05% following hot economic prints, although energy and defensive value sectors are seeing relative strength amid rising crude prices. ADP private payrolls printed at 76000, pointing to moderate labor cooling as markets assess Fed rate-hike probabilities.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261202_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 663.0,
+      "model_reported_price": 670.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.72,
+      "reasoning": "Nasdaq 100 futures slid roughly 1% in pre-market trade as the prior session's chip-led rally abruptly unwound. Disappointing outlooks from Marvell and scrutiny over AI hardware supply chains are pressuring mega-cap tech. An elevated 10-year yield at 5.06% reinforces valuation compression across high-multiple growth equities.",
+      "current_price_at_prediction": 670.01,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261202_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 152.5,
+      "model_reported_price": 156.67,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nvidia traded down over 2.3% pre-market toward $153 alongside broad semiconductor weakness triggered by Marvell's 8% drop. Investor sentiment remains cautious as Nvidia's general counsel testifies before Congress today following CEO Jensen Huang's hearing on export controls. Sustained technical resistance and the tech pullback should keep the stock subdued into the close.",
+      "current_price_at_prediction": 156.67,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261202_003",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 736.5,
+      "model_reported_price": 739.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "S&P 500 futures fell 0.28% pre-market as heavy losses in tech and semiconductors outweigh modest gains in energy and defensive sectors. The index is testing its newly reclaimed 200-day moving average, with prediction markets pricing in roughly a two-thirds probability of a down session. Elevated bond yields and hawkish Fed rate expectations will constrain broad index upside.",
+      "current_price_at_prediction": 739.05,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261202_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 510.8,
+      "model_reported_price": 509.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Dow futures bucked the early weakness in tech, edging into positive territory pre-market. Capital is rotating toward energy, healthcare, and industrial components, buoyed by crude prices climbing over 1.5% amid Middle East geopolitical tensions. This defensive positioning should help the Dow outperform and finish marginally higher on the day.",
+      "current_price_at_prediction": 509.16,
+      "prev_close": 507.43,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsSikBbXTd3vUiLCmS7MO0XzWuEKZRH9xsE_KeWuS14AjufEMCRzFoawM1dQ77YNCnT4AOeeYttRrihijys6LLwqwu19cUZ9fZEhFF7aSca2xdcN7Bhkc2aDOqRTFS69JaYQfZFAIrFcutL-ToKAUWzQmc5WtFT9MhptQcPxGbOkDUqLqUoW1HY-7jN2xtOKoyAH7SyIdNUd4jHaQTOpvm",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoTQot6QIwcadr0cWtW0coXGIbpyFirMV4ujxTOZ34SxtyR2JddrcB4vBPXYh4JjJ3-pXbx5ufdTw_M4JgPg3EWmmhFDDnsRu0rCbXhuy7uVmQBqVrSPQM1MUw_6-P-XooMhzW9-ui4_Hgc4yYbq6pL8-0oC_YQb7yjwF3MxCdN9NRUC_d_Akp2NFvRWmSsp6L2hf7Wo9qUDaf9wy16LkkAr9cdtjnsKkaMgWM-Wi-",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJlquqQ7oepenPm7QxdQq8B51xW328seIF2OnZ6zUKvtvIJehA6FAiWSoyVmUkk7kNHYFsmDJJjKsW4lj7YVre3x1yjYoGILAASFb5Es4FSC4vqhpVV1i50750_eSDMnujQZlXEpxap-06OzbtExnSea_mpAaD6RvAa7LC01eotcqiQhwZEBfixtAXIFVvbrQkdr6MARs_JFf29SV2q6Ugg8l3G4fcs8OC8K5qTpSbg8CCrYLWrfesO9OO3IHeCmeYIBt2U_07XYqoRfnt",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6hNtfwY498bHfM9paeuF2nzbGQCRzyuGKR2uyelxqarIXxABoQ8mVd0wmImWGZT8ySAhpfe6ILGwBbGJY0cWc5qLfMkTc6SrEklHoMBQY00ZkBIFL3IajXWcg9hXy0kB8ZND7y_jw-JrIsG-LtR-t_Xkor_yOyd2V4rACyDwm8Vxk0l0tJ74RhVDiumuDJgZe3zVm2kYAkoxKTEOz_jq2ErqoD_1MTorYUWl0tYVI8eI1tsGKYdJk9B5zOr7S5Pq32fnHdz2UFDAfdObsLeyI1CKX4Ol6piRYMwyUgM7UTc91SjUTCJ1fGN5ygpfFzknArT_DCeH5PibppDUsJp3NRUc828o8lWfREjZaEPk43xEUQkyK2JntIvPMiijU7B3q3fA75FkZtKb7Kmj3dBnoa4PaWae48Xl-Zma4GWQQca9tz0cikH73YUwTEbHKKlzPsFqAsfAwE0SWC-EyRw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIL8wEQFWh7ZrZTU3e5cu1sqiSlM7gtnn4Pn9aVxDnrfNWGaO0tVL82K3Ceug3WFYRBcEgeMogn9zDjXO8Mjq-o8kfvM_7Rd6Xm2ewEDxHpUUSpRqeWOCePZYX6hEKbxe0QUcZ7k7dnTQl35cuT9XtFAlcwReElfcPBGnQ1sqEqW1FN78o-qD7278_1HU=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5m37KYcLx904RhVtmDVimNw_-0I0yYSp-zELK-I6b5wrt-wz0LQG-8oNxbUjUfpUNSVuAaeeVNa8jES1FIgkLyeCDeA2HnDhnfYx_A8EBQhYWioEQGVnWAWwwc6TRLcqIdvrMoCp35QmzN34zPcWpH7WXDpqW5Ho_eZHVCeahHdHquNsBRdMwAP-mDTb59SfT7be3_zScqCxPCDnBTHb6ea_h2w=="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 20.1,
+    "prompt_tokens": 1358,
+    "completion_tokens": 2613,
+    "cost_usd": 0.03881725,
+    "finished_at": "2026-12-02T14:00:27.784640+00:00",
+    "normalization_issues": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-02T14:00:17.541156+00:00",
+  "market_context": "Pre-market futures are split. Dow futures are up about 0.4-0.5% on healthcare and financials, while Nasdaq-100 futures are down 0.5-1.0%. AI and chip stocks are weak after Marvell's guidance and renewed scrutiny of Nvidia from Jensen Huang's congressional testimony. The 10-year yield is about 5.06% and the market prices a December Fed hike. Oil is up near $96 Brent on Strait of Hormuz tensions. ADP came in at 76K versus 80K expected, and Salesforce and Snowflake report after the close.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261202_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 665.5,
+      "model_reported_price": 670.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Pre-market QQQ is about -0.5% (about $666.6) and Nasdaq-100 futures are down 0.5-1%. Chip stocks are leading the drop: Marvell is down 7-8%, Nvidia is down more than 1%, and Credo is down more than 10%. A 5.06% 10-year yield and a priced-in Fed hike add pressure on rich tech valuations after yesterday's 1.8% QQQ bounce.",
+      "current_price_at_prediction": 670.01,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261202_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 153.5,
+      "model_reported_price": 156.67,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Nvidia is down about 1.7% pre-market after Huang acknowledged some chips were diverted to China in testimony. A disappointing Marvell outlook is also hitting the semiconductor group. The stock bounced 2.7% yesterday, so it is likely to give back some of that gain.",
+      "current_price_at_prediction": 156.67,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261202_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 510.8,
+      "model_reported_price": 509.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "DIA is about +0.5% pre-market (about $511.7), led by healthcare and financials such as Amgen, Merck, JPMorgan and Visa. Rotation out of AI names favors the price-weighted Dow. The Dow is on a six-day win streak, and the main risk is that the gain fades.",
+      "current_price_at_prediction": 509.16,
+      "prev_close": 507.43,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 9.9,
+    "prompt_tokens": 24920,
+    "completion_tokens": 1129,
+    "cost_usd": 0.07113,
+    "finished_at": "2026-12-02T14:00:17.541156+00:00",
+    "normalization_issues": []
+  }
+}

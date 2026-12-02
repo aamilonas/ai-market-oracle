@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-02T14:00:41.974588+00:00",
+  "market_context": "Wednesday is shaping up as a rotation session after Tuesday's rebound: near 8:50 a.m. ET, Dow futures were up 0.7% and S&P 500 futures up 0.2%, but Nasdaq-100 futures were down 0.3% and Nvidia was lower in premarket (finance.yahoo.com). ADP reported 76000 November private-payroll additions versus 80000 expected, while the 10-year Treasury yield stood at 5.06% and markets priced a December Fed hike, favoring Dow resilience but pressuring growth-stock valuations (benzinga.com).",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 740.1,
+      "model_reported_price": 739.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "SPY was indicated at $740.19 premarket and S&P 500 futures were up 0.2%, so the latest post-ADP tape favors a small gain over the $739.05 baseline ([finance.yahoo.com). The nearby $740 options call wall and rising Treasury yields argue for only a marginal advance rather than another rally comparable to Tuesday's 0.84% gain (asleepace.com).",
+      "current_price_at_prediction": 739.05,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 665.0,
+      "model_reported_price": 670.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.61,
+      "reasoning": "QQQ was indicated around $666.64, down 0.50%, and Nasdaq-100 futures were down 0.48%, while MRVL, CRDO and OKTA posted sharp premarket declines (benzinga.com). The pause in the chip and AI rebound, combined with rising rate-hike risk, should erase part of Tuesday's 1.80% QQQ gain.",
+      "current_price_at_prediction": 670.01,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 512.0,
+      "model_reported_price": 509.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.63,
+      "reasoning": "DIA reached $512.35 premarket and Dow futures led with a 0.7% gain while Nasdaq futures declined, showing relative strength in Dow exposure (finance.yahoo.com). ADP's 76000 jobs were only slightly below the 80000 forecast, so DIA should retain most of its premarket gain, although higher yields limit the upside (benzinga.com).",
+      "current_price_at_prediction": 509.16,
+      "prev_close": 507.43,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261202_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 153.8,
+      "model_reported_price": 156.67,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "NVDA was quoted at $154.27, down 1.53%, in premarket as the chip rebound paused and lawmakers criticized Jensen Huang's testimony on national-security risks ahead of another Capitol appearance Thursday (benzinga.com, finance.yahoo.com). With the shares still down 5.1% over five sessions, that headline pressure should produce a close below Tuesday's $156.67 baseline.",
+      "current_price_at_prediction": 156.67,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Modal",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://asleepace.com/daily-report",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://www.qqqwatcher.com/forecast/board/",
+      "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus",
+      "https://chartexchange.com/symbol/nyse-spy/historical/"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 31.9,
+    "prompt_tokens": 4747,
+    "completion_tokens": 4632,
+    "cost_usd": 0.0626988,
+    "finished_at": "2026-12-02T14:00:41.974588+00:00",
+    "normalization_issues": []
+  }
+}

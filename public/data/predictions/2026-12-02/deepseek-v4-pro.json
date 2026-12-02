@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-02",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-02T14:01:01.242378+00:00",
+  "market_context": "Futures mixed: Dow up on value rotation after Buffett's death and permitting reform, while tech sold off on AI concerns and Nvidia scrutiny. ADP payrolls slightly missed estimates, 10-year yield at 5.06%. SPY flat in pre-market, QQQ down 0.5%, DIA up 0.5%.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261202_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 737.0,
+      "model_reported_price": 739.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Pre-market S&P futures near flat, but tech weakness and bearish flow described in The Daily Report suggest a fade of yesterday's bounce. Overbought RSI and mixed sentiment point to a modest decline, though Dow strength limits downside.",
+      "current_price_at_prediction": 739.05,
+      "prev_close": 732.92,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.0,
+      "model_reported_price": 670.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "QQQ RSI(2) extreme at 91, pre-market down 0.5% with Nvidia falling 1.5%. The Daily Report shows a bearish options wall, and AI rally under pressure after CEO scrutiny suggests a sharp reversal from yesterday's overbought level.",
+      "current_price_at_prediction": 670.01,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261202_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 511.0,
+      "model_reported_price": 509.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Dow futures up 0.52%, pre-market DIA up 0.5%. Value rotation favors industrials, and the bipartisan permitting reform bill adds a positive catalyst, while tech selling pushes capital into cyclicals.",
+      "current_price_at_prediction": 509.16,
+      "prev_close": 507.43,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261202_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 153.0,
+      "model_reported_price": 156.67,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Pre-market Nvidia down 1.53% after CEO scrutiny over security risks and Megaspeed ties. The broader AI trade is fading, and overbought conditions add selling pressure, making a continued slide likely.",
+      "current_price_at_prediction": 156.67,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Novita",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://asleepace.com/daily-report",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://www.qqqwatcher.com/forecast/board/",
+      "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus",
+      "https://chartexchange.com/symbol/nyse-spy/historical/"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 53.6,
+    "prompt_tokens": 4668,
+    "completion_tokens": 2704,
+    "cost_usd": 0.01989728,
+    "finished_at": "2026-12-02T14:01:01.242378+00:00",
+    "normalization_issues": []
+  }
+}

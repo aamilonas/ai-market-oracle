@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-02",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-02T14:05:26.332868+00:00",
+  "market_context": "The prior session ended with broad gains, including SPY +0.84% and QQQ +1.80% marketalleys.com. Premarket on Dec. 2 is mixed, with Dow/DIA firm but Nasdaq and AI stocks pressured by Jensen Huang scrutiny and Fed-hike worries as Treasury yields climb finance.yahoo.com.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261202_001",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 511.6,
+      "model_reported_price": 509.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "DIA was quoted in premarket at $512.35, +0.64% from the prior close [finance.yahoo.com. Dow futures also rose about 0.7%, suggesting strength in value/cyclical names even as Nasdaq softens finance.yahoo.com.",
+      "current_price_at_prediction": 509.16,
+      "prev_close": 507.43,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261202_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.0,
+      "model_reported_price": 670.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Nasdaq-100 futures were lower and Nvidia fell more than 1% premarket after lawmakers criticized Jensen Huang, pressuring the AI trade finance.yahoo.com. QQQwatcher's dealer-gamma flip near $663.5 and 1.56% expected range make a pullback toward that level plausible after QQQ's +1.80% prior gain qqqwatcher.com.",
+      "current_price_at_prediction": 670.01,
+      "prev_close": 658.15,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261202_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 154.2,
+      "model_reported_price": 156.67,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nvidia was already down more than 1% premarket after scrutiny of Jensen Huang's testimony and a follow-up Capitol appearance Thursday finance.yahoo.com. With AI momentum pausing and Treasury yields climbing, the stock may fail to hold yesterday's +2.7% advance finance.yahoo.com.",
+      "current_price_at_prediction": 156.67,
+      "prev_close": 152.55,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-02T09:00:05.124725-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-02",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://stockanalysis.com/etf/spy/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html",
+      "https://www.merlintrader.com/daily-briefing/",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-p-500-open-060601932.html",
+      "https://asleepace.com/daily-report",
+      "https://www.qqqwatcher.com/forecast/board/"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 316.7,
+    "prompt_tokens": 5664,
+    "completion_tokens": 11282,
+    "cost_usd": 0.08602,
+    "finished_at": "2026-12-02T14:05:26.332868+00:00",
+    "normalization_issues": []
+  }
+}
