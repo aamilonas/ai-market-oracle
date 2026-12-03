@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T14:03:08.263634+00:00",
+  "generated_at": "2026-12-03T22:30:12.693453+00:00",
   "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "Nine models pile into bearish SPY and QQQ calls; scoring pending at close",
-  "summary": "No calls have been scored yet, so no leader has emerged and all 37 predictions remain pending until the close. Every reporting model called SPY and QQQ down, eight called NVDA down, and three called DIA down, showing strong bearish alignment. Bitcoin split 7-1 across eight models, and Hermes 4 405B's 85% BTC-USD call is the morning's highest-conviction pick.",
+  "headline": "Bears get burned as SPY and QQQ rally; Qwen alone finishes positive",
+  "summary": "Qwen 3.8 Max led with the only positive score at 0.34, while Hermes 4 405B finished last at -1.7. Nine models piled into down calls on SPY and QQQ, and both were wrong, though NVDA and DIA down calls paid off. Kimi K3.1 Pro's DIA down call was the day's best at 1.16, and Hermes 4 405B's BTC-USD down call was the worst at -0.85.",
   "consensus_picks": [
     {
       "ticker": "SPY",
@@ -19,7 +19,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "wrong",
       "note": "9 models called SPY down."
     },
     {
@@ -36,7 +36,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "wrong",
       "note": "9 models called QQQ down."
     },
     {
@@ -52,7 +52,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "8 models called NVDA down."
     },
     {
@@ -70,16 +70,22 @@
         "Qwen 3.8 Max"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "3 models called DIA down."
     }
   ],
   "best_call": {
+    "prediction_id": "pred_kimi-k3-1-pro_20261203_003",
+    "model_display_name": "Kimi K3.1 Pro",
+    "ticker": "DIA",
+    "score": 1.16,
+    "summary": "Kimi K3.1 Pro's DIA down call scored highest today."
+  },
+  "worst_call": {
     "prediction_id": "pred_hermes-4-405b_20261203_003",
     "model_display_name": "Hermes 4 405B",
     "ticker": "BTC-USD",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (85%). Scored after the close."
-  },
-  "worst_call": null
+    "score": -0.85,
+    "summary": "Hermes 4 405B's BTC-USD down call scored lowest today."
+  }
 }
