@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-03T15:00:50.310695+00:00",
+  "market_context": "U.S. stocks opened lower after the NSA encryption warning hit crypto and technology shares, while initial jobless claims of 181000 versus 195000 expected reduced near-term Fed-easing hopes; ISM services and Jensen Huang's Senate testimony remain catalysts (finance.yahoo.com, previct.ai). By 10:00 ET, SPY and QQQ had rebounded sharply from their opening lows and QQQ was positive, but VIX remained up 7.29% and the 10-year yield was 5.07%, arguing for index divergence and choppy trading rather than a broad straight-line selloff.",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 734.5,
+      "model_reported_price": 735.91,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "The bounce from $732.98 to near the $736.41 intraday high reduces immediate downside, but weaker DIA/IWM, the 5.07% 10-year yield, and rising VIX constrain further follow-through. The morning base case was for a modestly weaker session hinging on ISM services, so I expect part of the opening bounce to fade without retesting the morning low ([previct.ai).",
+      "current_price_at_prediction": 735.91,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 670.25,
+      "model_reported_price": 668.44,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "QQQ's reversal from a $663.42 low to near $669 and a positive session is substantially stronger than SPY or DIA. AMD was up 3.68% in the early snapshot and cybersecurity stocks surged following the encryption warning, providing support for continued Nasdaq-100 dip buying (tradytics.com, finance.yahoo.com).",
+      "current_price_at_prediction": 668.44,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261203_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 51500.0,
+      "model_reported_price": 52737.8,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "Bitcoin plunged as much as 13% to around $52000 after the NSA warning, while crypto proxies such as Strategy also tumbled, indicating broad crypto de-risking (finance.yahoo.com). Although BTC has bounced from its $50902.66 low, overhead supply and the unresolved encryption scare should pressure it back below the $52737.80 baseline by 16:00 ET.",
+      "current_price_at_prediction": 52737.8,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261203_004",
+      "ticker": "AAPL",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 343.5,
+      "model_reported_price": 344.89,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "AAPL is down 1.73% today and 3.0% over five days, and its $344.89 price is only slightly above the $344.16 intraday low even as QQQ has turned positive. That persistent relative weakness, alongside declines in other megacaps such as MSFT, AMZN, and META, favors a marginal new low and a soft close.",
+      "current_price_at_prediction": 344.89,
+      "prev_close": 350.95,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Wafer",
+    "web_search": "exa",
+    "citations": [
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "https://previct.ai/terminal",
+      "https://exa.ai/library/news/story/l084zz4v0yvpvs2gv1pshtgcp",
+      "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "https://exa.ai/library/markets/stocks/DIA",
+      "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 38.7,
+    "prompt_tokens": 4962,
+    "completion_tokens": 5865,
+    "cost_usd": 0.059862714,
+    "finished_at": "2026-12-03T15:00:50.310695+00:00",
+    "normalization_issues": []
+  }
+}

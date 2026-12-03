@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-03",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-03T15:00:22.304041+00:00",
+  "market_context": "US stocks opened lower on Thursday. The pressure came from an NSA and Big Tech push for post-quantum encryption, a roughly 3% pre-market drop in Nvidia ahead of Jensen Huang's Senate testimony, and a Salesforce guidance miss. Bitcoin fell about 10-15% to a two-year low near $51-53k after more than $2B in liquidations. SPY has recovered from about -1.2% pre-market to -0.4%, QQQ is positive, and the 10-year yield is about 5.07%. Jobless claims were strong at 181k, a Fed hike is priced in for Dec 8-9, and the jobs report is due Friday.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 737.5,
+      "model_reported_price": 735.91,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "SPY has already recovered from about -1.2% pre-market to -0.4%, and QQQ is positive, which points to dip-buying. Event risk (Huang testimony, NSA headlines) looks mostly priced in, and a mild bounce into Friday's jobs report is slightly more likely than not. Elevated realized volatility and a 5% yield with a Fed hike priced in keep the conviction low.",
+      "current_price_at_prediction": 735.91,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 670.0,
+      "model_reported_price": 668.44,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "QQQ is already +0.33% and holding near the 670-671 resistance despite pre-market futures down about 0.9%, which shows relative strength. Cybersecurity, quantum and software-adjacent AI names are bid. A Huang testimony relief could lift the chip drag, though a failed break of resistance is a risk.",
+      "current_price_at_prediction": 668.44,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261203_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 53600.0,
+      "model_reported_price": 52737.8,
+      "timeframe": "end_of_day",
+      "confidence": 0.53,
+      "reasoning": "BTC dropped as much as 15% on the NSA post-quantum fears and hit a day low near $50.9k. It is trading around its $52.9k realized price, and officials and Coinbase say there is no immediate threat to Bitcoin's cryptography. A modest relief bounce after the $2B liquidation flush is slightly more likely than a continued slide, but headline and ETF-outflow risk remains high.",
+      "current_price_at_prediction": 52737.8,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 13.1,
+    "prompt_tokens": 43525,
+    "completion_tokens": 1465,
+    "cost_usd": 0.1217,
+    "finished_at": "2026-12-03T15:00:22.304041+00:00",
+    "normalization_issues": []
+  }
+}

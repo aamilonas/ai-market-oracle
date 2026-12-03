@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-03T15:00:31.127091+00:00",
+  "market_context": "Markets are under pressure from encryption security fears impacting tech and crypto, with Nvidia CEO testimony and NSA warnings driving volatility. Early session shows SPY down 0.4%, QQQ up 0.3%, and major tech stocks mostly lower amid risk-off sentiment.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 732.5,
+      "model_reported_price": 735.91,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Encryption fears and tech sector weakness are likely to persist through the session, with SPY already showing early declines. The VIX is up 7.29% indicating increased market anxiety that should weigh on broad indices.",
+      "current_price_at_prediction": 735.91,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 662.0,
+      "model_reported_price": 668.44,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Tech stocks are bearing the brunt of encryption concerns, with major components like AAPL, MSFT, and NVDA down significantly. Despite QQQ's slight early gain, the sector's vulnerability to security issues suggests further downside pressure.",
+      "current_price_at_prediction": 668.44,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261203_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 51500.0,
+      "model_reported_price": 52737.8,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Crypto has been hit hardest by encryption fears with BTC already down over 10% today. The NSA's warning about AI breaking cryptography creates fundamental uncertainty that should continue driving prices lower through the session.",
+      "current_price_at_prediction": 52737.8,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261203_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 145.0,
+      "model_reported_price": 149.1,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Nvidia faces dual pressures from CEO testimony risks and broader tech weakness from encryption concerns. Despite prepared statements, live testimony could introduce volatility, and the stock is already down 1.7% in early trading.",
+      "current_price_at_prediction": 149.1,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://previct.ai/terminal",
+      "https://www.benzinga.com/quote/SPY",
+      "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "https://candorwire.com/traders-corner/traders-corner-2026-12-03/",
+      "https://www.wallstsavage.com/morning-market-notes-12-03-26/",
+      "https://www.merlintrader.com/daily-briefing/",
+      "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 20.2,
+    "prompt_tokens": 5001,
+    "completion_tokens": 512,
+    "cost_usd": 0.013537,
+    "finished_at": "2026-12-03T15:00:31.127091+00:00",
+    "normalization_issues": []
+  }
+}

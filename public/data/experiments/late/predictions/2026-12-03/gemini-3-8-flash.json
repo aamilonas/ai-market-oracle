@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-03T15:00:42.541943+00:00",
+  "market_context": "Markets face risk-off sentiment on Thursday as 10-year Treasury yields hold at 5.07% following surprisingly tight initial jobless claims of 181000, increasing expectations of a Fed rate hike next week. Tech sentiment is weighed down by Jensen Huang's high-stakes Senate testimony regarding China export controls and a joint NSA/Big Tech warning on quantum decryption risks, which triggered a massive sell-off in cryptocurrencies.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 733.5,
+      "model_reported_price": 735.91,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "SPY is hovering narrowly above its 200-day moving average of $734.17 amid hawkish pressure from 10-year yields holding at 5.07% after jobless claims dropped to 181000. With mega-caps like AAPL, MSFT, and META down more than 1.5% and VIX elevated near 19.7, broad market selling is expected to retest session lows into the afternoon.",
+      "current_price_at_prediction": 735.91,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.2,
+      "model_reported_price": 668.44,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "QQQ is trading near its daily peak of $669.00 in sharp divergence to its largest components, as AAPL, MSFT, NVDA, and AMZN are all down between 1.5% and 1.8%. This cap-weighted dislocation is likely to correct downward as morning rotation into cybersecurity fades and higher yields continue to pressure valuation multiples.",
+      "current_price_at_prediction": 668.44,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261203_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 147.2,
+      "model_reported_price": 149.1,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Jensen Huang's public testimony before the Senate Banking Committee regarding chip diversions to China introduces acute headline and regulatory risk throughout the session. Contradictory statements under oath highlighted by lawmakers will keep institutional buyers on the sidelines, steering the stock back toward the morning low of $146.10.",
+      "current_price_at_prediction": 149.1,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261203_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 51600.0,
+      "model_reported_price": 52737.8,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "Bitcoin has tumbled over 10% following the NSA advisory and tech coalition push toward post-quantum encryption, triggering widespread concern over cryptographic security standards. The modest rebound from the $50902 intraday low lacks volume support and will likely fade as broader macro liquidity conditions remain tight.",
+      "current_price_at_prediction": 52737.8,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 33.3,
+    "prompt_tokens": 1677,
+    "completion_tokens": 3945,
+    "cost_usd": 0.0860515,
+    "finished_at": "2026-12-03T15:00:42.541943+00:00",
+    "normalization_issues": []
+  }
+}

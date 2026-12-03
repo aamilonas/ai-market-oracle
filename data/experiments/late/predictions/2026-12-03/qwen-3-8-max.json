@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-03",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-03T15:04:19.276508+00:00",
+  "market_context": "Risk-off conditions are showing after the NSA warned that AI may weaken encryption, bitcoin plunged and crypto-linked stocks tumbled finance.yahoo.com, while initial jobless claims fell to 181000 and the 10-year yield is 5.07%, reducing near-term easing expectations benzinga.com. QQQ is holding slightly positive amid rotation, but SPY, DIA and IWM remain below prior closes and volatility is higher tradytics.com, previct.ai.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 734.9,
+      "model_reported_price": 735.91,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "SPY remains below the prior close and below the 738.85 level that would flip the session's base case, so the path of least resistance is lower [previct.ai. The encryption warning, crypto plunge and stronger-than-expected jobless claims keep broad equity risk appetite weak into the close finance.yahoo.com, benzinga.com.",
+      "current_price_at_prediction": 735.91,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261203_002",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 508.7,
+      "model_reported_price": 509.55,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "DIA is trading below its prior close and premarket weakness in the Dow was flagged as investors reacted to encryption/crypto risk and Nvidia testimony concerns exa.ai, finance.yahoo.com. The firm labor print and 5.07% 10-year yield reduce the chance of an easing-driven rebound, so DIA likely ends a little lower than the 10:00 level benzinga.com.",
+      "current_price_at_prediction": 509.55,
+      "prev_close": 512.61,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261203_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 52250.0,
+      "model_reported_price": 52737.8,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "Bitcoin has already dropped more than 10% as the NSA encryption warning hit crypto assets and Strategy tumbled, showing forced risk reduction is active finance.yahoo.com, benzinga.com. With volatility higher and no clear stabilization catalyst, BTC could grind lower toward the low-$52k area by the close previct.ai.",
+      "current_price_at_prediction": 52737.8,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "https://previct.ai/terminal",
+      "https://exa.ai/library/news/story/l084zz4v0yvpvs2gv1pshtgcp",
+      "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "https://exa.ai/library/markets/stocks/DIA",
+      "https://www.investopedia.com/5-things-to-know-stock-market-december-03-2026-12294159"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 248.1,
+    "prompt_tokens": 5730,
+    "completion_tokens": 9923,
+    "cost_usd": 0.077998,
+    "finished_at": "2026-12-03T15:04:19.276508+00:00",
+    "normalization_issues": []
+  }
+}

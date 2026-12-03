@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-03T15:00:30.915830+00:00",
+  "market_context": "Risk appetite is under pressure after the NSA warning that AI-related advances could threaten cryptographic systems, driving a sharp crypto selloff and elevating volatility. Initial jobless claims fell to 181000, reinforcing a tight labor market ahead of Friday's jobs report and keeping rate-sensitive equities vulnerable; ISM Services was due at 10:00 AM ET.",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 733.6,
+      "model_reported_price": 735.91,
+      "timeframe": "end_of_day",
+      "confidence": 0.61,
+      "reasoning": "The broad market remains risk-off, with SPY already below its prior close, VIX up 7.29%, and small caps and the Dow underperforming. The crypto shock and very low 181000 jobless-claims reading leave limited support for a sustained afternoon rebound before Friday's payrolls release.",
+      "current_price_at_prediction": 735.91,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 664.9,
+      "model_reported_price": 668.44,
+      "timeframe": "end_of_day",
+      "confidence": 0.59,
+      "reasoning": "QQQ's early gain contrasts with declines in several mega-cap technology stocks, including Apple, Microsoft, Nvidia, Amazon, and Meta. The encryption-security scare directly challenges the AI and technology complex, so the Nasdaq's move near its intraday high is likely to fade into the close.",
+      "current_price_at_prediction": 668.44,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261203_003",
+      "ticker": "AAPL",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 342.4,
+      "model_reported_price": 344.89,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "Apple is already down 1.73% and trading near the low of its intraday range, showing persistent selling rather than a quick opening washout. The NSA-linked warning increases focus on device, browser, and platform security exposure, which is a continuing headwind for large consumer-technology names today.",
+      "current_price_at_prediction": 344.89,
+      "prev_close": 350.95,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261203_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 51300.0,
+      "model_reported_price": 52737.8,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "Bitcoin has fallen more than 10% from the stated prior close after the cryptography threat triggered a broad liquidation in crypto assets. With the live price still close to the session low and the catalyst directly questioning long-term cryptographic resilience, selling pressure is likely to persist through the U.S. afternoon.",
+      "current_price_at_prediction": 52737.8,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T10:00:04.575250-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 21.7,
+    "prompt_tokens": 22592,
+    "completion_tokens": 1016,
+    "cost_usd": 0.080286,
+    "finished_at": "2026-12-03T15:00:30.915830+00:00",
+    "normalization_issues": []
+  }
+}
