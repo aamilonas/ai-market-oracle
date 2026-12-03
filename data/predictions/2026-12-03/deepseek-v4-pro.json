@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-03T14:01:05.661224+00:00",
+  "market_context": "On Dec 3, 2026, U.S. stock futures fell sharply after CISA and NSA warned of AI-found encryption flaws, triggering a 12% Bitcoin crash and broad risk-off sentiment. Nvidia CEO Jensen Huang's Senate testimony added to tech regulatory worries. Pre-market SPY -0.9%, QQQ -0.9%, VIX surged above 20.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 731.5,
+      "model_reported_price": 738.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "S&P 500 futures fell 0.93% on encryption fears and NVDA hearing uncertainty. Pre-market SPY was ~$732.26 [candorwire.com, and negative gamma with GEX flip at $735.9 may accelerate selling qqqwatcher.com. With VIX above 20 and crypto plunging, risk-off likely persists into close.",
+      "current_price_at_prediction": 738.86,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 658.0,
+      "model_reported_price": 666.26,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nasdaq 100 futures down 0.79% as tech stocks were hit by the crypto sell-off and NVDA regulatory scrutiny. QQQ pre-market was ~$660.19 candorwire.com, and elevated VXN (26.5) with a 1.47% expected intraday range suggests further downside qqqwatcher.com.",
+      "current_price_at_prediction": 666.26,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261203_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 506.5,
+      "model_reported_price": 512.61,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Dow futures dropped 0.93% in a broad market sell-off tradepatternlab.com. Pre-market DIA fell to ~$507.73 benzinga.com, ending its seven-day winning streak. Defensive rotation into bonds (yield fell to 5.02%) adds pressure on equities.",
+      "current_price_at_prediction": 512.61,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261203_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50500.0,
+      "model_reported_price": 52378.34,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Bitcoin plunged ~12% after CISA/NSA warned AI found weaknesses in cryptography, directly threatening crypto security finance.yahoo.com. Related stocks like Strategy (-15%) and Coinbase (-12.9%) cratered, and with no bullish catalyst, BTC likely extends losses toward $50K.",
+      "current_price_at_prediction": 52378.34,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Relace",
+    "web_search": "exa",
+    "citations": [
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "https://www.qqqwatcher.com/forecast/board/",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "https://tradepatternlab.com/briefing",
+      "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "https://candorwire.com/traders-corner/traders-corner-2026-12-03/"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 55.8,
+    "prompt_tokens": 4536,
+    "completion_tokens": 4443,
+    "cost_usd": 0.01765301632,
+    "finished_at": "2026-12-03T14:01:05.661224+00:00",
+    "normalization_issues": []
+  }
+}

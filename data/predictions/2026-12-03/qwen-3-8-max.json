@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-03T14:03:03.346396+00:00",
+  "market_context": "Pre-market risk-off is dominated by NSA/CISA warnings that AI has exposed weaknesses in some encryption systems, driving bitcoin and crypto-linked stocks sharply lower while lifting cybersecurity and quantum names finance.yahoo.com finance.yahoo.com. Index futures are down about 0.8%-1.3%, VIX is above 20, and Nvidia CEO testimony adds policy uncertainty tradepatternlab.com tapeboard.com. Negative dealer gamma near the SPY/QQQ opens can amplify downside if prices stay below key flip levels qqqwatcher.com.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 732.6,
+      "model_reported_price": 738.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "SPY premarket quotes show about a 1% hole, with Tapeboard listing SPY at 731.10 and Benzinga near $731.95 [tapeboard.com benzinga.com. The encryption-driven risk-off and negative SPY gamma below the 735.9 flip argue for a close below the prior close, though not necessarily at the premarket lows qqqwatcher.com.",
+      "current_price_at_prediction": 738.86,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 659.8,
+      "model_reported_price": 666.26,
+      "timeframe": "end_of_day",
+      "confidence": 0.72,
+      "reasoning": "Nasdaq futures and premarket QQQ are lower around 0.8%-1.3% after the encryption warning, with QQQ quoted at 659.26 finance.yahoo.com tapeboard.com. QQQ's negative gamma and 666.5 flip make a recovery above yesterday's close unlikely, so I expect a close near the premarket weakness qqqwatcher.com.",
+      "current_price_at_prediction": 666.26,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261203_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 508.0,
+      "model_reported_price": 512.61,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Dow futures fell about 0.9%-1.2% and DIA premarket was around 507.4-507.7 finance.yahoo.com tapeboard.com. Broad risk aversion from bitcoin's plunge should keep DIA lower despite any defensive rotation tradepatternlab.com.",
+      "current_price_at_prediction": 512.61,
+      "prev_close": 509.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261203_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 148.2,
+      "model_reported_price": 151.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "NVDA is weak premarket, down about 2%-3% as Jensen Huang faces Senate questioning on China diversion allegations finance.yahoo.com tapeboard.com. Even if the prepared statement denies wrongdoing, regulatory overhang can keep the stock below its prior close through the close finance.yahoo.com.",
+      "current_price_at_prediction": 151.72,
+      "prev_close": 156.42,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html",
+      "https://www.qqqwatcher.com/forecast/board/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://tradepatternlab.com/briefing",
+      "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "https://tapeboard.com/blog/edition/2026-12-03"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 173.4,
+    "prompt_tokens": 5238,
+    "completion_tokens": 6848,
+    "cost_usd": 0.058564,
+    "finished_at": "2026-12-03T14:03:03.346396+00:00",
+    "normalization_issues": []
+  }
+}

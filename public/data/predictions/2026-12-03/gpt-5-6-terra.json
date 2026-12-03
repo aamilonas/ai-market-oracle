@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-03T14:00:29.925586+00:00",
+  "market_context": "Risk appetite is weak before the open: S&P and Nasdaq futures were reported lower, the VIX is up 12.68%, the 10-year Treasury yield is 5.03%, and BTC-USD has fallen 11.02% on encryption-security fears. Initial jobless claims fell to 181000, reinforcing a resilient labor market and rate-pressure concerns ahead of the 10:00 AM ET ISM Services release and Friday's jobs report; Nvidia also remains under intensifying congressional scrutiny.",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 731.5,
+      "model_reported_price": 738.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.63,
+      "reasoning": "Premarket reports indicated broad index-futures weakness while the VIX jumped and the 10-year yield held above 5%. The 181000 jobless-claims result supports a higher-for-longer rate interpretation, and the 10:00 AM ISM Services report creates additional downside-event risk during the session.",
+      "current_price_at_prediction": 738.86,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 656.0,
+      "model_reported_price": 666.26,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Nasdaq exposure is particularly vulnerable because Nvidia fell 3.0% in the prior session and another 0.9% after hours as congressional scrutiny widened around export controls and accounting disclosures. Elevated yields, the sharp crypto deleveraging move, and AI-sector headline risk should keep pressure on growth multiples.",
+      "current_price_at_prediction": 666.26,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261203_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 147.4,
+      "model_reported_price": 151.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "AP reported Nvidia's inquiry widening, with lawmakers focused on CEO Jensen Huang, export-control compliance, and alleged chip-sales issues; the stock was also lower after hours following Wednesday's 3% decline. The company-specific hearing and investigation headlines create a downside catalyst beyond the broader weak-tech backdrop.",
+      "current_price_at_prediction": 151.72,
+      "prev_close": 156.42,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261203_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50750.0,
+      "model_reported_price": 52378.34,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "BTC-USD has already broken sharply lower amid fear that AI advances could undermine cryptography, and the day range shows a low near $50903. Although agencies said there is not yet an immediate widespread cryptographic threat, forced deleveraging and uncertainty can sustain selling into the U.S. equity session.",
+      "current_price_at_prediction": 52378.34,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 22.5,
+    "prompt_tokens": 22747,
+    "completion_tokens": 1301,
+    "cost_usd": 0.08389,
+    "finished_at": "2026-12-03T14:00:29.925586+00:00",
+    "normalization_issues": []
+  }
+}

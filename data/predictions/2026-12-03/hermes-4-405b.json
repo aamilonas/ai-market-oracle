@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-03",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-03T14:00:21.973672+00:00",
+  "market_context": "Markets face significant pressure from encryption security fears triggered by US agency warnings about AI vulnerabilities, causing sharp crypto sell-offs and tech stock declines. Nvidia CEO testimony and economic data including jobless claims will be key market movers today.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 730.0,
+      "model_reported_price": 738.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "US agencies' encryption warnings have triggered broad market anxiety, with S&P futures down over 1% pre-market. The VIX spike to 20.71 indicates elevated fear that should pressure SPY downward throughout the session.",
+      "current_price_at_prediction": 738.86,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 655.0,
+      "model_reported_price": 666.26,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Tech stocks are bearing the brunt of encryption concerns with Nasdaq futures down over 1.3%. Nvidia's ongoing regulatory scrutiny adds sector-specific pressure, making QQQ particularly vulnerable to deeper losses.",
+      "current_price_at_prediction": 666.26,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261203_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50000.0,
+      "model_reported_price": 52378.34,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Bitcoin has already plunged over 11% today on encryption vulnerability news, with technical breakdowns and panic selling likely to continue. The severity of the security warnings suggests further downside to test key psychological support levels.",
+      "current_price_at_prediction": 52378.34,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261203_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 145.0,
+      "model_reported_price": 151.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nvidia faces dual pressures from encryption concerns affecting all tech stocks and its CEO's Senate testimony on chip diversion allegations. The pre-market decline indicates investor caution that should persist through the session.",
+      "current_price_at_prediction": 151.72,
+      "prev_close": 156.42,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html",
+      "https://www.qqqwatcher.com/forecast/board/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://tradepatternlab.com/briefing",
+      "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "https://tapeboard.com/blog/edition/2026-12-03"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 14.5,
+    "prompt_tokens": 4544,
+    "completion_tokens": 495,
+    "cost_usd": 0.013029,
+    "finished_at": "2026-12-03T14:00:21.973672+00:00",
+    "normalization_issues": []
+  }
+}

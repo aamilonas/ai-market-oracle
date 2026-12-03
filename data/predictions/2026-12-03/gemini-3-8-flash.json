@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-03",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-03T14:01:10.016049+00:00",
+  "market_context": "US markets face pre-market selling pressure driven by a jump in the 10-year Treasury yield above 5.03% and a 12.7% spike in the VIX to 20.71. Tech sentiment is especially weighed down by Jensen Huang's scheduled Senate testimony regarding chip export diversion and an NSA post-quantum encryption advisory that triggered severe crypto liquidations.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261203_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 734.8,
+      "model_reported_price": 738.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.72,
+      "reasoning": "SPY traded down to around $735.12 pre-market as rising yields and elevated volatility sap risk appetite. With tech bellwethers under pressure and key economic releases including the ISM services index due at 10:00 AM ET, the index is likely to close lower on the session.",
+      "current_price_at_prediction": 738.86,
+      "prev_close": 739.05,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261203_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 662.5,
+      "model_reported_price": 666.26,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "QQQ showed pre-market weakness slipping to $663.76 amid sector-wide drags from semiconductors and software. Regulatory scrutiny surrounding AI hardware export compliance and high borrowing costs will continue to weigh on high-multiple tech names through the close.",
+      "current_price_at_prediction": 666.26,
+      "prev_close": 670.01,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261203_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 148.8,
+      "model_reported_price": 151.72,
+      "timeframe": "end_of_day",
+      "confidence": 0.74,
+      "reasoning": "Nvidia shares dropped toward $149.08 in pre-market action following reports that CEO Jensen Huang acknowledged chips were diverted to China. Huang's public testimony before the Senate Banking Committee at 10:00 AM ET presents ongoing headline risk that will keep shares suppressed.",
+      "current_price_at_prediction": 151.72,
+      "prev_close": 156.42,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261203_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 53400.0,
+      "model_reported_price": 52378.34,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Bitcoin has begun rebounding from overnight panic lows near $50900 after more than $1.85 billion in leveraged longs were flushed out. As cybersecurity experts and US agencies clarify that the post-quantum advisory presents no immediate breach threat to blockchains, prices are stabilizing back toward mid-$53000 levels.",
+      "current_price_at_prediction": 52378.34,
+      "prev_close": 58867.99,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-03T09:00:04.882796-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG41vfS_JJQqx49UWf5YnfH_dzYQJ1rFroYmivHSnnE_5yAR4TjQe2GKWxiant1INotR8_qIMMU-iuPbqVjifY4vK7KB_f6qsWs8NlCCuNYpqeT0MN8aoFtp42nkDceDvQ9tEnCD93deOrfqgK91H8oiyAl9VMJdrGG6iyU4Vfww_A8ekJ7fhXMuaL9Dl0e7tRTzwpLwjzjlAyvwVVFi6I=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFejBRvB8tf-ZxY4unm77an_7Ri1w3iBWPDwV_p3oyH-D30bwGgSxPGBzDbk1-wkuSnpbrGmfUdowGk7lrWISRPcDdLSDQ5I464lkZe5nXhCVDymfKOwSdVFXwtfULE2OGpBihq6XXn-e7e16lXHacMwhN4-U2q3d5x8sVIQssh0B1M_2qFIQxS-rl6Y8guDfBtpguVb7iMe-9lhBcbqS4OAJlrQLAIlubXzHvOhEx70Q==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJDy7hby4gEJqbH0zQzKqYw-7RPdLw1zVxHw0Ofd9n_JmSCFqUbwsDMnjIZ3XVA2X2xhfAnQN8fyU-ablZJXZhI_szlZS5MjdfrgZZjg0-yJ6pXDmpoW9ODrclW2lCMct-xafi8edyyTNdVq3uR-d8DbZ13Db2tzFktjTfaLIKpRYYyGtalQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDIr-KFxxkHLvrdEiGEn8IYGbc5WcQCDoo7EXvtN31vgTiGGUoYHSDSCm8GUGtN0e9ZOydWO_Xpr-0LY8dFs5h4CMw2EmRaHG7j4JMpCgb86v1CZChRbvkp5UcBKFysDo6xfiGlLRPq-lqJbgYx_E4dT0Dh3zCz0eK3oqvqHRjugglrm9SAhn4C5gtFwTAH2CXeCc6CGFiJqBDYKt9nMWSN0AEHu2FgNj0HBqrKslUu5G7Cro4kv7ffwTiTmNw6b03uzBCtyhuJE1ME3QWng==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv-YIVuf34hargctpU4QokQl7LisaLQbR-8uH5gL63dEnBSCW7cjEzktV8_KdnEZWSo2nrP-lApLuiAZ4ms32jcNTcm-76vanYxhA9LcFd1AEErNTMRXhK9UuAyRzADAmWrOkCOt-vfo0bazQ_-tcuoWKb3Po-nCOY_EeUXSvLaao=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlklFsp64NnLJcY5mW96nPxN5ZTUuuMW7XQJ_8h7BsHO1_CGefCPBqdOZj6kvX0JxkOYDNW8DdpSXFGLv286fOMyBvH9uXM8nnYNcVUQjj92q2D_7A0GYd7qw8_nF-aXZqpdGRRu1YR4do1pha7vdaTlObMuXmWLN9vnGx9PQZsuhS72B-nwDfmV_c-QTpGdLZZiBpXUG1",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBmrLdZItXVXxv-i7GbhGKjryVNBh6zcWL4wiwoiuvtMfc0WsjL9lruKjA7Br9EEwD_-fSlGHhnhLXhHtq-BXMQGm_vdmT2tMNoUXEJG4cg0dtscmwtVD9k7TA6DfeVV69bjpYEMOT4dqHsyRK6Lp32k3gMvVnI1WXWeOHyzoHt_OfU2Qz5WjuOQ=="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 62.5,
+    "prompt_tokens": 1361,
+    "completion_tokens": 4110,
+    "cost_usd": 0.08643325,
+    "finished_at": "2026-12-03T14:01:10.016049+00:00",
+    "normalization_issues": []
+  }
+}
