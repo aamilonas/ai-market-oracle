@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-04T15:01:10.633857+00:00",
+  "market_context": "US stocks opened mixed as AI fears flared after a report that OpenAI's revenue growth stalled, combined with a surprise November jobs decline of 6000. Tech shares are selling off sharply, while Dow and small caps are resilient. The Fed is still expected to raise rates next week, keeping pressure on growth stocks.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 730.8,
+      "model_reported_price": 732.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "The S&P 500 ETF has been drifting lower since the open, weighed by tech losses. While the Dow is positive, the broad market pressure from AI concerns and a hawkish Fed outlook is likely to keep SPY in the red, though the downside may be limited by rotation into value sectors. [finance.yahoo.com",
+      "current_price_at_prediction": 732.12,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261204_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 656.5,
+      "model_reported_price": 658.4,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "The Nasdaq-100 is under severe selling pressure as AI-related stocks like NVDA and AMD plunge over 7% on the OpenAI revenue miss and Bill Gates' caution. The index is breaking below key intraday levels with high volume, indicating momentum-driven selling into the close. stocktitan.net",
+      "current_price_at_prediction": 658.4,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261204_003",
+      "ticker": "IWM",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 279.0,
+      "model_reported_price": 277.93,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "The Russell 2000 is rising as investors rotate out of large-cap tech into smaller, domestically-focused companies. The weak jobs data may eventually ease rate hike expectations, benefiting small caps. IWM is showing relative strength and could extend gains. marketwatch.com",
+      "current_price_at_prediction": 277.93,
+      "prev_close": 276.71,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261204_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 137.5,
+      "model_reported_price": 139.3,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Nvidia is the epicenter of the AI sell-off, with shares down over 7% at 10 AM after the OpenAI revenue report and CEO testimony. The stock is making fresh session lows on heavy volume, and sentiment is distinctly negative, making a further slide likely. stocktitan.net",
+      "current_price_at_prediction": 139.3,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Relace",
+    "web_search": "exa",
+    "citations": [
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://previct.ai/terminal",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 61.8,
+    "prompt_tokens": 5002,
+    "completion_tokens": 4582,
+    "cost_usd": 0.01823061236,
+    "finished_at": "2026-12-04T15:01:10.633857+00:00",
+    "normalization_issues": []
+  }
+}

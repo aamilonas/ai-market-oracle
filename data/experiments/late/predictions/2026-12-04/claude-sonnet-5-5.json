@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-04T15:00:17.932907+00:00",
+  "market_context": "Nasdaq futures and the Nasdaq fell sharply at the open. A Semafor report said Nvidia would miss its 10-Q deadline, and a WSJ report said OpenAI's revenue run rate was about 20% below internal guidance. The November jobs report was weak (-6k vs +90k expected), which pulled the 10-year yield down to about 5.0%. A Fed hike is still expected next week. Money is rotating out of AI and chip names into cyclicals: the Dow and small caps are flat to up while QQQ is down about 2%. Bitcoin is under pressure after an NSA encryption/quantum warning.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 660.5,
+      "model_reported_price": 658.4,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "QQQ is down 2% and sits near its low of the day ($656.21) after headline-driven selling at the open. Headline-driven AI selloffs often retrace part of the move intraday, and the 10-year yield fell about 8bp on the weak payrolls. The OpenAI and Nvidia news is still unresolved, so I'm only modestly confident in a small bounce.",
+      "current_price_at_prediction": 658.4,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 141.5,
+      "model_reported_price": 139.3,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "NVDA is down 7.5% on the Semafor report of a delayed 10-Q and is trading close to the day's low ($138.33). A partial bounce is plausible if a filing date or explanation emerges. The Dec 10 congressional inquiry and the AI-sentiment overhang cap the upside.",
+      "current_price_at_prediction": 139.3,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50200.0,
+      "model_reported_price": 51394.0,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "BTC is down 14% over 5 days after the NSA/AI-quantum encryption warning, with money rotating from crypto into gold. Risk-off sentiment in tech is spilling into crypto, and the trend is still down with no clear catalyst for a rebound.",
+      "current_price_at_prediction": 51394.41,
+      "prev_close": 52760.89,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_004",
+      "ticker": "IWM",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 278.8,
+      "model_reported_price": 277.93,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Small caps are holding gains (+0.44%) while AI and mega-cap tech sell off, which fits the rotation theme. Falling yields after the weak jobs report also help small caps. The Fed hike next week limits how far it can run.",
+      "current_price_at_prediction": 277.93,
+      "prev_close": 276.71,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 11.3,
+    "prompt_tokens": 21596,
+    "completion_tokens": 1252,
+    "cost_usd": 0.065712,
+    "finished_at": "2026-12-04T15:00:17.932907+00:00",
+    "normalization_issues": []
+  }
+}

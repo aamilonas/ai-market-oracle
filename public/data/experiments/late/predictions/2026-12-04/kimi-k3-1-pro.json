@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-04T15:00:32.739046+00:00",
+  "market_context": "OpenAI's reported $50 billion annualized revenue run rate was flat over two months and 20% below internal guidance, sparking semiconductor-led selling; November payrolls also contracted by 6000 versus 90000 expected, while the Fed remained on course for a rate hike finance.yahoo.com. At 10:00 ET, QQQ is down 2.05% and NVDA is down 7.48%, while DIA and IWM remain positive, indicating rotation away from AI rather than indiscriminate selling; the 5.01% 10-year yield and rising VIX argue against assuming a full technology recovery.",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 655.5,
+      "model_reported_price": 658.4,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "QQQ's opening rebound to $663.55 faded back toward its $656.21 session low, showing that buyers have not yet absorbed the AI-driven selling [exa.ai. The OpenAI revenue shortfall directly challenges the AI-capex narrative, and the prevailing market brief calls for rotation into other groups rather than a clean technology recovery previct.ai.",
+      "current_price_at_prediction": 658.4,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 730.5,
+      "model_reported_price": 732.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "SPY faded from $735.87 shortly after the open to $732.12, with its rebound attempts losing momentum near the session low exa.ai. Continued megacap-technology weakness should exert additional pressure, although positive DIA and IWM performance limits the expected decline.",
+      "current_price_at_prediction": 732.12,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 513.0,
+      "model_reported_price": 511.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "DIA remains slightly positive while QQQ is down more than 2%, consistent with investors rotating away from AI-linked stocks rather than exiting equities broadly finance.yahoo.com. Its resilience near $512 despite Microsoft's decline supports a modest finish above the baseline, though the weak payroll report caps upside.",
+      "current_price_at_prediction": 511.99,
+      "prev_close": 511.73,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 138.0,
+      "model_reported_price": 139.3,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "NVDA is down 7.48% and AMD approximately 9%, demonstrating broad semiconductor pressure rather than an isolated stock move tradytics.com. The reported OpenAI revenue shortfall undermines the near-term AI-spending thesis, so sellers are likely to keep NVDA below $139.30; the substantial decline already recorded keeps confidence moderate.",
+      "current_price_at_prediction": 139.3,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+      "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://previct.ai/terminal",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://exa.ai/library/markets/stocks/DIA"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 23.7,
+    "prompt_tokens": 5323,
+    "completion_tokens": 5058,
+    "cost_usd": 0.0681108,
+    "finished_at": "2026-12-04T15:00:32.739046+00:00",
+    "normalization_issues": []
+  }
+}

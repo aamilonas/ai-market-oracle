@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-04T15:03:52.787394+00:00",
+  "market_context": "OpenAI's reported revenue shortfall and Jensen Huang's testimony are pressuring AI/chip names, while November payrolls fell by 6000 and the Fed is still expected to hike, leaving the VIX and 10-year yield elevated (finance.yahoo.com, stocktitan.net). The tape is split, with Nasdaq/semis weak and the Dow relatively resilient (marketwatch.com).",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 731.2,
+      "model_reported_price": 732.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "SPY is trading below its open and near the intraday low shown in [exa.ai, while the OpenAI/AI shock and weak jobs report keep risk appetite fragile (finance.yahoo.com). With VIX higher, the index can finish a little lower than the 10:00 ET baseline.",
+      "current_price_at_prediction": 732.12,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261204_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 656.8,
+      "model_reported_price": 658.4,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "QQQ remains under pressure as Nvidia and other AI-linked names fall after the OpenAI revenue report (finance.yahoo.com), and the intraday data already shows a day low of $656.21 (exa.ai). Semiconductor weakness cited by stocktitan.net supports another leg down.",
+      "current_price_at_prediction": 658.4,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261204_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 512.5,
+      "model_reported_price": 511.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.52,
+      "reasoning": "DIA is holding positive despite tech weakness, consistent with rotation into non-tech/value names described by marketwatch.com. The Tradalytics snapshot also shows DIA with a small positive session change (tradytics.com).",
+      "current_price_at_prediction": 511.99,
+      "prev_close": 511.73,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261204_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50900.0,
+      "model_reported_price": 51394.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "BTC is still in a risk-off trend, with the market block showing a 14.3% five-day decline and macro pressure from higher yields and a higher VIX after the jobs report (finance.yahoo.com). If equity AI weakness persists, bitcoin can drift lower into the close.",
+      "current_price_at_prediction": 51394.41,
+      "prev_close": 52760.89,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026",
+      "https://previct.ai/terminal"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 223.7,
+    "prompt_tokens": 6106,
+    "completion_tokens": 8303,
+    "cost_usd": 0.06903,
+    "finished_at": "2026-12-04T15:03:52.787394+00:00",
+    "normalization_issues": []
+  }
+}

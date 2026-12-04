@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-04",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-04T15:00:30.779236+00:00",
+  "market_context": "Markets are contending with a sharp AI and semiconductor sell-off sparked by reports of OpenAI missing internal revenue targets alongside ongoing congressional and regulatory scrutiny of Nvidia's China sales. Furthermore, November nonfarm payrolls unexpectedly contracted by 6000, signaling labor softening while the 10-year Treasury yield holds near 5.01%. A clear rotation into defensive sectors is insulating the Dow, but tech weakness and rising volatility are driving broader index de-risking heading into the weekend.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261204_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 655.2,
+      "model_reported_price": 658.4,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "The Nasdaq-100 faces severe pressure from mega-cap tech and semiconductor weakness following reports of slowing revenue momentum at OpenAI. With the VIX rising above 19.7 and weekend headline risk looming over AI infrastructure valuations, institutional dip-buying is subdued. Persistent tech outflows are likely to test session lows toward the 4:00 PM close.",
+      "current_price_at_prediction": 658.4,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261204_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 729.8,
+      "model_reported_price": 732.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "While defensive rotation into healthcare, staples, and financials provides some support, the heavy weighting of Mag-7 names is dragging the S&P 500 down. The weak November jobs report (-6000 payrolls) elevates macro growth worries alongside elevated bond yields. Expect broader selling to pull SPY below its morning range support before the closing bell.",
+      "current_price_at_prediction": 732.12,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261204_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 512.9,
+      "model_reported_price": 511.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "The Dow Jones Industrial Average is demonstrating relative strength, remaining green as capital rotates out of high-multiple growth equities into defensive value names. Lower semiconductor exposure shields the index from the day's primary AI headwinds. Positive breadth in industrial and consumer defensive components should support a modestly higher close.",
+      "current_price_at_prediction": 511.99,
+      "prev_close": 511.73,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261204_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 137.5,
+      "model_reported_price": 139.3,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Nvidia is grappling with heavy institutional selling following CEO Jensen Huang's contentious testimony regarding chip diversion and supply chain leaks to China. Compounding this, reports of OpenAI revenue deceleration raise doubts regarding the immediate durability of hyperscaler compute CapEx. Lacking an intraday catalyst and facing regulatory overhang, shares are poised to drift lower toward the session trough.",
+      "current_price_at_prediction": 139.3,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQU-5OqWXusb7_Fj31XPuV8t5IrH2xJAeU71mlDuIFLy1ffzLB6yJc4kgD5agEbaAkUrE47LUJ4i8RECQHcn1IAWaqv3vNQq-4q5cPh8vtjt2ckaqs5NuhcbT7MZuXecbaR-CKA_oNIk-Z3Ho4X4KzlfD0J3QDllsZeWM8sh_QvqeedCi7A0XNFa5ZTX7Vsrs9K5fmRxBKmDADvOxWGEokdOnm2fw_Xz_yfCa7bce75vKWXf_ve4e8jvxudvS_TcLKRgCHZSAYo6ykul2W_alt0gnZ6w==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6q6KbzgGElQoB5YUH-73jk4Mvaar2T5cO0Q4h53qBB_GkpJxkD66Pgr4ImYTpBpYBiap4ItKTVwhmguAiwU3DQ7-kpfb5-KeIs4JPO32GuKlAKGvAK3dlfXNo8hofm8HeyIXhVACMjwuZggi9itBF5cBTiJUFKOOzu8e8JdcQN0ObG_ON",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpAvkSfSyg82Q5lWPnN61TQloHn2jqUoeQoMiqZl1YO5HQkAoNwb_3eJqTuegiL-nHFLMvmH3yRsqfBYR5IIL-JToGguLePWfMlxBjFWWV1xf8UD4tCre9aF2b7_7qWChOEoOnbW60obstV9--HxnHFhYhLbcKfsEYK49FDpOF_vcRsy_gySiSYBJfp7WEbXD47jmgHBOItuQSm0c=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpH8aX6ZhjGcnEzYPiLnETC67etrsE58sT2V-wPfvIOn5djfEbdOj1vh6mhzLfCdbC4DnORobDsOkuCW3AVAcJxZQZurgHaQsq9HB7fB1Ihfnhk5uM_SOhppFLDeRi87oo8ieh6N6LBIDBSM_T8-vegXXAzRRbgcqUhkJm5mMfSK44uH9jWDRu3um7vrIR9slgLVW8SiuwK4Zut0nbwBb0b4339KIrnPMbTBl1Z51RQw62HOyTBw=="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 24.1,
+    "prompt_tokens": 1675,
+    "completion_tokens": 2643,
+    "cost_usd": 0.0391675,
+    "finished_at": "2026-12-04T15:00:30.779236+00:00",
+    "normalization_issues": []
+  }
+}

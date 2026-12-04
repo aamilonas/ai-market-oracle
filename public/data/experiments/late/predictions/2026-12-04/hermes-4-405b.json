@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-04T15:00:30.636552+00:00",
+  "market_context": "Markets are under pressure today with tech stocks leading declines due to OpenAI revenue concerns and broader AI sector fears. The Nasdaq-100 (QQQ) is down over 2% intraday while SPY is down nearly 1%, though small-caps (IWM) and Dow (DIA) are showing relative strength. The weak November jobs report is adding to market uncertainty ahead of next week's expected Fed rate hike.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 728.5,
+      "model_reported_price": 732.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "SPY is already down nearly 1% intraday with tech stocks dragging the market lower on OpenAI concerns. With the weak jobs report adding uncertainty and the Fed expected to hike rates next week, downward pressure is likely to continue through the session.",
+      "current_price_at_prediction": 732.12,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261204_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 650.0,
+      "model_reported_price": 658.4,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "QQQ is down over 2% intraday as tech stocks get hammered on OpenAI revenue concerns and broader AI sector fears. With key components like NVDA down over 7% and MSFT down over 2%, the downward momentum is strong and likely to persist through the session.",
+      "current_price_at_prediction": 658.4,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261204_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 135.0,
+      "model_reported_price": 139.3,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Nvidia is down sharply intraday on OpenAI revenue concerns and CEO Jensen Huang's congressional testimony. The stock is leading the tech selloff and likely to see continued pressure as investors reassess growth expectations for the AI sector.",
+      "current_price_at_prediction": 139.3,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261204_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 514.0,
+      "model_reported_price": 511.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "The Dow is showing relative strength today, trading slightly positive while tech-heavy indices fall. With defensive sectors likely to benefit from the flight to safety amid tech volatility, DIA could grind higher through the session.",
+      "current_price_at_prediction": 511.99,
+      "prev_close": 511.73,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T10:00:04.033645-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://exa.ai/library/markets/stocks/SPY",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data",
+      "https://exa.ai/library/markets/stocks/QQQ",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
+      "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026",
+      "https://previct.ai/terminal",
+      "https://tradytics.com/markets?snapshot=1"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 23.9,
+    "prompt_tokens": 4980,
+    "completion_tokens": 567,
+    "cost_usd": 0.013681,
+    "finished_at": "2026-12-04T15:00:30.636552+00:00",
+    "normalization_issues": []
+  }
+}
