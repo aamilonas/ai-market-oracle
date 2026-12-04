@@ -1,5 +1,5 @@
 {
-  "balance": 32169.25,
+  "balance": 32453.21,
   "starting_balance": 25000,
   "trades": [
     {
@@ -527,11 +527,11 @@
       "date": "2026-12-04",
       "ticker": "NVDA",
       "direction": "down",
-      "entry_price": null,
-      "exit_price": null,
-      "shares": null,
-      "pnl": null,
-      "pnl_pct": null,
+      "entry_price": 140.05,
+      "exit_price": 138.81,
+      "shares": 229,
+      "pnl": 283.96,
+      "pnl_pct": 0.89,
       "models": [
         "Kimi K3.1 Pro",
         "Hermes 4 405B",
@@ -543,7 +543,7 @@
         "GPT-5.6 Terra"
       ],
       "confidence": 0.7363,
-      "status": "OPEN"
+      "status": "CLOSED"
     }
   ]
 }
