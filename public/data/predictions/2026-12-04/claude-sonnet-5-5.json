@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-04",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-04T14:00:21.209047+00:00",
+  "market_context": "November payrolls unexpectedly fell 6000 against about 90000 expected, and unemployment dipped to 4.0%. The Fed is still about 92% priced for a 25bp hike on Dec 9. A WSJ report that OpenAI is missing its Q4 revenue targets hit AI and semiconductor stocks. In the 8:31 AM ET reports, Nasdaq-100 futures were down about 1.4%, S&P 500 futures down about 0.4% and Dow futures up about 0.2%. Nvidia and the chip stocks were down about 4% pre-market, and the Michigan sentiment release is at 10:00 AM.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 663.0,
+      "model_reported_price": 672.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nasdaq-100 futures were down about 1.4% after the OpenAI revenue-miss report, with semiconductors (SOXX) down roughly 4-5% pre-market. The baseline of 672.16 sits well above where futures imply an open, so the gap-down is not yet in the reference price. Dip-buying could trim some of the loss by the close.",
+      "current_price_at_prediction": 672.16,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 735.0,
+      "model_reported_price": 739.18,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "S&P 500 futures were down about 0.4% after the weak jobs print and the tech selloff, and the VIX is rising near 19. Dow strength and rotation out of tech should cushion the index, so I expect a smaller decline than QQQ.",
+      "current_price_at_prediction": 739.18,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261204_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 146.0,
+      "model_reported_price": 150.57,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "NVDA fell more than 4% pre-market after the OpenAI revenue report and Jensen Huang's Senate testimony. The AI-capex doubts hit chips hardest, and the baseline of 150.57 does not yet reflect that drop.",
+      "current_price_at_prediction": 150.57,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 13.4,
+    "prompt_tokens": 22842,
+    "completion_tokens": 1452,
+    "cost_usd": 0.070204,
+    "finished_at": "2026-12-04T14:00:21.209047+00:00",
+    "normalization_issues": []
+  }
+}

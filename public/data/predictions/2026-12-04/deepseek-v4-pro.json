@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-04T14:00:37.601059+00:00",
+  "market_context": "Pre-market on Dec 4 showed steep losses in Nasdaq futures (–1.4%) and moderate losses in S&P 500 futures (–0.3%), while Dow futures edged up (+0.1%) after a shockingly weak November jobs report. The report showed a loss of 6000 jobs vs. an expected gain of 86000, which eased fears of overly aggressive Fed tightening. However, AI‑related stocks were hammered after a report that OpenAI’s revenue run rate was flat at $50B and 20% below internal guidance, along with Bill Gates’ warning to Congress about AI risks.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 735.0,
+      "model_reported_price": 739.18,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "S&P 500 futures trimmed losses but remained lower after the jobs data. The index is heavily weighted to tech, which is under selling pressure from the AI fears; rotation into defensive/value will likely leave SPY moderately lower on the day.",
+      "current_price_at_prediction": 739.18,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261204_002",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 514.5,
+      "model_reported_price": 511.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Dow futures turned positive after the weak payrolls report, suggesting relief that the economy may slow enough to deter aggressive rate hikes, benefiting blue-chip industrials and value. DIA pre-market was quoted higher, and the rotation away from tech favors the Dow.",
+      "current_price_at_prediction": 511.73,
+      "prev_close": 512.61,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261204_003",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 660.0,
+      "model_reported_price": 672.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nasdaq-100 futures were down 1.4% pre-market and the AI sector faces renewed selling after the OpenAI revenue miss and Gates’ warnings. The tech-heavy index is the most exposed to the rotation out of AI names, and a loss of over 1% from the prior close is likely.",
+      "current_price_at_prediction": 672.16,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261204_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 144.0,
+      "model_reported_price": 150.57,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nvidia fell over 4% in pre-market trading as the poster child of the AI trade. With the disappointing OpenAI revenue report and broader AI fears, NVDA is expected to remain under heavy selling pressure throughout the session.",
+      "current_price_at_prediction": 150.57,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Baidu",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+      "https://www.benzinga.com/quote/SPY",
+      "https://www.merlintrader.com/daily-briefing/",
+      "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "https://www.streetinsider.com/Reuters/S%26P+500+futures+trim+losses+after+November+jobs+data/27437689.html",
+      "https://raspberrytrades.com/stock-market-today",
+      "https://quotrend.com/quote/DIA"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 29.8,
+    "prompt_tokens": 4621,
+    "completion_tokens": 1743,
+    "cost_usd": 0.0141244316,
+    "finished_at": "2026-12-04T14:00:37.601059+00:00",
+    "normalization_issues": []
+  }
+}

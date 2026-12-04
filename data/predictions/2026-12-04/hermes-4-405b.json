@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-04T14:00:27.530184+00:00",
+  "market_context": "Markets face downward pressure from AI sector fears following OpenAI's revenue miss and Bill Gates' AI warning, though a softer-than-expected jobs report showing 6000 job losses may ease Fed rate hike concerns. Tech stocks including NVDA, AMD, and AMZN are down in pre-market trading.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 734.0,
+      "model_reported_price": 739.18,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "The SPDR S&P 500 ETF faces downward pressure from tech sector declines and AI concerns, with pre-market futures indicating a 0.5% drop. However, the unexpectedly weak jobs report may limit losses by reducing Fed tightening expectations.",
+      "current_price_at_prediction": 739.18,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261204_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 660.0,
+      "model_reported_price": 672.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nasdaq-100 futures are down 1.6% in pre-market trading due to heavy selling in AI-related stocks like NVDA and AMZN. The OpenAI revenue miss and Gates' AI warning are driving tech sector weakness that will likely persist through the session.",
+      "current_price_at_prediction": 672.16,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261204_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 145.0,
+      "model_reported_price": 150.57,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Nvidia is down over 4% in pre-market trading after OpenAI's revenue miss reignited concerns about the sustainability of the AI investment boom. The stock is likely to extend losses as investors reassess growth expectations for AI chip demand.",
+      "current_price_at_prediction": 150.57,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261204_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50500.0,
+      "model_reported_price": 51811.97,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Bitcoin is already down 1.8% today amid risk-off sentiment driven by tech sector declines. The cryptocurrency is likely to continue facing downward pressure as investors reduce exposure to risk assets given the uncertain market environment.",
+      "current_price_at_prediction": 51811.97,
+      "prev_close": 52760.89,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+      "https://www.benzinga.com/quote/SPY",
+      "https://www.merlintrader.com/daily-briefing/",
+      "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "https://www.streetinsider.com/Reuters/S%26P+500+futures+trim+losses+after+November+jobs+data/27437689.html",
+      "https://raspberrytrades.com/stock-market-today",
+      "https://quotrend.com/quote/DIA"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 17.6,
+    "prompt_tokens": 4624,
+    "completion_tokens": 540,
+    "cost_usd": 0.013244,
+    "finished_at": "2026-12-04T14:00:27.530184+00:00",
+    "normalization_issues": []
+  }
+}

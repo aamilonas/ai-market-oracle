@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-04T14:00:25.785527+00:00",
+  "market_context": "Risk appetite is weak heading into the open: Nasdaq futures were reported down roughly 2% or more after reports that OpenAI's annualized revenue was about $50 billion, nearly 20% below its internal fourth-quarter target, pressuring AI-linked semiconductors. The November employment report showed payrolls falling by 6000 versus expectations for roughly 90000 gains, while the 10-year yield remains near 5.03% and Bitcoin is already down 1.80% over 24 hours.",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 733.2,
+      "model_reported_price": 739.18,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "A weak payrolls surprise adds macro uncertainty ahead of next week's Fed meeting, while the elevated 10-year yield limits the usual rate-sensitive relief rally. Broad futures were already lower before the open, and AI-sector weakness should weigh on the cap-weighted S&P 500 despite some potential rotation into defensives.",
+      "current_price_at_prediction": 739.18,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261204_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 658.4,
+      "model_reported_price": 672.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.71,
+      "reasoning": "The reported OpenAI revenue shortfall directly challenges expectations behind AI infrastructure spending, and Nasdaq futures were reported down more than 2% in premarket trading. QQQ has also risen 6.0% over five days, leaving concentrated mega-cap technology exposed to profit-taking as volatility rises.",
+      "current_price_at_prediction": 672.16,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261204_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 144.1,
+      "model_reported_price": 150.57,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Nvidia was among AI-chip names reported lower by more than 3% premarket after the OpenAI revenue report raised questions about customers' ability to finance compute demand. The company also faces an additional overhang from renewed scrutiny around restricted-chip exports, making it vulnerable to a larger-than-index decline.",
+      "current_price_at_prediction": 150.57,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261204_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 50050.0,
+      "model_reported_price": 51811.97,
+      "timeframe": "end_of_day",
+      "confidence": 0.61,
+      "reasoning": "Bitcoin is already down 1.80% today, trading near the lower half of its intraday range after a 13.6% five-day drop. The combination of falling AI/risk sentiment, a higher-volatility backdrop, and the unexpectedly weak jobs print is likely to sustain liquidation pressure into the U.S. close.",
+      "current_price_at_prediction": 51811.97,
+      "prev_close": 52760.89,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 18.0,
+    "prompt_tokens": 20309,
+    "completion_tokens": 1205,
+    "cost_usd": 0.077862,
+    "finished_at": "2026-12-04T14:00:25.785527+00:00",
+    "normalization_issues": []
+  }
+}

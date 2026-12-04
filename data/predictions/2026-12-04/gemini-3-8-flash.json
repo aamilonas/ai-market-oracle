@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-04",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-04T14:00:49.281036+00:00",
+  "market_context": "Pre-market trading on Friday is dominated by severe risk-off sentiment in technology after a Wall Street Journal report revealed OpenAI missed revenue targets by 20%, alongside fallout from Nvidia CEO Jensen Huang's Senate testimony. Macro headwinds deepened as the November jobs report showed a surprise contraction of 6000 payrolls against expectations of a 90000 gain, sparking growth concerns while persistent inflation keeps Fed policy tight.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261204_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 661.0,
+      "model_reported_price": 672.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "QQQ dropped over 1.7% in pre-market action near $660.50 following reports of slowing AI monetization at OpenAI and broad weakness across mega-cap tech. The unexpected contraction in November nonfarm payrolls (-6000) reinforces risk-off sentiment, ensuring tech shares remain heavily suppressed through today's close.",
+      "current_price_at_prediction": 672.16,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261204_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 144.5,
+      "model_reported_price": 150.57,
+      "timeframe": "end_of_day",
+      "confidence": 0.88,
+      "reasoning": "Nvidia tumbled over 4% in pre-market trade to around $144.40 following Jensen Huang's contentious Senate testimony and concerns that major customer OpenAI's revenue growth has stalled. With heightened regulatory scrutiny and active managers de-risking semiconductor exposure, the stock faces persistent selling pressure during regular hours.",
+      "current_price_at_prediction": 150.57,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261204_003",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 734.5,
+      "model_reported_price": 739.18,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "SPY traded down about 0.55% in pre-market trade, pressing directly against its 200-day moving average near $734.50. Heavy tech drag and the shock jobs report miss will prevent a rebound, leaving the index to close lower despite some rotation into defensive sectors.",
+      "current_price_at_prediction": 739.18,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261204_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 512.6,
+      "model_reported_price": 511.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "DIA showed pre-market resilience, trading up nearly 0.2% as investors rotated capital out of speculative AI names into value and defensive industrial components. With Treasury yields softening following the weak payroll print, traditional blue chips are positioned to finish modestly in the green.",
+      "current_price_at_prediction": 511.73,
+      "prev_close": 512.61,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google AI Studio",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8Rf4HnIJ4aHV15Xojyx7Q20iZzJvWplTNunFqI221kBmmVPKxapwYyt-ScmzgdSXGpqX4LQ5bH7PfCXsJT0BqICzl2ciTyH2DtoPJUPGWaDUl8vUpIwFMwAJrRKGl5jDm0OXMAaXSEF_WxL5rqehx86yuvgst5yviJQNW6-DiPRk=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxKSktfKCGmMahwgdlMiZLI1gtoU6rglbzI3psZRDsny40xNJETSDkIg477d1qVDLK-_HvvUSn5D4gfe2KV3NEE6mJwqNFWmKNT8Wncdhu1UV1gZkj547F2WSKkMVEKVgnqkLL_CIokQmUpJhpgDEIKxmoyhYymc0V6qutN-SydZdzZvB4VBw6AkK0kSFV059B4tsW3389YA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyaxM8Jzp1zh7lJsuAMptRDa2AvNSbkq5NIkqB7GLxLWBpCMSEzKAq9tMqpeuILHQV9drWQirjGo6-mMZTadDWjXrC_69fBbfvQ-u0rHjJuukQTTKVBGuvG3uMx9yfzYQCeUSkxYhKPBwmSbgY2RCBObm2",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4QIPdn7JT1KnR_Er27lEoaCuS6RmsBe8WNJbSU0tjAB9ovqKysUNIPrAkjgm6Wh50N7B3bnTcqJUqrLfSlvaXyUF2zbUrnCTDlGXKNZX-wENED-nR82dmx5q-EFRSUKeIbZiHEJt9eswpo_-mOVABXoUoMK-XXtQ-ppf8AwLGynhTpQcloJe-5DgmWS7GHKN0wz5-GreNw45jg1fCx9dg1w1tTRpN9FPXl0HyGk0beOrFPr0Od7w2p_K9YzUSIdVNk4I-",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU8AOEikPxLGIt76Mjm85uG-lBWBkePf2XlgvoqsjI8EKLarjL-qw3D89tiF3wpzy8zk_7R2Xcy3KhF5dVwoGcF__Uy3mffpgTipxHvMCZejTCPi11GiLoXRSDDjlilLL0ILTgeFSkqG1P_iGJKcYg90nnWJwNCDMbyDXQU4B64BgQ3-KRfLXilo9HyzXyrCVXv4RCWHXbOT8h8DBsq5aExubGBDvKsJh_",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPyG7gCS3eViYf5yJzTP4XqUgYrI_S1EIY2lzdO1zkd-JNg1D0ZfowFNvA2HvU93UbGJkvCjwzqNzGofR3iQyz3aR_0Vpu0HwNdf-skPs7WPobdTZg2rQdipVAmI2Sp1MMqUVAgbn157m24p2ZR2fxlaK93mSYSrkNMZNGZLHaIQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS2FrdeJkEduukX5GUfvaBDOypAktFa8524fobjx_BosaG5yMghWHsL-NLpoCkLSxfpNlcG4bymM2K7NRGu6MTu9Hxv_VibLTmQZUQU9xujUB7FAJxLXRB4f-Ecdq4vPgX7DIMKl2wHS1usA6MV_JUCY1TrMk8Q6WMy8rE8bF0mPNThpGUCIN0Zh624xPVhpIiHX4z9U2Mir_-ovwoyoQ_JLpSN3BZu4n2synUlTBGAYRGsY8nX_XbndoLqHXY2wJfDwUUWplT7rS5Nu5XSEE4s60Rj3LDyDOAyQGn61aWaQ3vYIYQIIOfIU2W",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY3rMQJR7pxYuczg5plQUVi9Utng12CGOxCMB6s9hgEQ2SORgJsNIdpBeEXBTSmf9cuyGRuPqhnixsve6d-Bt1r5j_qePJ0YAz2nrq0DO3KNwNFJrHP7CyvLfZCDGJODAZwCSK3KUO32EjcViZYm1pgribeC40XdDHn5wKXblei8dcqI5Yh3QvHpEmHDfTsZnItbPer6bjIGOMf35NjS_qmqSLf0ZoSVZncCI=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsdWV_BSaRKsBBE8z6zB68hCkjAhzK91L9Y4f_QemDgknxOYN8Ny-ZILX5rKrltb3NdjtMQOl9jdNrp6bJdLl7PMZOibsz51N6fc4ddZThaOyyQ544IcosMuNQ0iYbga9kHIX2l6kD3ZtiWuxpviACygGjcAfsJnZ7Vhr_CXK-IiXeMJgUJPUo1nWsu47FWER_27KsCyTvmsetVq0ZSKXr_ym9_7w0kaPEw9X9_v8="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 41.5,
+    "prompt_tokens": 1877,
+    "completion_tokens": 2975,
+    "cost_usd": 0.068215025,
+    "finished_at": "2026-12-04T14:00:49.281036+00:00",
+    "normalization_issues": []
+  }
+}

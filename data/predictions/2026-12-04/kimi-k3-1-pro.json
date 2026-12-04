@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-04T14:00:31.054067+00:00",
+  "market_context": "Premarket trading is sharply divided: after the November payrolls release, Dow futures were up 0.21%, while S&P 500 and Nasdaq-100 futures were down 0.41% and 1.38%, respectively streetinsider.com. Payrolls fell by 6000 versus expectations for roughly a 90000 gain, but unemployment slipped to 4.0% and Treasury yields declined, cushioning some of the technology-led selloff cnbc.com. The principal drag is renewed concern about AI monetization after OpenAI's reported revenue run rate stalled well below internal guidance.",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 735.75,
+      "model_reported_price": 739.18,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "SPY was quoted at $736.88 premarket, down 0.32% from the $739.18 baseline, while S&P 500 futures remained approximately 0.4-0.5% lower after the jobs data [finance.yahoo.com streetinsider.com. Falling Treasury yields should limit the downside, but the heavyweight AI and technology selloff makes a modestly lower close more likely than a full rebound.",
+      "current_price_at_prediction": 739.18,
+      "prev_close": 738.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 662.0,
+      "model_reported_price": 672.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.77,
+      "reasoning": "Nasdaq-100 futures were down 1.38% at 8:31 ET and approximately 1.6% later, with Nvidia, AMD and Micron each falling more than 3% premarket streetinsider.com finance.yahoo.com. The OpenAI revenue shortfall directly pressures the AI complex, so I expect most of the technology-sector gap lower to persist despite rate-related dip buying.",
+      "current_price_at_prediction": 672.16,
+      "prev_close": 666.26,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_003",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 513.25,
+      "model_reported_price": 511.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Dow futures were up 0.21% after payrolls, and DIA traded at $513.18 premarket versus its $511.73 baseline streetinsider.com finance.yahoo.com. Rotation into defensive names and lower bond yields favor the Dow over technology, although the unexpectedly weak employment print limits my upside target.",
+      "current_price_at_prediction": 511.73,
+      "prev_close": 512.61,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261204_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 145.5,
+      "model_reported_price": 150.57,
+      "timeframe": "end_of_day",
+      "confidence": 0.74,
+      "reasoning": "NVDA fell more than 3% in Yahoo's premarket report and more than 4% in Investing.com's account after OpenAI's $50 billion annualized revenue run rate came in roughly flat over two months and 20% below internal guidance finance.yahoo.com investing.com. As a bellwether for AI spending, Nvidia should remain under substantial pressure even if lower yields help the broader market trim its losses.",
+      "current_price_at_prediction": 150.57,
+      "prev_close": 151.72,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-04T09:00:05.240696-05:00"
+    }
+  ],
+  "run": {
+    "provider": "InferenceNet",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+      "https://finance.yahoo.com/quote/SPY/history/",
+      "https://finance.yahoo.com/quote/DIA/history/",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html",
+      "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+      "https://www.streetinsider.com/Reuters/S%26P+500+futures+trim+losses+after+November+jobs+data/27437689.html",
+      "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "https://www.benzinga.com/quote/SPY",
+      "https://quotrend.com/quote/DIA",
+      "https://exa.ai/library/news/story/0z67z0nwjq1h0r5c2w47f2074"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 20.7,
+    "prompt_tokens": 4343,
+    "completion_tokens": 3613,
+    "cost_usd": 0.0473344,
+    "finished_at": "2026-12-04T14:00:31.054067+00:00",
+    "normalization_issues": []
+  }
+}
