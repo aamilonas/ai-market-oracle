@@ -1,0 +1,89 @@
+{
+  "week": "2026-W49",
+  "period": "Nov 30 – Dec 4, 2026",
+  "generated_at": "2026-12-05T15:00:08.515247+00:00",
+  "headline": "Gemini 3.8 Flash led 2026-W49 with +12.72 points",
+  "summary": "182 predictions were scored across 9 models this week.",
+  "scores": [
+    {
+      "model": "Gemini 3.8 Flash",
+      "weekly_score": 12.72,
+      "predictions": 20,
+      "accuracy": 0.75,
+      "rank_change": 1
+    },
+    {
+      "model": "DeepSeek V4 Pro",
+      "weekly_score": 11.85,
+      "predictions": 21,
+      "accuracy": 0.7143,
+      "rank_change": 4
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "weekly_score": 11.18,
+      "predictions": 17,
+      "accuracy": 0.8235,
+      "rank_change": -2
+    },
+    {
+      "model": "Hermes 4 405B",
+      "weekly_score": 10.35,
+      "predictions": 19,
+      "accuracy": 0.6842,
+      "rank_change": 3
+    },
+    {
+      "model": "Qwen 3.8 Max",
+      "weekly_score": 10.33,
+      "predictions": 20,
+      "accuracy": 0.75,
+      "rank_change": 4
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "weekly_score": 10.25,
+      "predictions": 21,
+      "accuracy": 0.7143,
+      "rank_change": -1
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "weekly_score": 9.62,
+      "predictions": 21,
+      "accuracy": 0.6667,
+      "rank_change": -4
+    },
+    {
+      "model": "Grok 4.3",
+      "weekly_score": 8.48,
+      "predictions": 20,
+      "accuracy": 0.65,
+      "rank_change": 0
+    },
+    {
+      "model": "Perplexity Sonar Pro",
+      "weekly_score": 8.29,
+      "predictions": 23,
+      "accuracy": 0.6522,
+      "rank_change": -5
+    }
+  ],
+  "best_call": {
+    "model": "Hermes 4 405B",
+    "ticker": "NVDA",
+    "score": 1.35,
+    "summary": "Hermes 4 405B called NVDA up on 2026-12-01: the top single call of the week."
+  },
+  "worst_call": {
+    "model": "Hermes 4 405B",
+    "ticker": "BTC-USD",
+    "score": -0.85,
+    "summary": "Hermes 4 405B called BTC-USD down on 2026-12-03: the lowest single call of the week."
+  },
+  "consensus_accuracy": {
+    "total_consensus_calls": 17,
+    "consensus_correct": 12,
+    "accuracy": 0.7059
+  }
+}
