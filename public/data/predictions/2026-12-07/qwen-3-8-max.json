@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "slug": "qwen-3-8-max",
+  "model": "qwen/qwen3.8-max-0902",
+  "model_display_name": "Qwen 3.8 Max",
+  "generated_at": "2026-12-07T14:03:17.875440+00:00",
+  "market_context": "US stock futures are mixed but tech is weak before Wednesday's Fed decision, with S&P 500 futures down 0.43% and Nasdaq 100 futures down 1.13% in the latest premarket snapshot tradepatternlab.com. Nvidia's delayed 10-Q and Tesla's ended SpaceX merger talks are amplifying risk-off pressure, while VIX is elevated near 22.8 and the 10-year yield is around 5.01% tradepatternlab.com yahoo.com.",
+  "predictions": [
+    {
+      "id": "pred_qwen-3-8-max_20261207_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 647.5,
+      "model_reported_price": 654.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Nasdaq 100 futures were down about 1.1% and QQQ was reported down 1.0% pre-open near 647.8 [tradepatternlab.com investing.com. Nvidia's continued slide and broad AI-trade doubts should keep the tech-heavy ETF below Friday's close at the close yahoo.com.",
+      "current_price_at_prediction": 654.41,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261207_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 723.8,
+      "model_reported_price": 728.08,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "S&P 500 futures fell 0.43% and SPY was trading down 0.7% pre-market at 723.29 as AI investment doubts weighed on technology tradepatternlab.com openbell.live. With the Fed decision Wednesday, I expect a cautious tape that closes lower but not at the weakest pre-market levels yahoo.com.",
+      "current_price_at_prediction": 728.08,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261207_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 385.0,
+      "model_reported_price": 410.65,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "Tesla and SpaceX ended merger talks after failing to agree on valuation terms, and Tesla shares fell 8.4% premarket tradepatternlab.com yahoo.com. That removes a major speculative catalyst and leaves the stock vulnerable to further selling even if it bounces from the premarket low apnews.com.",
+      "current_price_at_prediction": 410.65,
+      "prev_close": 424.76,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_qwen-3-8-max_20261207_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 131.5,
+      "model_reported_price": 138.81,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "Nvidia fell 5.4% premarket after delaying its 10-Q and saying internal-control conclusions should not be relied upon, following Friday's 7.8% drop tradepatternlab.com. Added legal scrutiny around AI-related matters and weakness in semiconductor names support another lower close yahoo.com.",
+      "current_price_at_prediction": 138.81,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Alibaba",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
+      "https://tradepatternlab.com/briefing",
+      "https://sigmarange.com/",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/",
+      "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+      "https://news.openbell.live/news/spy-sp-500-etf-spy-is-trading-07-down-as-ai-investment-doubts-weigh-on-tech-shares-2026-12-07",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html",
+      "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-trust-sliding-today-93CH-5070809",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-investors-brace-105117723.html"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 186.0,
+    "prompt_tokens": 4821,
+    "completion_tokens": 8472,
+    "cost_usd": 0.067474,
+    "finished_at": "2026-12-07T14:03:17.875440+00:00",
+    "normalization_issues": []
+  }
+}

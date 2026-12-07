@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-07T14:01:50.430682+00:00",
+  "market_context": "Pre-market trading shows sharp declines in tech amid AI safety fears, Nvidia's delayed filing and Tesla-SpaceX merger termination. The VIX is above 22, pointing to sustained bearish sentiment ahead of Wednesday's Fed decision.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261207_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 720.0,
+      "model_reported_price": 728.08,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "S&P 500 futures fell 0.43% in pre-market [tradepatternlab.com], and the SPY ETF was trading below its Friday midpoint, leaning bearish [candorwire.com]. With AI concerns and no positive catalysts, further selling is likely.",
+      "current_price_at_prediction": 728.08,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261207_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 640.0,
+      "model_reported_price": 654.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Nasdaq-100 futures dropped 1.13% pre-market [tradepatternlab.com] as Nvidia, AMD, and Broadcom extended losses [finance.yahoo.com]. QQQ was just above Friday's low early Monday, and a small dip could shift it to Strong Bearish [candorwire.com].",
+      "current_price_at_prediction": 654.41,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261207_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 375.0,
+      "model_reported_price": 410.65,
+      "timeframe": "end_of_day",
+      "confidence": 0.9,
+      "reasoning": "Tesla announced that merger talks with SpaceX ended over valuation disagreements, sending shares down ~8-9% pre-market [stocktitan.net]. With no offsetting news and a risk-off session, the decline should persist.",
+      "current_price_at_prediction": 410.65,
+      "prev_close": 424.76,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261207_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 128.0,
+      "model_reported_price": 138.81,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Nvidia delayed its 10-Q filing and admitted material weaknesses in internal controls, while also facing a DOJ probe [finance.yahoo.com]. The stock was down more than 5% pre-market, and the uncertainty is likely to drive further selling.",
+      "current_price_at_prediction": 138.81,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Relace",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html",
+      "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+      "https://tradepatternlab.com/briefing",
+      "https://sigmarange.com/",
+      "https://news.openbell.live/news/spy-sp-500-etf-spy-is-trading-07-down-as-ai-investment-doubts-weigh-on-tech-shares-2026-12-07",
+      "https://candorwire.com/traders-corner/traders-corner-2026-12-07/",
+      "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-trust-sliding-today-93CH-5070809",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-investors-brace-105117723.html",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 101.5,
+    "prompt_tokens": 4643,
+    "completion_tokens": 2670,
+    "cost_usd": 0.0150967774,
+    "finished_at": "2026-12-07T14:01:50.430682+00:00",
+    "normalization_issues": []
+  }
+}

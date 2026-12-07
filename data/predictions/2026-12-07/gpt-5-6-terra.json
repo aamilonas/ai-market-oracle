@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-07T14:00:28.091887+00:00",
+  "market_context": "Risk sentiment is fragile after Friday's technology-led selloff: the supplied snapshot shows QQQ down 2.64%, NVDA down 7.81%, VIX at 22.79, and the 10-year yield at 5.01%. Monday has only the 3:00 PM ET consumer-credit release, while markets are focused on the December 8-9 FOMC meeting and Thursday CPI; a 25 bp Fed hike is widely expected. (usbank.com)",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261207_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 724.5,
+      "model_reported_price": 728.08,
+      "timeframe": "end_of_day",
+      "confidence": 0.59,
+      "reasoning": "The 1.50% premarket decline already prices in substantial risk aversion, but elevated volatility and a 5% 10-year yield leave limited support for a sustained dip-buying recovery before the Fed decision. With no major morning macro catalyst, I expect the broad market to finish modestly below the supplied 9:00 AM level. ([usbank.com)",
+      "current_price_at_prediction": 728.08,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261207_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 646.0,
+      "model_reported_price": 654.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.64,
+      "reasoning": "Nasdaq futures were weaker than S&P futures, and the technology complex remains the center of the selloff. The combination of high rates, a looming expected Fed hike, and continued company-specific pressure on Nvidia should keep relative pressure on QQQ through the close. (apnews.com)",
+      "current_price_at_prediction": 654.41,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261207_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 134.0,
+      "model_reported_price": 138.81,
+      "timeframe": "end_of_day",
+      "confidence": 0.67,
+      "reasoning": "The supplied quote already reflects a sharp decline, but the negative catalyst remains active: Nvidia missed its quarterly filing deadline because of material weaknesses in internal controls, and its CEO faces a closed House Intelligence Committee hearing Thursday. Those unresolved headline risks make further downside more likely than a full-day reversal. (apnews.com)",
+      "current_price_at_prediction": 138.81,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261207_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 395.0,
+      "model_reported_price": 410.65,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Tesla's termination of merger discussions with SpaceX is a fresh company-specific negative, with early trading reported sharply lower. In a market already de-risking high-beta growth shares, I expect the selling to persist beyond the decline embedded in the supplied premarket reference price. (apnews.com)",
+      "current_price_at_prediction": 410.65,
+      "prev_close": 424.76,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [
+      "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6",
+      "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 16.8,
+    "prompt_tokens": 22417,
+    "completion_tokens": 1194,
+    "cost_usd": 0.081946,
+    "finished_at": "2026-12-07T14:00:28.091887+00:00",
+    "normalization_issues": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-07",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-07T14:00:50.314833+00:00",
+  "market_context": "US equity markets are set for a difficult session ahead of Wednesday's FOMC decision, with the 10-year Treasury yield elevated at 5.01% and VIX rising above 22. Technology and growth shares face sharp selling pressure following Nvidia's late-Friday 10-Q filing delay citing material internal control weaknesses, coupled with Tesla's Monday pre-market disclosure terminating SpaceX combination talks.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261207_001",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 376.0,
+      "model_reported_price": 410.65,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Tesla filed an 8-K before the bell confirming that merger discussions with SpaceX were officially terminated after special committees failed to reach agreement on valuation and terms. TSLA shares dropped between 8% and 10% in pre-market trading toward the $370–$375 range. The dissolution of the deal removes a major speculative valuation premium, keeping the stock heavily depressed through the close.",
+      "current_price_at_prediction": 410.65,
+      "prev_close": 424.76,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261207_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 133.0,
+      "model_reported_price": 138.81,
+      "timeframe": "end_of_day",
+      "confidence": 0.84,
+      "reasoning": "Nvidia filed SEC Form 12b-25 after Friday's close delaying its Form 10-Q and disclosing material weaknesses in internal control over financial reporting alongside an ongoing board investigation. In pre-market trade, NVDA slipped another 4% to 5% to around $132–$133.30, while key global suppliers like TSMC slid over 5% overnight. The governance and export control overhang ahead of CEO Jensen Huang's House Intelligence Committee hearing will keep heavy institutional pressure on the stock.",
+      "current_price_at_prediction": 138.81,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261207_003",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 647.5,
+      "model_reported_price": 654.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.78,
+      "reasoning": "Nasdaq-100 futures are down approximately 0.8% to 1.0% pre-market as severe losses in high-weight constituents NVDA and TSLA drag down the broader tech complex. Broad semiconductor weakness following Taiwan Taiex's 5.1% drop adds significant drag across hardware and AI names. Inflows will remain constrained ahead of the FOMC policy rate decision later this week.",
+      "current_price_at_prediction": 654.41,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261207_004",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 724.0,
+      "model_reported_price": 728.08,
+      "timeframe": "end_of_day",
+      "confidence": 0.72,
+      "reasoning": "While non-tech value and defensive sectors are showing relative resilience, broad market indexes cannot fully escape the weight of the tech rout in NVDA, MSFT, and TSLA. With the 10-year yield holding above 5.0% and market volatility climbing, equity risk appetite remains muted. SPY is poised to close moderately lower, giving back roughly 0.5% during regular market hours.",
+      "current_price_at_prediction": 728.08,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIx94DN_hjzwy4A3Zfrp1pvqtV-EgQm6Y82asBRd41ZcB_CUh2-cX4siR1HwagRlRXk5hvj80zjcjr4uS5oDVoVk1qgfikUupxU5XG9jIEil4BN_nQ_heAD6lhuOq43sVO_ZOePqK5Vo7DH8x41CWQkzeiYv6ZJkzhF6saFJFTwxeHYebuESZIUg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpaMJ9GVmEaVyGqjTYZ8_bKyF45CtmzRyM1bYfSQQ_0CYxt_9u1R_mG-5WP1dx1j9xLNR_9O_gfqxDJoNfvQbBVCh8CMfQqSY5WJql7WzF2OETmulLxSi2VUjyfiGMMDwuGytHacAL0pUNEJTNZtKEOVPtZh7fUw2kDahi72ITgz7ZrSUY3Le8rC1hgmqECp3Zthkq-Bl48r9LqQ4FikwtqFRT",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjL_5A9mGXYquJZGWiivJdNHPBd640-UYpE1HpNQ8wsCKRvn_fg6BkfHlNbvNRwXVJtFsstf7oGB7pUJqHhCHaJwl4ljeRE4lDysAfchO9A4DRmtp3drm9rVqRW6_yCmkUTauZFe0ZRHEPORMz26EAmTZTYhzruxPzLRKUIrxyQAjQYGryvehksWOUTAuf67-EIr-PbOIMorRMAZD_Bk1JU_506tU265I=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEK06qzr2F7pq0DgvNSE8QJdjEq7kHAcHtJT5kVHn8L8s55Sf7Vca5p6kDm2zJpj7p0s9bGenHHaKGYSjEESjKwq1HOuID_9VpQ0REThw94cFCPrKr3q8F3pzvMqaWfqJmOG6B8mvKk1n9Z0rAlDXEamRAKILf0Ofc_RjfxLeO5uTTLPpe_Y_az8RJBJsVrxRbu4tiEYkvlHMgz9F1KrH8WXG0J0jUDF2_LkfXp66jMcs2gnAFaoKL7um6rJ4=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBCFG-yZpBb3ygGzq0ZnmNLQhM1vZ26NSRcqI1S86jlVzQFFy2iAR0yw2PInXJc8phJOR_Z9cjXVrzIKHXcANHE_5nO5zCLLNrtWHg7JyW08qfM3dMIf-fAQKPcRPpvRkgUPLgDY-55RpDYKvR8L-ii0flyXKA1eR1Gy8thHq230PWhSOmvw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwAdptZCYx3YOhs3-PpT36uuurb1qGodxnaqkYVhPt6nbt4OByebCIoC0AX9ZbiQ-JGgCd1_95HnJmwp7cLA_UALATg3wK5QwcRZ-6y3Qr8hspBdyzCzgxyw4TOBZrtDPNKEkKjJya6JXm0hm-tNcqb9-mt0SvEGiYOp3v_q94eOHI7ou-9Q==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBn6llOv939D3JIEeysJfC5g1xnzqVibAIMtRddwXANjWPhima-T79XjZaeOxOHGvjU7vZsI1On4gq22_GoQpf7f1L4aI7wtAcIKHYo9cdcQK40mXlZwJkrk8MCVwOJrP5wnS9fjaKTsiDWHgBTlqPmvQeXxkQ63002MDKok3zOl_nNAs=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9hPFVOti_G4OSjO9cVVrIa44v95xYgNHqe0Jh8YevBrug_h2XxLD43jZ1bB4t6RqH-fQlyRg-PNHnCoNuNPThnteJM8qOWJ0n7A2MVF9svhKO2BOy3RvTO2MPAe2cv9DKWYLoKCws5VmVkiGI0pOMtrzxamh2kiPSczf_8B6LSnitXwXa6utU",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLG-QJEr0H8oTsbV9q1_DuP6OPf6IGgtthZXvfIPocuBjs41BDTAvL4fSeizP1ACvEK1IE2DlSma9WP4_T_BkNQLu4JIwE6q7lG-3pQPKpSAFZU3UqE6JTY1dNitEoEM9NCQ-sy370ebj5qy9kbZi7RwQTBveTLnuV1ExWDzQrfkMV5e1h9qwy-tDvr7bCyg=="
+    ],
+    "json_repaired": false,
+    "latency_seconds": 41.4,
+    "prompt_tokens": 1359,
+    "completion_tokens": 4090,
+    "cost_usd": 0.12835675,
+    "finished_at": "2026-12-07T14:00:50.314833+00:00",
+    "normalization_issues": []
+  }
+}

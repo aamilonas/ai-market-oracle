@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-07",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-07T14:00:20.595876+00:00",
+  "market_context": "Friday's AI selloff hit tech hard: the Nasdaq 100 fell 2.6%, the SOX fell 6.4%, and the weak jobs report (-6k) added to the gloom. The Fed is expected to hike 25bp on Wednesday and CPI is due Thursday, with the 10Y yield near 5.0%. At 8:20 ET, S&P futures were about -0.4% and Nasdaq futures about -1%. NVDA was down 3-4% premarket on the 10-Q delay, the Korean data-center cyberattack on its GPU drivers, and the ongoing probe.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 648.0,
+      "model_reported_price": 654.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Nasdaq 100 futures were down about 1% at 8:20 ET, led by Nvidia and other AI names. Rate-hike risk, the stalled OpenAI revenue report and the 10Y near 5% add pressure.",
+      "current_price_at_prediction": 654.41,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 725.0,
+      "model_reported_price": 728.08,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "S&P futures were about 0.4% lower pre-open, with tech weakness only partly offset by breadth, since the equal-weight index held up on Friday. A hike on Wednesday and CPI on Thursday make a strong rebound unlikely today.",
+      "current_price_at_prediction": 728.08,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 135.5,
+      "model_reported_price": 138.81,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "NVDA was down 3-4% premarket after confirming the delayed 10-Q over internal-control weaknesses. The South Korean GPU-driver breach and the Megaspeed/China probe add to that, though the DOJ's no-evidence comment limits the downside.",
+      "current_price_at_prediction": 138.81,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 45000.0,
+      "model_reported_price": 46589.76,
+      "timeframe": "end_of_day",
+      "confidence": 0.52,
+      "reasoning": "Bitcoin bounced from about $40.8k, but futures funding stays negative and spot ETF flows were negative ($1.25B net outflows on Dec 3-4). A hawkish Fed and risk-off tech tone keep the bounce vulnerable. This is close to a coin flip.",
+      "current_price_at_prediction": 46589.76,
+      "prev_close": 46408.95,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 11.7,
+    "prompt_tokens": 33828,
+    "completion_tokens": 1329,
+    "cost_usd": 0.100946,
+    "finished_at": "2026-12-07T14:00:20.595876+00:00",
+    "normalization_issues": []
+  }
+}

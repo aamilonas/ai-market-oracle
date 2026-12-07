@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-04T22:30:08.430033+00:00",
+  "updated_at": "2026-12-07T14:03:17.889397+00:00",
   "arms": {
     "premarket": {
       "balance": 23648.96,
@@ -259,6 +259,34 @@
           "pnl": 207.08,
           "pnl_pct": 0.89,
           "balance_after": 23648.96
+        },
+        {
+          "date": "2026-12-07",
+          "ticker": "TSLA",
+          "signal_ticker": "TSLA",
+          "direction": "down",
+          "models": [
+            "Kimi K3.1 Pro",
+            "Hermes 4 405B",
+            "Qwen 3.8 Max",
+            "Gemini 3.8 Flash",
+            "Grok 4.3",
+            "DeepSeek V4 Pro",
+            "Perplexity Sonar Pro",
+            "GPT-5.6 Terra"
+          ],
+          "model_count": 8,
+          "confidence": 0.7588,
+          "picked_at": "2026-12-07T09:03:17-05:00",
+          "entry_price": null,
+          "entry_rule": "open",
+          "entry_at": null,
+          "exit_price": null,
+          "status": "OPEN",
+          "shares": null,
+          "pnl": null,
+          "pnl_pct": null,
+          "balance_after": null
         }
       ],
       "skipped": []

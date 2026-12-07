@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-07T14:01:36.247202+00:00",
+  "market_context": "Tech is leading another risk-off session: at 8:31 ET, Nasdaq-100 futures were down 1.13%, S&P 500 futures 0.43%, and Russell 2000 futures 0.31%, while Dow futures were flat and VIX rose 4.7% (tradepatternlab.com). Today's calendar is light, but positioning is cautious ahead of Wednesday's Fed decision and Thursday's CPI; Nvidia's filing and control disclosures and Tesla's terminated SpaceX talks are the main stock-specific shocks, partly offset by premarket gains in Alphabet and Meta (finance.yahoo.com).",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 722.0,
+      "model_reported_price": 728.08,
+      "timeframe": "end_of_day",
+      "confidence": 0.67,
+      "reasoning": "SPY was indicated at $723.29 (-0.7%) premarket, consistent with S&P futures at -0.43% and a rising VIX ([news.openbell.live, tradepatternlab.com). Flat Dow futures and a slightly lower 10-year yield should cushion the decline, so my target implies only a small additional intraday slip from the premarket indication.",
+      "current_price_at_prediction": 728.08,
+      "prev_close": 739.18,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 642.0,
+      "model_reported_price": 654.41,
+      "timeframe": "end_of_day",
+      "confidence": 0.71,
+      "reasoning": "QQQ was $647.80 (-1.0%) in pre-open trading, while Nasdaq-100 futures deteriorated to -1.13% by 8:31 ET amid doubts about AI returns and semiconductor losses (investing.com, tradepatternlab.com). With Nvidia down much more and Friday's tech rout still fresh, I expect further net selling, but $642 is less than 1% below the premarket indication rather than a repeat of Friday's 2.64% ETF decline.",
+      "current_price_at_prediction": 654.41,
+      "prev_close": 672.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 130.0,
+      "model_reported_price": 138.81,
+      "timeframe": "end_of_day",
+      "confidence": 0.82,
+      "reasoning": "Nvidia was $131.26 at 8:43 ET, already 5.4% below the scoring baseline, after Friday's 7.8% fall; its delayed 10-Q, material weaknesses in internal controls and board investigation are significant confidence shocks (tradepatternlab.com, finance.yahoo.com). The attorney general's no-evidence remark could produce a partial rebound, so I target $130, roughly the existing premarket zone, rather than extrapolating another 5% drop from $131.26.",
+      "current_price_at_prediction": 138.81,
+      "prev_close": 150.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 375.0,
+      "model_reported_price": 410.65,
+      "timeframe": "end_of_day",
+      "confidence": 0.9,
+      "reasoning": "Tesla was $376.38 premarket, 8.4% below the baseline, after special committees could not agree on valuation and other terms and the companies ended merger discussions (tradepatternlab.com, finance.yahoo.com). The removal of the deal catalyst plus the weak tape should keep it near that discounted zone; my $375 target assumes stabilization around premarket trade, not a second 8% leg down.",
+      "current_price_at_prediction": 410.65,
+      "prev_close": 424.76,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T09:00:06.162935-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Reka",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html",
+      "https://tradepatternlab.com/briefing",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html",
+      "https://sigmarange.com/",
+      "https://news.openbell.live/news/spy-sp-500-etf-spy-is-trading-07-down-as-ai-investment-doubts-weigh-on-tech-shares-2026-12-07",
+      "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-investors-brace-105117723.html",
+      "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-trust-sliding-today-93CH-5070809",
+      "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 84.4,
+    "prompt_tokens": 4375,
+    "completion_tokens": 6686,
+    "cost_usd": 0.0824948,
+    "finished_at": "2026-12-07T14:01:36.247202+00:00",
+    "normalization_issues": []
+  }
+}
