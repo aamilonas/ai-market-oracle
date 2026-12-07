@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T14:03:23.401239+00:00",
+  "last_updated": "2026-12-07T22:30:05.288892+00:00",
   "trading_days": 27,
   "models": [
     {
@@ -7,14 +7,14 @@
       "model_id": "anthropic/claude-sonnet-5.5",
       "model_display_name": "Claude Sonnet 5.5",
       "active": true,
-      "total_predictions": 88,
-      "correct_directions": 51,
-      "direction_accuracy": 0.5795,
-      "total_score": 27.96,
-      "avg_score": 0.3177,
-      "avg_confidence": 0.6164,
+      "total_predictions": 92,
+      "correct_directions": 54,
+      "direction_accuracy": 0.587,
+      "total_score": 30.38,
+      "avg_score": 0.3302,
+      "avg_confidence": 0.6163,
       "days_predicted": 27,
-      "current_streak": 3,
+      "current_streak": -1,
       "best_streak": 15,
       "worst_streak": -6,
       "weekly_scores": [
@@ -53,6 +53,12 @@
           "score": 11.18,
           "predictions": 17,
           "accuracy": 0.8235
+        },
+        {
+          "week": "2026-W50",
+          "score": 2.42,
+          "predictions": 4,
+          "accuracy": 0.75
         }
       ]
     },
@@ -61,14 +67,14 @@
       "model_id": "openai/gpt-5.6-terra",
       "model_display_name": "GPT-5.6 Terra",
       "active": true,
-      "total_predictions": 107,
-      "correct_directions": 71,
-      "direction_accuracy": 0.6636,
-      "total_score": 49.02,
-      "avg_score": 0.4581,
-      "avg_confidence": 0.6133,
+      "total_predictions": 111,
+      "correct_directions": 75,
+      "direction_accuracy": 0.6757,
+      "total_score": 52.57,
+      "avg_score": 0.4736,
+      "avg_confidence": 0.6141,
       "days_predicted": 27,
-      "current_streak": 4,
+      "current_streak": 8,
       "best_streak": 14,
       "worst_streak": -9,
       "weekly_scores": [
@@ -107,6 +113,12 @@
           "score": 9.62,
           "predictions": 21,
           "accuracy": 0.6667
+        },
+        {
+          "week": "2026-W50",
+          "score": 3.55,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     },
@@ -115,14 +127,14 @@
       "model_id": "google/gemini-3.8-flash",
       "model_display_name": "Gemini 3.8 Flash",
       "active": true,
-      "total_predictions": 104,
-      "correct_directions": 66,
-      "direction_accuracy": 0.6346,
-      "total_score": 45.48,
-      "avg_score": 0.4373,
-      "avg_confidence": 0.6744,
+      "total_predictions": 108,
+      "correct_directions": 70,
+      "direction_accuracy": 0.6481,
+      "total_score": 49.67,
+      "avg_score": 0.4599,
+      "avg_confidence": 0.679,
       "days_predicted": 27,
-      "current_streak": -1,
+      "current_streak": 4,
       "best_streak": 17,
       "worst_streak": -12,
       "weekly_scores": [
@@ -161,6 +173,12 @@
           "score": 12.72,
           "predictions": 20,
           "accuracy": 0.75
+        },
+        {
+          "week": "2026-W50",
+          "score": 4.19,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     },
@@ -169,14 +187,14 @@
       "model_id": "x-ai/grok-4.3",
       "model_display_name": "Grok 4.3",
       "active": true,
-      "total_predictions": 104,
-      "correct_directions": 51,
-      "direction_accuracy": 0.4904,
-      "total_score": 16.5,
-      "avg_score": 0.1587,
-      "avg_confidence": 0.6348,
+      "total_predictions": 108,
+      "correct_directions": 55,
+      "direction_accuracy": 0.5093,
+      "total_score": 20.1,
+      "avg_score": 0.1861,
+      "avg_confidence": 0.6354,
       "days_predicted": 27,
-      "current_streak": -1,
+      "current_streak": 4,
       "best_streak": 17,
       "worst_streak": -14,
       "weekly_scores": [
@@ -215,6 +233,12 @@
           "score": 8.48,
           "predictions": 20,
           "accuracy": 0.65
+        },
+        {
+          "week": "2026-W50",
+          "score": 3.6,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     },
@@ -223,14 +247,14 @@
       "model_id": "perplexity/sonar-pro",
       "model_display_name": "Perplexity Sonar Pro",
       "active": true,
-      "total_predictions": 118,
-      "correct_directions": 72,
-      "direction_accuracy": 0.6102,
-      "total_score": 40.38,
-      "avg_score": 0.3422,
-      "avg_confidence": 0.6195,
+      "total_predictions": 123,
+      "correct_directions": 77,
+      "direction_accuracy": 0.626,
+      "total_score": 44.58,
+      "avg_score": 0.3624,
+      "avg_confidence": 0.6203,
       "days_predicted": 27,
-      "current_streak": 2,
+      "current_streak": 7,
       "best_streak": 8,
       "worst_streak": -6,
       "weekly_scores": [
@@ -269,6 +293,12 @@
           "score": 8.29,
           "predictions": 23,
           "accuracy": 0.6522
+        },
+        {
+          "week": "2026-W50",
+          "score": 4.2,
+          "predictions": 5,
+          "accuracy": 1.0
         }
       ]
     },
@@ -277,14 +307,14 @@
       "model_id": "deepseek/deepseek-v4-pro",
       "model_display_name": "DeepSeek V4 Pro",
       "active": true,
-      "total_predictions": 109,
-      "correct_directions": 55,
-      "direction_accuracy": 0.5046,
-      "total_score": 22.31,
-      "avg_score": 0.2047,
-      "avg_confidence": 0.6423,
+      "total_predictions": 113,
+      "correct_directions": 59,
+      "direction_accuracy": 0.5221,
+      "total_score": 26.71,
+      "avg_score": 0.2364,
+      "avg_confidence": 0.6496,
       "days_predicted": 27,
-      "current_streak": 2,
+      "current_streak": 6,
       "best_streak": 16,
       "worst_streak": -18,
       "weekly_scores": [
@@ -323,6 +353,12 @@
           "score": 11.85,
           "predictions": 21,
           "accuracy": 0.7143
+        },
+        {
+          "week": "2026-W50",
+          "score": 4.4,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     },
@@ -331,14 +367,14 @@
       "model_id": "moonshotai/kimi-k3.1-pro",
       "model_display_name": "Kimi K3.1 Pro",
       "active": true,
-      "total_predictions": 105,
-      "correct_directions": 60,
-      "direction_accuracy": 0.5714,
-      "total_score": 32.04,
-      "avg_score": 0.3051,
-      "avg_confidence": 0.6114,
+      "total_predictions": 109,
+      "correct_directions": 64,
+      "direction_accuracy": 0.5872,
+      "total_score": 36.64,
+      "avg_score": 0.3361,
+      "avg_confidence": 0.6174,
       "days_predicted": 27,
-      "current_streak": 1,
+      "current_streak": 5,
       "best_streak": 9,
       "worst_streak": -10,
       "weekly_scores": [
@@ -377,6 +413,12 @@
           "score": 10.25,
           "predictions": 21,
           "accuracy": 0.7143
+        },
+        {
+          "week": "2026-W50",
+          "score": 4.6,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     },
@@ -385,14 +427,14 @@
       "model_id": "nousresearch/hermes-4-405b",
       "model_display_name": "Hermes 4 405B",
       "active": true,
-      "total_predictions": 91,
-      "correct_directions": 42,
-      "direction_accuracy": 0.4615,
-      "total_score": 7.95,
-      "avg_score": 0.0874,
-      "avg_confidence": 0.7456,
+      "total_predictions": 95,
+      "correct_directions": 46,
+      "direction_accuracy": 0.4842,
+      "total_score": 12.75,
+      "avg_score": 0.1342,
+      "avg_confidence": 0.7489,
       "days_predicted": 27,
-      "current_streak": 5,
+      "current_streak": 9,
       "best_streak": 12,
       "worst_streak": -23,
       "weekly_scores": [
@@ -431,6 +473,12 @@
           "score": 10.35,
           "predictions": 19,
           "accuracy": 0.6842
+        },
+        {
+          "week": "2026-W50",
+          "score": 4.8,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     },
@@ -439,14 +487,14 @@
       "model_id": "qwen/qwen3.8-max-0902",
       "model_display_name": "Qwen 3.8 Max",
       "active": true,
-      "total_predictions": 98,
-      "correct_directions": 55,
-      "direction_accuracy": 0.5612,
-      "total_score": 27.68,
-      "avg_score": 0.2824,
-      "avg_confidence": 0.5996,
+      "total_predictions": 102,
+      "correct_directions": 59,
+      "direction_accuracy": 0.5784,
+      "total_score": 31.76,
+      "avg_score": 0.3114,
+      "avg_confidence": 0.6014,
       "days_predicted": 27,
-      "current_streak": 2,
+      "current_streak": 6,
       "best_streak": 8,
       "worst_streak": -6,
       "weekly_scores": [
@@ -485,6 +533,12 @@
           "score": 10.33,
           "predictions": 20,
           "accuracy": 0.75
+        },
+        {
+          "week": "2026-W50",
+          "score": 4.08,
+          "predictions": 4,
+          "accuracy": 1.0
         }
       ]
     }

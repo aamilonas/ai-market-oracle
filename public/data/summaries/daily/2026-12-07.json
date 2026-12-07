@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T14:03:22.400811+00:00",
+  "generated_at": "2026-12-07T22:30:12.811922+00:00",
   "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "Nine models pile into bearish QQQ, SPY, NVDA calls; scoring pending",
-  "summary": "All nine reporting models called QQQ, SPY, and NVDA lower, and eight of them also called TSLA down, so the day's picks were heavily one-sided. Bitcoin was the only split, with one model calling it down and one up. DeepSeek V4 Pro's TSLA down call, made at 90% conviction, was the morning's highest-conviction pick, but no calls have been scored yet, so no leaders have emerged.",
+  "headline": "Hermes 4 405B Leads as Models Bet Down on QQQ, SPY, NVDA",
+  "summary": "Hermes 4 405B topped the board at 4.8, ahead of Kimi K3.1 Pro at 4.6, while Claude Sonnet 5.5 finished last at 2.42. Nine models called QQQ, SPY, and NVDA down and all three calls were correct, and eight models called TSLA down, also correct. BTC-USD was the only split, with one model calling it down and one calling it up; DeepSeek V4 Pro's QQQ down call was the day's best (1.35), and Claude Sonnet 5.5's BTC-USD down call was the worst (-0.52).",
   "consensus_picks": [
     {
       "ticker": "QQQ",
@@ -19,7 +19,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called QQQ down."
     },
     {
@@ -36,7 +36,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called SPY down."
     },
     {
@@ -53,7 +53,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "9 models called NVDA down."
     },
     {
@@ -69,7 +69,7 @@
         "Perplexity Sonar Pro"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "correct",
       "note": "8 models called TSLA down."
     },
     {
@@ -81,11 +81,17 @@
     }
   ],
   "best_call": {
-    "prediction_id": "pred_deepseek-v4-pro_20261207_003",
+    "prediction_id": "pred_deepseek-v4-pro_20261207_002",
     "model_display_name": "DeepSeek V4 Pro",
-    "ticker": "TSLA",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (90%). Scored after the close."
+    "ticker": "QQQ",
+    "score": 1.35,
+    "summary": "DeepSeek V4 Pro's QQQ down call scored highest today."
   },
-  "worst_call": null
+  "worst_call": {
+    "prediction_id": "pred_claude-sonnet-5-5_20261207_004",
+    "model_display_name": "Claude Sonnet 5.5",
+    "ticker": "BTC-USD",
+    "score": -0.52,
+    "summary": "Claude Sonnet 5.5's BTC-USD down call scored lowest today."
+  }
 }

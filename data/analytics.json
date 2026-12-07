@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T22:30:13.784113+00:00",
+  "generated_at": "2026-12-07T22:30:13.102865+00:00",
   "data_range": {
     "first_date": "2026-10-29",
-    "last_date": "2026-12-04",
-    "scoring_days": 26,
-    "total_predictions": 924
+    "last_date": "2026-12-07",
+    "scoring_days": 27,
+    "total_predictions": 961
   },
   "ticker_breakdown": {
     "by_ticker": [
@@ -146,11 +146,11 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 11,
+            "predictions": 12,
             "correct": 1,
-            "accuracy": 0.0909,
-            "total_score": -4.41,
-            "avg_confidence": 0.5464
+            "accuracy": 0.0833,
+            "total_score": -4.93,
+            "avg_confidence": 0.5442
           },
           {
             "model": "DeepSeek V4 Pro",
@@ -202,11 +202,11 @@
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 12,
-            "correct": 6,
-            "accuracy": 0.5,
-            "total_score": 1.19,
-            "avg_confidence": 0.5925
+            "predictions": 13,
+            "correct": 7,
+            "accuracy": 0.5385,
+            "total_score": 1.75,
+            "avg_confidence": 0.59
           },
           {
             "model": "Qwen 3.8 Max",
@@ -478,75 +478,75 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 18,
-            "correct": 14,
-            "accuracy": 0.7778,
-            "total_score": 10.76,
-            "avg_confidence": 0.6089
+            "predictions": 19,
+            "correct": 15,
+            "accuracy": 0.7895,
+            "total_score": 11.44,
+            "avg_confidence": 0.6126
           },
           {
             "model": "DeepSeek V4 Pro",
-            "predictions": 18,
-            "correct": 12,
-            "accuracy": 0.6667,
-            "total_score": 6.87,
-            "avg_confidence": 0.6572
+            "predictions": 19,
+            "correct": 13,
+            "accuracy": 0.6842,
+            "total_score": 7.72,
+            "avg_confidence": 0.6674
           },
           {
             "model": "GPT-5.6 Terra",
-            "predictions": 22,
-            "correct": 14,
-            "accuracy": 0.6364,
-            "total_score": 7.98,
-            "avg_confidence": 0.6355
-          },
-          {
-            "model": "Gemini 3.8 Flash",
             "predictions": 23,
             "correct": 15,
             "accuracy": 0.6522,
-            "total_score": 9.96,
-            "avg_confidence": 0.6878
+            "total_score": 8.65,
+            "avg_confidence": 0.637
+          },
+          {
+            "model": "Gemini 3.8 Flash",
+            "predictions": 24,
+            "correct": 16,
+            "accuracy": 0.6667,
+            "total_score": 10.8,
+            "avg_confidence": 0.6942
           },
           {
             "model": "Grok 4.3",
-            "predictions": 24,
-            "correct": 12,
-            "accuracy": 0.5,
-            "total_score": 3.32,
-            "avg_confidence": 0.6283
+            "predictions": 25,
+            "correct": 13,
+            "accuracy": 0.52,
+            "total_score": 4.02,
+            "avg_confidence": 0.6312
           },
           {
             "model": "Hermes 4 405B",
-            "predictions": 22,
-            "correct": 13,
-            "accuracy": 0.5909,
-            "total_score": 6.0,
-            "avg_confidence": 0.7864
+            "predictions": 23,
+            "correct": 14,
+            "accuracy": 0.6087,
+            "total_score": 7.3,
+            "avg_confidence": 0.787
           },
           {
             "model": "Kimi K3.1 Pro",
-            "predictions": 21,
-            "correct": 14,
-            "accuracy": 0.6667,
-            "total_score": 7.75,
-            "avg_confidence": 0.6138
-          },
-          {
-            "model": "Perplexity Sonar Pro",
             "predictions": 22,
             "correct": 15,
             "accuracy": 0.6818,
-            "total_score": 7.13,
-            "avg_confidence": 0.635
+            "total_score": 9.07,
+            "avg_confidence": 0.6232
+          },
+          {
+            "model": "Perplexity Sonar Pro",
+            "predictions": 23,
+            "correct": 16,
+            "accuracy": 0.6957,
+            "total_score": 7.77,
+            "avg_confidence": 0.6352
           },
           {
             "model": "Qwen 3.8 Max",
-            "predictions": 18,
-            "correct": 12,
-            "accuracy": 0.6667,
-            "total_score": 6.38,
-            "avg_confidence": 0.5933
+            "predictions": 19,
+            "correct": 13,
+            "accuracy": 0.6842,
+            "total_score": 7.52,
+            "avg_confidence": 0.5958
           }
         ]
       },
@@ -556,75 +556,75 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 19,
-            "correct": 12,
-            "accuracy": 0.6316,
-            "total_score": 7.76,
-            "avg_confidence": 0.64
+            "predictions": 20,
+            "correct": 13,
+            "accuracy": 0.65,
+            "total_score": 8.92,
+            "avg_confidence": 0.641
           },
           {
             "model": "DeepSeek V4 Pro",
-            "predictions": 26,
-            "correct": 15,
-            "accuracy": 0.5769,
-            "total_score": 9.49,
-            "avg_confidence": 0.6704
+            "predictions": 27,
+            "correct": 16,
+            "accuracy": 0.5926,
+            "total_score": 10.84,
+            "avg_confidence": 0.677
           },
           {
             "model": "GPT-5.6 Terra",
-            "predictions": 24,
-            "correct": 18,
-            "accuracy": 0.75,
-            "total_score": 14.91,
-            "avg_confidence": 0.6446
+            "predictions": 25,
+            "correct": 19,
+            "accuracy": 0.76,
+            "total_score": 16.05,
+            "avg_confidence": 0.6444
           },
           {
             "model": "Gemini 3.8 Flash",
-            "predictions": 26,
-            "correct": 17,
-            "accuracy": 0.6538,
-            "total_score": 12.81,
-            "avg_confidence": 0.6958
+            "predictions": 27,
+            "correct": 18,
+            "accuracy": 0.6667,
+            "total_score": 14.09,
+            "avg_confidence": 0.6989
           },
           {
             "model": "Grok 4.3",
-            "predictions": 25,
-            "correct": 15,
-            "accuracy": 0.6,
-            "total_score": 8.81,
-            "avg_confidence": 0.6708
+            "predictions": 26,
+            "correct": 16,
+            "accuracy": 0.6154,
+            "total_score": 9.96,
+            "avg_confidence": 0.67
           },
           {
             "model": "Hermes 4 405B",
-            "predictions": 25,
-            "correct": 15,
-            "accuracy": 0.6,
-            "total_score": 8.27,
-            "avg_confidence": 0.7708
+            "predictions": 26,
+            "correct": 16,
+            "accuracy": 0.6154,
+            "total_score": 9.62,
+            "avg_confidence": 0.7738
           },
           {
             "model": "Kimi K3.1 Pro",
-            "predictions": 24,
-            "correct": 16,
-            "accuracy": 0.6667,
-            "total_score": 11.25,
-            "avg_confidence": 0.6387
+            "predictions": 25,
+            "correct": 17,
+            "accuracy": 0.68,
+            "total_score": 12.46,
+            "avg_confidence": 0.6416
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 26,
-            "correct": 21,
-            "accuracy": 0.8077,
-            "total_score": 19.27,
-            "avg_confidence": 0.6619
+            "predictions": 27,
+            "correct": 22,
+            "accuracy": 0.8148,
+            "total_score": 20.51,
+            "avg_confidence": 0.6648
           },
           {
             "model": "Qwen 3.8 Max",
-            "predictions": 26,
-            "correct": 15,
-            "accuracy": 0.5769,
-            "total_score": 8.24,
-            "avg_confidence": 0.6223
+            "predictions": 27,
+            "correct": 16,
+            "accuracy": 0.5926,
+            "total_score": 9.42,
+            "avg_confidence": 0.6244
           }
         ]
       },
@@ -634,75 +634,75 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 22,
-            "correct": 11,
-            "accuracy": 0.5,
-            "total_score": 5.02,
-            "avg_confidence": 0.6164
+            "predictions": 23,
+            "correct": 12,
+            "accuracy": 0.5217,
+            "total_score": 6.12,
+            "avg_confidence": 0.6157
           },
           {
             "model": "DeepSeek V4 Pro",
-            "predictions": 26,
-            "correct": 13,
-            "accuracy": 0.5,
-            "total_score": 5.48,
-            "avg_confidence": 0.6508
+            "predictions": 27,
+            "correct": 14,
+            "accuracy": 0.5185,
+            "total_score": 6.78,
+            "avg_confidence": 0.6563
           },
           {
             "model": "GPT-5.6 Terra",
-            "predictions": 26,
-            "correct": 18,
-            "accuracy": 0.6923,
-            "total_score": 14.23,
-            "avg_confidence": 0.6104
+            "predictions": 27,
+            "correct": 19,
+            "accuracy": 0.7037,
+            "total_score": 15.32,
+            "avg_confidence": 0.6096
           },
           {
             "model": "Gemini 3.8 Flash",
-            "predictions": 26,
-            "correct": 17,
-            "accuracy": 0.6538,
-            "total_score": 12.97,
-            "avg_confidence": 0.6796
+            "predictions": 27,
+            "correct": 18,
+            "accuracy": 0.6667,
+            "total_score": 14.19,
+            "avg_confidence": 0.6811
           },
           {
             "model": "Grok 4.3",
-            "predictions": 26,
-            "correct": 12,
-            "accuracy": 0.4615,
-            "total_score": 3.67,
-            "avg_confidence": 0.6527
+            "predictions": 27,
+            "correct": 13,
+            "accuracy": 0.4815,
+            "total_score": 4.77,
+            "avg_confidence": 0.6507
           },
           {
             "model": "Hermes 4 405B",
-            "predictions": 26,
-            "correct": 11,
-            "accuracy": 0.4231,
-            "total_score": 0.93,
-            "avg_confidence": 0.7319
+            "predictions": 27,
+            "correct": 12,
+            "accuracy": 0.4444,
+            "total_score": 2.18,
+            "avg_confidence": 0.7326
           },
           {
             "model": "Kimi K3.1 Pro",
-            "predictions": 25,
-            "correct": 14,
-            "accuracy": 0.56,
-            "total_score": 7.53,
-            "avg_confidence": 0.6204
+            "predictions": 26,
+            "correct": 15,
+            "accuracy": 0.5769,
+            "total_score": 8.7,
+            "avg_confidence": 0.6223
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 26,
-            "correct": 13,
-            "accuracy": 0.5,
-            "total_score": 5.38,
-            "avg_confidence": 0.6162
+            "predictions": 27,
+            "correct": 14,
+            "accuracy": 0.5185,
+            "total_score": 6.56,
+            "avg_confidence": 0.6185
           },
           {
             "model": "Qwen 3.8 Max",
-            "predictions": 25,
-            "correct": 14,
-            "accuracy": 0.56,
-            "total_score": 7.41,
-            "avg_confidence": 0.6108
+            "predictions": 26,
+            "correct": 15,
+            "accuracy": 0.5769,
+            "total_score": 8.53,
+            "avg_confidence": 0.6112
           }
         ]
       },
@@ -720,51 +720,67 @@
           },
           {
             "model": "DeepSeek V4 Pro",
-            "predictions": 4,
-            "correct": 1,
-            "accuracy": 0.25,
-            "total_score": -0.58,
-            "avg_confidence": 0.595
+            "predictions": 5,
+            "correct": 2,
+            "accuracy": 0.4,
+            "total_score": 0.32,
+            "avg_confidence": 0.656
           },
           {
             "model": "GPT-5.6 Terra",
-            "predictions": 5,
-            "correct": 4,
-            "accuracy": 0.8,
-            "total_score": 2.74,
-            "avg_confidence": 0.572
+            "predictions": 6,
+            "correct": 5,
+            "accuracy": 0.8333,
+            "total_score": 3.39,
+            "avg_confidence": 0.585
           },
           {
             "model": "Gemini 3.8 Flash",
-            "predictions": 2,
-            "correct": 0,
-            "accuracy": 0.0,
-            "total_score": -1.25,
-            "avg_confidence": 0.625
-          },
-          {
-            "model": "Grok 4.3",
-            "predictions": 4,
-            "correct": 2,
-            "accuracy": 0.5,
-            "total_score": 0.5,
-            "avg_confidence": 0.575
-          },
-          {
-            "model": "Kimi K3.1 Pro",
             "predictions": 3,
             "correct": 1,
             "accuracy": 0.3333,
-            "total_score": -0.54,
-            "avg_confidence": 0.5467
+            "total_score": -0.4,
+            "avg_confidence": 0.7
+          },
+          {
+            "model": "Grok 4.3",
+            "predictions": 5,
+            "correct": 3,
+            "accuracy": 0.6,
+            "total_score": 1.15,
+            "avg_confidence": 0.59
+          },
+          {
+            "model": "Hermes 4 405B",
+            "predictions": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "total_score": 0.9,
+            "avg_confidence": 0.9
+          },
+          {
+            "model": "Kimi K3.1 Pro",
+            "predictions": 4,
+            "correct": 2,
+            "accuracy": 0.5,
+            "total_score": 0.36,
+            "avg_confidence": 0.635
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 7,
-            "correct": 3,
-            "accuracy": 0.4286,
-            "total_score": 0.47,
-            "avg_confidence": 0.5557
+            "predictions": 8,
+            "correct": 4,
+            "accuracy": 0.5,
+            "total_score": 1.05,
+            "avg_confidence": 0.5587
+          },
+          {
+            "model": "Qwen 3.8 Max",
+            "predictions": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "total_score": 0.64,
+            "avg_confidence": 0.64
           }
         ]
       }
@@ -775,10 +791,10 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 11,
+            "predictions": 12,
             "correct": 1,
-            "accuracy": 0.0909,
-            "total_score": -4.41
+            "accuracy": 0.0833,
+            "total_score": -4.93
           },
           {
             "model": "DeepSeek V4 Pro",
@@ -824,10 +840,10 @@
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 12,
-            "correct": 6,
-            "accuracy": 0.5,
-            "total_score": 1.19
+            "predictions": 13,
+            "correct": 7,
+            "accuracy": 0.5385,
+            "total_score": 1.75
           },
           {
             "model": "Qwen 3.8 Max",
@@ -843,66 +859,66 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 48,
-            "correct": 27,
-            "accuracy": 0.5625,
-            "total_score": 15.15
+            "predictions": 50,
+            "correct": 29,
+            "accuracy": 0.58,
+            "total_score": 17.41
           },
           {
             "model": "DeepSeek V4 Pro",
-            "predictions": 70,
-            "correct": 36,
-            "accuracy": 0.5143,
-            "total_score": 16.42
+            "predictions": 72,
+            "correct": 38,
+            "accuracy": 0.5278,
+            "total_score": 19.07
           },
           {
             "model": "GPT-5.6 Terra",
-            "predictions": 56,
-            "correct": 39,
-            "accuracy": 0.6964,
-            "total_score": 30.78
+            "predictions": 58,
+            "correct": 41,
+            "accuracy": 0.7069,
+            "total_score": 33.01
           },
           {
             "model": "Gemini 3.8 Flash",
-            "predictions": 60,
-            "correct": 40,
-            "accuracy": 0.6667,
-            "total_score": 30.75
+            "predictions": 62,
+            "correct": 42,
+            "accuracy": 0.6774,
+            "total_score": 33.25
           },
           {
             "model": "Grok 4.3",
-            "predictions": 56,
-            "correct": 30,
-            "accuracy": 0.5357,
-            "total_score": 14.53
+            "predictions": 58,
+            "correct": 32,
+            "accuracy": 0.5517,
+            "total_score": 16.78
           },
           {
             "model": "Hermes 4 405B",
-            "predictions": 58,
-            "correct": 27,
-            "accuracy": 0.4655,
-            "total_score": 6.3
+            "predictions": 60,
+            "correct": 29,
+            "accuracy": 0.4833,
+            "total_score": 8.9
           },
           {
             "model": "Kimi K3.1 Pro",
-            "predictions": 64,
-            "correct": 39,
-            "accuracy": 0.6094,
-            "total_score": 24.71
+            "predictions": 66,
+            "correct": 41,
+            "accuracy": 0.6212,
+            "total_score": 27.09
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 63,
-            "correct": 39,
-            "accuracy": 0.619,
-            "total_score": 26.66
+            "predictions": 65,
+            "correct": 41,
+            "accuracy": 0.6308,
+            "total_score": 29.08
           },
           {
             "model": "Qwen 3.8 Max",
-            "predictions": 71,
-            "correct": 39,
-            "accuracy": 0.5493,
-            "total_score": 20.3
+            "predictions": 73,
+            "correct": 41,
+            "accuracy": 0.5616,
+            "total_score": 22.6
           }
         ]
       },
@@ -911,66 +927,66 @@
         "models": [
           {
             "model": "Claude Sonnet 5.5",
-            "predictions": 29,
-            "correct": 23,
-            "accuracy": 0.7931,
-            "total_score": 17.22
+            "predictions": 30,
+            "correct": 24,
+            "accuracy": 0.8,
+            "total_score": 17.9
           },
           {
             "model": "DeepSeek V4 Pro",
-            "predictions": 33,
-            "correct": 18,
-            "accuracy": 0.5455,
-            "total_score": 7.79
-          },
-          {
-            "model": "GPT-5.6 Terra",
-            "predictions": 45,
-            "correct": 29,
-            "accuracy": 0.6444,
-            "total_score": 17.79
-          },
-          {
-            "model": "Gemini 3.8 Flash",
-            "predictions": 37,
-            "correct": 24,
-            "accuracy": 0.6486,
-            "total_score": 16.12
-          },
-          {
-            "model": "Grok 4.3",
-            "predictions": 34,
-            "correct": 16,
-            "accuracy": 0.4706,
-            "total_score": 3.27
-          },
-          {
-            "model": "Hermes 4 405B",
-            "predictions": 28,
-            "correct": 14,
-            "accuracy": 0.5,
-            "total_score": 3.8
-          },
-          {
-            "model": "Kimi K3.1 Pro",
             "predictions": 35,
             "correct": 20,
             "accuracy": 0.5714,
-            "total_score": 9.01
+            "total_score": 9.54
+          },
+          {
+            "model": "GPT-5.6 Terra",
+            "predictions": 47,
+            "correct": 31,
+            "accuracy": 0.6596,
+            "total_score": 19.11
+          },
+          {
+            "model": "Gemini 3.8 Flash",
+            "predictions": 39,
+            "correct": 26,
+            "accuracy": 0.6667,
+            "total_score": 17.81
+          },
+          {
+            "model": "Grok 4.3",
+            "predictions": 36,
+            "correct": 18,
+            "accuracy": 0.5,
+            "total_score": 4.62
+          },
+          {
+            "model": "Hermes 4 405B",
+            "predictions": 30,
+            "correct": 16,
+            "accuracy": 0.5333,
+            "total_score": 6.0
+          },
+          {
+            "model": "Kimi K3.1 Pro",
+            "predictions": 37,
+            "correct": 22,
+            "accuracy": 0.5946,
+            "total_score": 11.23
           },
           {
             "model": "Perplexity Sonar Pro",
-            "predictions": 43,
-            "correct": 27,
-            "accuracy": 0.6279,
-            "total_score": 12.53
+            "predictions": 45,
+            "correct": 29,
+            "accuracy": 0.6444,
+            "total_score": 13.75
           },
           {
             "model": "Qwen 3.8 Max",
-            "predictions": 23,
-            "correct": 15,
-            "accuracy": 0.6522,
-            "total_score": 8.48
+            "predictions": 25,
+            "correct": 17,
+            "accuracy": 0.68,
+            "total_score": 10.26
           }
         ]
       }
@@ -980,21 +996,21 @@
     "models": [
       {
         "model": "Claude Sonnet 5.5",
-        "calibration_error": 0.1657,
+        "calibration_error": 0.1718,
         "buckets": [
           {
             "confidence_range": "50-59%",
             "confidence_midpoint": 0.55,
-            "predictions": 51,
+            "predictions": 52,
             "correct": 18,
-            "actual_accuracy": 0.3529
+            "actual_accuracy": 0.3462
           },
           {
             "confidence_range": "60-69%",
             "confidence_midpoint": 0.65,
-            "predictions": 17,
-            "correct": 15,
-            "actual_accuracy": 0.8824
+            "predictions": 20,
+            "correct": 18,
+            "actual_accuracy": 0.9
           },
           {
             "confidence_range": "70-79%",
@@ -1014,7 +1030,7 @@
       },
       {
         "model": "DeepSeek V4 Pro",
-        "calibration_error": 0.1548,
+        "calibration_error": 0.1388,
         "buckets": [
           {
             "confidence_range": "50-59%",
@@ -1040,29 +1056,36 @@
           {
             "confidence_range": "80-89%",
             "confidence_midpoint": 0.85,
-            "predictions": 6,
-            "correct": 6,
+            "predictions": 9,
+            "correct": 9,
+            "actual_accuracy": 1.0
+          },
+          {
+            "confidence_range": "90%+",
+            "confidence_midpoint": 0.925,
+            "predictions": 1,
+            "correct": 1,
             "actual_accuracy": 1.0
           }
         ]
       },
       {
         "model": "GPT-5.6 Terra",
-        "calibration_error": 0.064,
+        "calibration_error": 0.0722,
         "buckets": [
           {
             "confidence_range": "50-59%",
             "confidence_midpoint": 0.55,
-            "predictions": 42,
-            "correct": 25,
-            "actual_accuracy": 0.5952
+            "predictions": 43,
+            "correct": 26,
+            "actual_accuracy": 0.6047
           },
           {
             "confidence_range": "60-69%",
             "confidence_midpoint": 0.65,
-            "predictions": 58,
-            "correct": 40,
-            "actual_accuracy": 0.6897
+            "predictions": 61,
+            "correct": 43,
+            "actual_accuracy": 0.7049
           },
           {
             "confidence_range": "70-79%",
@@ -1075,7 +1098,7 @@
       },
       {
         "model": "Gemini 3.8 Flash",
-        "calibration_error": 0.1795,
+        "calibration_error": 0.1857,
         "buckets": [
           {
             "confidence_range": "50-59%",
@@ -1094,22 +1117,22 @@
           {
             "confidence_range": "70-79%",
             "confidence_midpoint": 0.75,
-            "predictions": 17,
-            "correct": 13,
-            "actual_accuracy": 0.7647
+            "predictions": 19,
+            "correct": 15,
+            "actual_accuracy": 0.7895
           },
           {
             "confidence_range": "80-89%",
             "confidence_midpoint": 0.85,
-            "predictions": 11,
-            "correct": 11,
+            "predictions": 13,
+            "correct": 13,
             "actual_accuracy": 1.0
           }
         ]
       },
       {
         "model": "Grok 4.3",
-        "calibration_error": 0.1547,
+        "calibration_error": 0.1445,
         "buckets": [
           {
             "confidence_range": "50-59%",
@@ -1121,16 +1144,16 @@
           {
             "confidence_range": "60-69%",
             "confidence_midpoint": 0.65,
-            "predictions": 56,
-            "correct": 25,
-            "actual_accuracy": 0.4464
+            "predictions": 59,
+            "correct": 28,
+            "actual_accuracy": 0.4746
           },
           {
             "confidence_range": "70-79%",
             "confidence_midpoint": 0.75,
-            "predictions": 26,
-            "correct": 17,
-            "actual_accuracy": 0.6538
+            "predictions": 27,
+            "correct": 18,
+            "actual_accuracy": 0.6667
           },
           {
             "confidence_range": "80-89%",
@@ -1143,7 +1166,7 @@
       },
       {
         "model": "Hermes 4 405B",
-        "calibration_error": 0.3328,
+        "calibration_error": 0.2591,
         "buckets": [
           {
             "confidence_range": "60-69%",
@@ -1155,22 +1178,29 @@
           {
             "confidence_range": "70-79%",
             "confidence_midpoint": 0.75,
-            "predictions": 46,
-            "correct": 21,
-            "actual_accuracy": 0.4565
+            "predictions": 47,
+            "correct": 22,
+            "actual_accuracy": 0.4681
           },
           {
             "confidence_range": "80-89%",
             "confidence_midpoint": 0.85,
-            "predictions": 31,
-            "correct": 18,
-            "actual_accuracy": 0.5806
+            "predictions": 33,
+            "correct": 20,
+            "actual_accuracy": 0.6061
+          },
+          {
+            "confidence_range": "90%+",
+            "confidence_midpoint": 0.925,
+            "predictions": 1,
+            "correct": 1,
+            "actual_accuracy": 1.0
           }
         ]
       },
       {
         "model": "Kimi K3.1 Pro",
-        "calibration_error": 0.129,
+        "calibration_error": 0.1112,
         "buckets": [
           {
             "confidence_range": "50-59%",
@@ -1182,50 +1212,57 @@
           {
             "confidence_range": "60-69%",
             "confidence_midpoint": 0.65,
-            "predictions": 34,
-            "correct": 26,
-            "actual_accuracy": 0.7647
+            "predictions": 35,
+            "correct": 27,
+            "actual_accuracy": 0.7714
           },
           {
             "confidence_range": "70-79%",
             "confidence_midpoint": 0.75,
-            "predictions": 8,
-            "correct": 5,
-            "actual_accuracy": 0.625
+            "predictions": 9,
+            "correct": 6,
+            "actual_accuracy": 0.6667
           },
           {
             "confidence_range": "80-89%",
             "confidence_midpoint": 0.85,
-            "predictions": 4,
-            "correct": 4,
+            "predictions": 5,
+            "correct": 5,
+            "actual_accuracy": 1.0
+          },
+          {
+            "confidence_range": "90%+",
+            "confidence_midpoint": 0.925,
+            "predictions": 1,
+            "correct": 1,
             "actual_accuracy": 1.0
           }
         ]
       },
       {
         "model": "Perplexity Sonar Pro",
-        "calibration_error": 0.0691,
+        "calibration_error": 0.0663,
         "buckets": [
           {
             "confidence_range": "50-59%",
             "confidence_midpoint": 0.55,
-            "predictions": 54,
-            "correct": 29,
-            "actual_accuracy": 0.537
+            "predictions": 56,
+            "correct": 31,
+            "actual_accuracy": 0.5536
           },
           {
             "confidence_range": "60-69%",
             "confidence_midpoint": 0.65,
-            "predictions": 50,
-            "correct": 31,
-            "actual_accuracy": 0.62
+            "predictions": 52,
+            "correct": 33,
+            "actual_accuracy": 0.6346
           },
           {
             "confidence_range": "70-79%",
             "confidence_midpoint": 0.75,
-            "predictions": 12,
-            "correct": 10,
-            "actual_accuracy": 0.8333
+            "predictions": 13,
+            "correct": 11,
+            "actual_accuracy": 0.8462
           },
           {
             "confidence_range": "80-89%",
@@ -1238,7 +1275,7 @@
       },
       {
         "model": "Qwen 3.8 Max",
-        "calibration_error": 0.0858,
+        "calibration_error": 0.0965,
         "buckets": [
           {
             "confidence_range": "50-59%",
@@ -1250,9 +1287,9 @@
           {
             "confidence_range": "60-69%",
             "confidence_midpoint": 0.65,
-            "predictions": 35,
-            "correct": 24,
-            "actual_accuracy": 0.6857
+            "predictions": 39,
+            "correct": 28,
+            "actual_accuracy": 0.7179
           },
           {
             "confidence_range": "70-79%",
@@ -1267,13 +1304,13 @@
   },
   "herding": {
     "summary": {
-      "total_overlaps": 141,
-      "unanimous": 78,
-      "split": 63,
-      "herding_rate": 0.5532,
-      "unanimous_correct": 47,
-      "unanimous_accuracy": 0.6026,
-      "contrarian_wins": 37
+      "total_overlaps": 146,
+      "unanimous": 82,
+      "split": 64,
+      "herding_rate": 0.5616,
+      "unanimous_correct": 51,
+      "unanimous_accuracy": 0.622,
+      "contrarian_wins": 38
     },
     "daily_herding": [
       {
@@ -1431,6 +1468,12 @@
         "overlaps": 5,
         "unanimous": 2,
         "herding_rate": 0.4
+      },
+      {
+        "date": "2026-12-07",
+        "overlaps": 5,
+        "unanimous": 4,
+        "herding_rate": 0.8
       }
     ]
   },
@@ -2917,6 +2960,63 @@
           "accuracy": 0.8,
           "predictions": 5
         }
+      },
+      {
+        "date": "2026-12-07",
+        "Claude Sonnet 5.5": {
+          "daily_score": 2.42,
+          "cumulative_score": 30.38,
+          "accuracy": 0.75,
+          "predictions": 4
+        },
+        "DeepSeek V4 Pro": {
+          "daily_score": 4.4,
+          "cumulative_score": 26.71,
+          "accuracy": 1.0,
+          "predictions": 4
+        },
+        "GPT-5.6 Terra": {
+          "daily_score": 3.55,
+          "cumulative_score": 52.57,
+          "accuracy": 1.0,
+          "predictions": 4
+        },
+        "Gemini 3.8 Flash": {
+          "daily_score": 4.19,
+          "cumulative_score": 49.67,
+          "accuracy": 1.0,
+          "predictions": 4
+        },
+        "Grok 4.3": {
+          "daily_score": 3.6,
+          "cumulative_score": 20.1,
+          "accuracy": 1.0,
+          "predictions": 4
+        },
+        "Hermes 4 405B": {
+          "daily_score": 4.8,
+          "cumulative_score": 12.75,
+          "accuracy": 1.0,
+          "predictions": 4
+        },
+        "Kimi K3.1 Pro": {
+          "daily_score": 4.6,
+          "cumulative_score": 36.64,
+          "accuracy": 1.0,
+          "predictions": 4
+        },
+        "Perplexity Sonar Pro": {
+          "daily_score": 4.2,
+          "cumulative_score": 44.58,
+          "accuracy": 1.0,
+          "predictions": 5
+        },
+        "Qwen 3.8 Max": {
+          "daily_score": 4.08,
+          "cumulative_score": 31.76,
+          "accuracy": 1.0,
+          "predictions": 4
+        }
       }
     ],
     "rolling_accuracy": [
@@ -3231,6 +3331,18 @@
         "Kimi K3.1 Pro": 0.7143,
         "Perplexity Sonar Pro": 0.6522,
         "Qwen 3.8 Max": 0.75
+      },
+      {
+        "date": "2026-12-07",
+        "Claude Sonnet 5.5": 0.7647,
+        "DeepSeek V4 Pro": 0.7619,
+        "GPT-5.6 Terra": 0.75,
+        "Gemini 3.8 Flash": 0.8,
+        "Grok 4.3": 0.65,
+        "Hermes 4 405B": 0.75,
+        "Kimi K3.1 Pro": 0.7619,
+        "Perplexity Sonar Pro": 0.7391,
+        "Qwen 3.8 Max": 0.85
       }
     ]
   },
@@ -3239,340 +3351,329 @@
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "DeepSeek V4 Pro",
-        "matchups": 68,
+        "matchups": 71,
         "a_wins": 8,
         "b_wins": 9,
-        "ties": 51,
+        "ties": 54,
         "a_win_rate": 0.4706
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "GPT-5.6 Terra",
-        "matchups": 66,
+        "matchups": 69,
         "a_wins": 8,
         "b_wins": 13,
-        "ties": 45,
+        "ties": 48,
         "a_win_rate": 0.381
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "Gemini 3.8 Flash",
-        "matchups": 70,
+        "matchups": 73,
         "a_wins": 9,
         "b_wins": 15,
-        "ties": 46,
+        "ties": 49,
         "a_win_rate": 0.375
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "Grok 4.3",
-        "matchups": 71,
+        "matchups": 74,
         "a_wins": 11,
         "b_wins": 9,
-        "ties": 51,
+        "ties": 54,
         "a_win_rate": 0.55
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "Hermes 4 405B",
-        "matchups": 62,
+        "matchups": 65,
         "a_wins": 8,
         "b_wins": 9,
-        "ties": 45,
+        "ties": 48,
         "a_win_rate": 0.4706
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "Kimi K3.1 Pro",
-        "matchups": 70,
+        "matchups": 73,
         "a_wins": 7,
         "b_wins": 10,
-        "ties": 53,
+        "ties": 56,
         "a_win_rate": 0.4118
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 71,
+        "matchups": 75,
         "a_wins": 8,
-        "b_wins": 11,
-        "ties": 52,
-        "a_win_rate": 0.4211
+        "b_wins": 12,
+        "ties": 55,
+        "a_win_rate": 0.4
       },
       {
         "model_a": "Claude Sonnet 5.5",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 66,
+        "matchups": 69,
         "a_wins": 6,
         "b_wins": 9,
-        "ties": 51,
+        "ties": 54,
         "a_win_rate": 0.4
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "GPT-5.6 Terra",
-        "matchups": 82,
+        "matchups": 86,
         "a_wins": 4,
         "b_wins": 15,
-        "ties": 63,
+        "ties": 67,
         "a_win_rate": 0.2105
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "Gemini 3.8 Flash",
-        "matchups": 83,
+        "matchups": 87,
         "a_wins": 2,
         "b_wins": 11,
-        "ties": 70,
+        "ties": 74,
         "a_win_rate": 0.1538
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "Grok 4.3",
-        "matchups": 81,
+        "matchups": 85,
         "a_wins": 6,
         "b_wins": 3,
-        "ties": 72,
+        "ties": 76,
         "a_win_rate": 0.6667
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "Hermes 4 405B",
-        "matchups": 78,
+        "matchups": 82,
         "a_wins": 3,
         "b_wins": 0,
-        "ties": 75,
+        "ties": 79,
         "a_win_rate": 1.0
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "Kimi K3.1 Pro",
-        "matchups": 83,
+        "matchups": 87,
         "a_wins": 3,
         "b_wins": 5,
-        "ties": 75,
+        "ties": 79,
         "a_win_rate": 0.375
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 88,
+        "matchups": 92,
         "a_wins": 6,
         "b_wins": 16,
-        "ties": 66,
+        "ties": 70,
         "a_win_rate": 0.2727
       },
       {
         "model_a": "DeepSeek V4 Pro",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 84,
+        "matchups": 88,
         "a_wins": 2,
         "b_wins": 5,
-        "ties": 77,
+        "ties": 81,
         "a_win_rate": 0.2857
       },
       {
         "model_a": "GPT-5.6 Terra",
         "model_b": "Gemini 3.8 Flash",
-        "matchups": 83,
+        "matchups": 87,
         "a_wins": 11,
         "b_wins": 7,
-        "ties": 65,
+        "ties": 69,
         "a_win_rate": 0.6111
       },
       {
         "model_a": "GPT-5.6 Terra",
         "model_b": "Grok 4.3",
-        "matchups": 86,
+        "matchups": 90,
         "a_wins": 22,
         "b_wins": 4,
-        "ties": 60,
+        "ties": 64,
         "a_win_rate": 0.8462
       },
       {
         "model_a": "GPT-5.6 Terra",
         "model_b": "Hermes 4 405B",
-        "matchups": 79,
+        "matchups": 83,
         "a_wins": 16,
         "b_wins": 3,
-        "ties": 60,
+        "ties": 64,
         "a_win_rate": 0.8421
       },
       {
         "model_a": "GPT-5.6 Terra",
         "model_b": "Kimi K3.1 Pro",
-        "matchups": 78,
+        "matchups": 82,
         "a_wins": 10,
         "b_wins": 4,
-        "ties": 64,
+        "ties": 68,
         "a_win_rate": 0.7143
       },
       {
         "model_a": "GPT-5.6 Terra",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 95,
+        "matchups": 99,
         "a_wins": 11,
         "b_wins": 7,
-        "ties": 77,
+        "ties": 81,
         "a_win_rate": 0.6111
       },
       {
         "model_a": "GPT-5.6 Terra",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 74,
+        "matchups": 78,
         "a_wins": 9,
         "b_wins": 5,
-        "ties": 60,
+        "ties": 64,
         "a_win_rate": 0.6429
       },
       {
         "model_a": "Gemini 3.8 Flash",
         "model_b": "Grok 4.3",
-        "matchups": 85,
+        "matchups": 89,
         "a_wins": 13,
         "b_wins": 3,
-        "ties": 69,
+        "ties": 73,
         "a_win_rate": 0.8125
       },
       {
         "model_a": "Gemini 3.8 Flash",
         "model_b": "Hermes 4 405B",
-        "matchups": 80,
+        "matchups": 84,
         "a_wins": 15,
         "b_wins": 1,
-        "ties": 64,
+        "ties": 68,
         "a_win_rate": 0.9375
       },
       {
         "model_a": "Gemini 3.8 Flash",
         "model_b": "Kimi K3.1 Pro",
-        "matchups": 85,
+        "matchups": 89,
         "a_wins": 8,
         "b_wins": 2,
-        "ties": 75,
+        "ties": 79,
         "a_win_rate": 0.8
       },
       {
         "model_a": "Gemini 3.8 Flash",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 92,
+        "matchups": 96,
         "a_wins": 9,
         "b_wins": 9,
-        "ties": 74,
+        "ties": 78,
         "a_win_rate": 0.5
       },
       {
         "model_a": "Gemini 3.8 Flash",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 76,
+        "matchups": 80,
         "a_wins": 9,
         "b_wins": 4,
-        "ties": 63,
+        "ties": 67,
         "a_win_rate": 0.6923
       },
       {
         "model_a": "Grok 4.3",
         "model_b": "Hermes 4 405B",
-        "matchups": 77,
+        "matchups": 81,
         "a_wins": 3,
         "b_wins": 3,
-        "ties": 71,
+        "ties": 75,
         "a_win_rate": 0.5
       },
       {
         "model_a": "Grok 4.3",
         "model_b": "Kimi K3.1 Pro",
-        "matchups": 80,
+        "matchups": 84,
         "a_wins": 2,
         "b_wins": 9,
-        "ties": 69,
+        "ties": 73,
         "a_win_rate": 0.1818
       },
       {
         "model_a": "Grok 4.3",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 91,
+        "matchups": 95,
         "a_wins": 3,
         "b_wins": 15,
-        "ties": 73,
+        "ties": 77,
         "a_win_rate": 0.1667
       },
       {
         "model_a": "Grok 4.3",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 74,
+        "matchups": 78,
         "a_wins": 2,
         "b_wins": 8,
-        "ties": 64,
+        "ties": 68,
         "a_win_rate": 0.2
       },
       {
         "model_a": "Hermes 4 405B",
         "model_b": "Kimi K3.1 Pro",
-        "matchups": 76,
+        "matchups": 80,
         "a_wins": 0,
         "b_wins": 8,
-        "ties": 68,
+        "ties": 72,
         "a_win_rate": 0.0
       },
       {
         "model_a": "Hermes 4 405B",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 81,
+        "matchups": 85,
         "a_wins": 2,
         "b_wins": 11,
-        "ties": 68,
+        "ties": 72,
         "a_win_rate": 0.1538
       },
       {
         "model_a": "Hermes 4 405B",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 74,
+        "matchups": 78,
         "a_wins": 0,
         "b_wins": 5,
-        "ties": 69,
+        "ties": 73,
         "a_win_rate": 0.0
       },
       {
         "model_a": "Kimi K3.1 Pro",
         "model_b": "Perplexity Sonar Pro",
-        "matchups": 83,
+        "matchups": 87,
         "a_wins": 8,
         "b_wins": 11,
-        "ties": 64,
+        "ties": 68,
         "a_win_rate": 0.4211
       },
       {
         "model_a": "Kimi K3.1 Pro",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 83,
+        "matchups": 87,
         "a_wins": 3,
         "b_wins": 2,
-        "ties": 78,
+        "ties": 82,
         "a_win_rate": 0.6
       },
       {
         "model_a": "Perplexity Sonar Pro",
         "model_b": "Qwen 3.8 Max",
-        "matchups": 77,
+        "matchups": 81,
         "a_wins": 10,
         "b_wins": 5,
-        "ties": 62,
+        "ties": 66,
         "a_win_rate": 0.6667
       }
     ],
     "recent_clashes": [
-      {
-        "date": "2026-12-04",
-        "ticker": "QQQ",
-        "model_a": "DeepSeek V4 Pro",
-        "model_a_direction": "down",
-        "model_a_correct": true,
-        "model_b": "Grok 4.3",
-        "model_b_direction": "up",
-        "model_b_correct": false,
-        "winner": "DeepSeek V4 Pro"
-      },
       {
         "date": "2026-12-04",
         "ticker": "QQQ",
@@ -3726,6 +3827,17 @@
         "model_b_direction": "down",
         "model_b_correct": true,
         "winner": "Qwen 3.8 Max"
+      },
+      {
+        "date": "2026-12-07",
+        "ticker": "BTC-USD",
+        "model_a": "Claude Sonnet 5.5",
+        "model_a_direction": "down",
+        "model_a_correct": false,
+        "model_b": "Perplexity Sonar Pro",
+        "model_b_direction": "up",
+        "model_b_correct": true,
+        "winner": "Perplexity Sonar Pro"
       }
     ]
   },
@@ -3733,84 +3845,84 @@
     "models": [
       {
         "model": "Claude Sonnet 5.5",
-        "predictions": 88,
-        "accuracy": 0.5795,
-        "accuracy_lower_bound": 0.4752,
-        "brier_score": 0.2058,
-        "avg_return_pct": 0.8141,
-        "total_return_pct": 71.64
+        "predictions": 92,
+        "accuracy": 0.587,
+        "accuracy_lower_bound": 0.4848,
+        "brier_score": 0.2039,
+        "avg_return_pct": 0.8405,
+        "total_return_pct": 77.32
       },
       {
         "model": "DeepSeek V4 Pro",
-        "predictions": 109,
-        "accuracy": 0.5046,
-        "accuracy_lower_bound": 0.4122,
-        "brier_score": 0.2505,
-        "avg_return_pct": 0.8171,
-        "total_return_pct": 89.07
+        "predictions": 113,
+        "accuracy": 0.5221,
+        "accuracy_lower_bound": 0.4308,
+        "brier_score": 0.2425,
+        "avg_return_pct": 0.9528,
+        "total_return_pct": 107.66
       },
       {
         "model": "GPT-5.6 Terra",
-        "predictions": 107,
-        "accuracy": 0.6636,
-        "accuracy_lower_bound": 0.5697,
-        "brier_score": 0.2182,
-        "avg_return_pct": 1.1655,
-        "total_return_pct": 124.71
+        "predictions": 111,
+        "accuracy": 0.6757,
+        "accuracy_lower_bound": 0.584,
+        "brier_score": 0.2151,
+        "avg_return_pct": 1.291,
+        "total_return_pct": 143.3
       },
       {
         "model": "Gemini 3.8 Flash",
-        "predictions": 104,
-        "accuracy": 0.6346,
-        "accuracy_lower_bound": 0.5388,
-        "brier_score": 0.2178,
-        "avg_return_pct": 0.9612,
-        "total_return_pct": 99.97
+        "predictions": 108,
+        "accuracy": 0.6481,
+        "accuracy_lower_bound": 0.5544,
+        "brier_score": 0.2114,
+        "avg_return_pct": 1.0978,
+        "total_return_pct": 118.56
       },
       {
         "model": "Grok 4.3",
-        "predictions": 104,
-        "accuracy": 0.4904,
-        "accuracy_lower_bound": 0.3964,
-        "brier_score": 0.2574,
-        "avg_return_pct": 0.5771,
-        "total_return_pct": 60.02
+        "predictions": 108,
+        "accuracy": 0.5093,
+        "accuracy_lower_bound": 0.4163,
+        "brier_score": 0.2524,
+        "avg_return_pct": 0.7279,
+        "total_return_pct": 78.62
       },
       {
         "model": "Hermes 4 405B",
-        "predictions": 91,
-        "accuracy": 0.4615,
-        "accuracy_lower_bound": 0.3628,
-        "brier_score": 0.3151,
-        "avg_return_pct": 0.9526,
-        "total_return_pct": 86.68
+        "predictions": 95,
+        "accuracy": 0.4842,
+        "accuracy_lower_bound": 0.3863,
+        "brier_score": 0.3033,
+        "avg_return_pct": 1.1082,
+        "total_return_pct": 105.28
       },
       {
         "model": "Kimi K3.1 Pro",
-        "predictions": 105,
-        "accuracy": 0.5714,
-        "accuracy_lower_bound": 0.4759,
-        "brier_score": 0.2295,
-        "avg_return_pct": 0.8344,
-        "total_return_pct": 87.61
+        "predictions": 109,
+        "accuracy": 0.5872,
+        "accuracy_lower_bound": 0.4933,
+        "brier_score": 0.2232,
+        "avg_return_pct": 0.9744,
+        "total_return_pct": 106.2
       },
       {
         "model": "Perplexity Sonar Pro",
-        "predictions": 118,
-        "accuracy": 0.6102,
-        "accuracy_lower_bound": 0.52,
-        "brier_score": 0.2274,
-        "avg_return_pct": 0.9301,
-        "total_return_pct": 109.76
+        "predictions": 123,
+        "accuracy": 0.626,
+        "accuracy_lower_bound": 0.5379,
+        "brier_score": 0.2236,
+        "avg_return_pct": 1.0643,
+        "total_return_pct": 130.91
       },
       {
         "model": "Qwen 3.8 Max",
-        "predictions": 98,
-        "accuracy": 0.5612,
-        "accuracy_lower_bound": 0.4625,
-        "brier_score": 0.2308,
-        "avg_return_pct": 0.9025,
-        "total_return_pct": 88.45
+        "predictions": 102,
+        "accuracy": 0.5784,
+        "accuracy_lower_bound": 0.4815,
+        "brier_score": 0.2267,
+        "avg_return_pct": 1.0494,
+        "total_return_pct": 107.04
       }
     ],
     "committees": [
@@ -3821,12 +3933,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 3,
-        "signals": 34,
-        "signals_per_day": 1.31,
-        "correct": 29,
-        "accuracy": 0.8529,
-        "accuracy_lower_bound": 0.6987,
-        "avg_return_pct": 2.3979
+        "signals": 37,
+        "signals_per_day": 1.37,
+        "correct": 32,
+        "accuracy": 0.8649,
+        "accuracy_lower_bound": 0.7202,
+        "avg_return_pct": 2.4261
       },
       {
         "models": [
@@ -3836,12 +3948,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 29,
-        "signals_per_day": 1.12,
-        "correct": 25,
-        "accuracy": 0.8621,
-        "accuracy_lower_bound": 0.6944,
-        "avg_return_pct": 2.7692
+        "signals": 32,
+        "signals_per_day": 1.19,
+        "correct": 28,
+        "accuracy": 0.875,
+        "accuracy_lower_bound": 0.7193,
+        "avg_return_pct": 2.7671
       },
       {
         "models": [
@@ -3851,12 +3963,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 33,
-        "signals_per_day": 1.27,
-        "correct": 28,
-        "accuracy": 0.8485,
-        "accuracy_lower_bound": 0.6908,
-        "avg_return_pct": 2.4599
+        "signals": 36,
+        "signals_per_day": 1.33,
+        "correct": 31,
+        "accuracy": 0.8611,
+        "accuracy_lower_bound": 0.7134,
+        "avg_return_pct": 2.4838
       },
       {
         "models": [
@@ -3866,12 +3978,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 33,
-        "signals_per_day": 1.27,
-        "correct": 28,
-        "accuracy": 0.8485,
-        "accuracy_lower_bound": 0.6908,
-        "avg_return_pct": 2.447
+        "signals": 36,
+        "signals_per_day": 1.33,
+        "correct": 31,
+        "accuracy": 0.8611,
+        "accuracy_lower_bound": 0.7134,
+        "avg_return_pct": 2.472
       },
       {
         "models": [
@@ -3881,12 +3993,12 @@
           "Kimi K3.1 Pro"
         ],
         "size": 4,
-        "signals": 32,
-        "signals_per_day": 1.23,
-        "correct": 27,
-        "accuracy": 0.8438,
-        "accuracy_lower_bound": 0.6825,
-        "avg_return_pct": 2.6529
+        "signals": 35,
+        "signals_per_day": 1.3,
+        "correct": 30,
+        "accuracy": 0.8571,
+        "accuracy_lower_bound": 0.7062,
+        "avg_return_pct": 2.6609
       },
       {
         "models": [
@@ -3896,12 +4008,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 31,
-        "signals_per_day": 1.19,
-        "correct": 26,
-        "accuracy": 0.8387,
-        "accuracy_lower_bound": 0.6737,
-        "avg_return_pct": 2.593
+        "signals": 34,
+        "signals_per_day": 1.26,
+        "correct": 29,
+        "accuracy": 0.8529,
+        "accuracy_lower_bound": 0.6987,
+        "avg_return_pct": 2.6066
       },
       {
         "models": [
@@ -3911,26 +4023,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 31,
-        "signals_per_day": 1.19,
-        "correct": 26,
-        "accuracy": 0.8387,
-        "accuracy_lower_bound": 0.6737,
-        "avg_return_pct": 2.5883
-      },
-      {
-        "models": [
-          "Claude Sonnet 5.5",
-          "GPT-5.6 Terra",
-          "Kimi K3.1 Pro"
-        ],
-        "size": 3,
-        "signals": 37,
-        "signals_per_day": 1.42,
-        "correct": 30,
-        "accuracy": 0.8108,
-        "accuracy_lower_bound": 0.6579,
-        "avg_return_pct": 2.2239
+        "signals": 34,
+        "signals_per_day": 1.26,
+        "correct": 29,
+        "accuracy": 0.8529,
+        "accuracy_lower_bound": 0.6987,
+        "avg_return_pct": 2.6022
       },
       {
         "models": [
@@ -3940,12 +4038,26 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 29,
-        "signals_per_day": 1.12,
-        "correct": 24,
-        "accuracy": 0.8276,
-        "accuracy_lower_bound": 0.6545,
-        "avg_return_pct": 2.3723
+        "signals": 32,
+        "signals_per_day": 1.19,
+        "correct": 27,
+        "accuracy": 0.8438,
+        "accuracy_lower_bound": 0.6825,
+        "avg_return_pct": 2.4074
+      },
+      {
+        "models": [
+          "Claude Sonnet 5.5",
+          "GPT-5.6 Terra",
+          "Kimi K3.1 Pro"
+        ],
+        "size": 3,
+        "signals": 40,
+        "signals_per_day": 1.48,
+        "correct": 33,
+        "accuracy": 0.825,
+        "accuracy_lower_bound": 0.6805,
+        "avg_return_pct": 2.2631
       },
       {
         "models": [
@@ -3954,12 +4066,12 @@
           "Gemini 3.8 Flash"
         ],
         "size": 3,
-        "signals": 35,
-        "signals_per_day": 1.35,
-        "correct": 28,
-        "accuracy": 0.8,
-        "accuracy_lower_bound": 0.6411,
-        "avg_return_pct": 2.5376
+        "signals": 38,
+        "signals_per_day": 1.41,
+        "correct": 31,
+        "accuracy": 0.8158,
+        "accuracy_lower_bound": 0.6658,
+        "avg_return_pct": 2.5541
       },
       {
         "models": [
@@ -3969,12 +4081,12 @@
           "Perplexity Sonar Pro"
         ],
         "size": 4,
-        "signals": 35,
-        "signals_per_day": 1.35,
-        "correct": 28,
-        "accuracy": 0.8,
-        "accuracy_lower_bound": 0.6411,
-        "avg_return_pct": 2.3244
+        "signals": 38,
+        "signals_per_day": 1.41,
+        "correct": 31,
+        "accuracy": 0.8158,
+        "accuracy_lower_bound": 0.6658,
+        "avg_return_pct": 2.3577
       },
       {
         "models": [
@@ -3984,12 +4096,12 @@
           "Kimi K3.1 Pro"
         ],
         "size": 4,
-        "signals": 35,
-        "signals_per_day": 1.35,
-        "correct": 28,
-        "accuracy": 0.8,
-        "accuracy_lower_bound": 0.6411,
-        "avg_return_pct": 2.3053
+        "signals": 38,
+        "signals_per_day": 1.41,
+        "correct": 31,
+        "accuracy": 0.8158,
+        "accuracy_lower_bound": 0.6658,
+        "avg_return_pct": 2.3401
       },
       {
         "models": [
@@ -3999,12 +4111,12 @@
           "Gemini 3.8 Flash"
         ],
         "size": 4,
-        "signals": 31,
-        "signals_per_day": 1.19,
-        "correct": 25,
-        "accuracy": 0.8065,
-        "accuracy_lower_bound": 0.6372,
-        "avg_return_pct": 2.6868
+        "signals": 34,
+        "signals_per_day": 1.26,
+        "correct": 28,
+        "accuracy": 0.8235,
+        "accuracy_lower_bound": 0.6649,
+        "avg_return_pct": 2.6921
       },
       {
         "models": [
@@ -4014,12 +4126,12 @@
           "Perplexity Sonar Pro"
         ],
         "size": 4,
-        "signals": 34,
-        "signals_per_day": 1.31,
-        "correct": 27,
-        "accuracy": 0.7941,
-        "accuracy_lower_bound": 0.632,
-        "avg_return_pct": 2.6037
+        "signals": 37,
+        "signals_per_day": 1.37,
+        "correct": 30,
+        "accuracy": 0.8108,
+        "accuracy_lower_bound": 0.6579,
+        "avg_return_pct": 2.6153
       },
       {
         "models": [
@@ -4029,26 +4141,12 @@
           "Kimi K3.1 Pro"
         ],
         "size": 4,
-        "signals": 34,
-        "signals_per_day": 1.31,
-        "correct": 27,
-        "accuracy": 0.7941,
-        "accuracy_lower_bound": 0.632,
-        "avg_return_pct": 2.3731
-      },
-      {
-        "models": [
-          "Claude Sonnet 5.5",
-          "DeepSeek V4 Pro",
-          "GPT-5.6 Terra"
-        ],
-        "size": 3,
         "signals": 37,
-        "signals_per_day": 1.42,
-        "correct": 29,
-        "accuracy": 0.7838,
-        "accuracy_lower_bound": 0.628,
-        "avg_return_pct": 2.1894
+        "signals_per_day": 1.37,
+        "correct": 30,
+        "accuracy": 0.8108,
+        "accuracy_lower_bound": 0.6579,
+        "avg_return_pct": 2.4033
       },
       {
         "models": [
@@ -4058,12 +4156,26 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 30,
-        "signals_per_day": 1.15,
-        "correct": 24,
+        "signals": 33,
+        "signals_per_day": 1.22,
+        "correct": 27,
+        "accuracy": 0.8182,
+        "accuracy_lower_bound": 0.6561,
+        "avg_return_pct": 2.6589
+      },
+      {
+        "models": [
+          "Claude Sonnet 5.5",
+          "DeepSeek V4 Pro",
+          "GPT-5.6 Terra"
+        ],
+        "size": 3,
+        "signals": 40,
+        "signals_per_day": 1.48,
+        "correct": 32,
         "accuracy": 0.8,
-        "accuracy_lower_bound": 0.6269,
-        "avg_return_pct": 2.6502
+        "accuracy_lower_bound": 0.6524,
+        "avg_return_pct": 2.2311
       },
       {
         "models": [
@@ -4073,12 +4185,12 @@
           "Hermes 4 405B"
         ],
         "size": 4,
-        "signals": 33,
-        "signals_per_day": 1.27,
-        "correct": 26,
-        "accuracy": 0.7879,
-        "accuracy_lower_bound": 0.6225,
-        "avg_return_pct": 2.5465
+        "signals": 36,
+        "signals_per_day": 1.33,
+        "correct": 29,
+        "accuracy": 0.8056,
+        "accuracy_lower_bound": 0.6497,
+        "avg_return_pct": 2.5631
       },
       {
         "models": [
@@ -4088,12 +4200,27 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 33,
-        "signals_per_day": 1.27,
+        "signals": 36,
+        "signals_per_day": 1.33,
+        "correct": 29,
+        "accuracy": 0.8056,
+        "accuracy_lower_bound": 0.6497,
+        "avg_return_pct": 2.4888
+      },
+      {
+        "models": [
+          "Claude Sonnet 5.5",
+          "GPT-5.6 Terra",
+          "Gemini 3.8 Flash",
+          "Grok 4.3"
+        ],
+        "size": 4,
+        "signals": 32,
+        "signals_per_day": 1.19,
         "correct": 26,
-        "accuracy": 0.7879,
-        "accuracy_lower_bound": 0.6225,
-        "avg_return_pct": 2.4653
+        "accuracy": 0.8125,
+        "accuracy_lower_bound": 0.6469,
+        "avg_return_pct": 2.5108
       },
       {
         "models": [
@@ -4102,12 +4229,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 3,
-        "signals": 36,
-        "signals_per_day": 1.38,
-        "correct": 28,
-        "accuracy": 0.7778,
-        "accuracy_lower_bound": 0.6191,
-        "avg_return_pct": 2.3552
+        "signals": 39,
+        "signals_per_day": 1.44,
+        "correct": 31,
+        "accuracy": 0.7949,
+        "accuracy_lower_bound": 0.6447,
+        "avg_return_pct": 2.3853
       },
       {
         "models": [
@@ -4117,27 +4244,12 @@
           "Qwen 3.8 Max"
         ],
         "size": 4,
-        "signals": 36,
-        "signals_per_day": 1.38,
-        "correct": 28,
-        "accuracy": 0.7778,
-        "accuracy_lower_bound": 0.6191,
-        "avg_return_pct": 2.3552
-      },
-      {
-        "models": [
-          "Claude Sonnet 5.5",
-          "GPT-5.6 Terra",
-          "Gemini 3.8 Flash",
-          "Grok 4.3"
-        ],
-        "size": 4,
-        "signals": 29,
-        "signals_per_day": 1.12,
-        "correct": 23,
-        "accuracy": 0.7931,
-        "accuracy_lower_bound": 0.6161,
-        "avg_return_pct": 2.4864
+        "signals": 39,
+        "signals_per_day": 1.44,
+        "correct": 31,
+        "accuracy": 0.7949,
+        "accuracy_lower_bound": 0.6447,
+        "avg_return_pct": 2.3853
       },
       {
         "models": [
@@ -4147,12 +4259,12 @@
           "Kimi K3.1 Pro"
         ],
         "size": 4,
-        "signals": 35,
-        "signals_per_day": 1.35,
-        "correct": 27,
-        "accuracy": 0.7714,
-        "accuracy_lower_bound": 0.6098,
-        "avg_return_pct": 2.4321
+        "signals": 38,
+        "signals_per_day": 1.41,
+        "correct": 30,
+        "accuracy": 0.7895,
+        "accuracy_lower_bound": 0.6365,
+        "avg_return_pct": 2.4569
       },
       {
         "models": [
@@ -4162,12 +4274,12 @@
           "Kimi K3.1 Pro"
         ],
         "size": 4,
-        "signals": 31,
-        "signals_per_day": 1.19,
-        "correct": 24,
-        "accuracy": 0.7742,
-        "accuracy_lower_bound": 0.6019,
-        "avg_return_pct": 2.2171
+        "signals": 34,
+        "signals_per_day": 1.26,
+        "correct": 27,
+        "accuracy": 0.7941,
+        "accuracy_lower_bound": 0.632,
+        "avg_return_pct": 2.2638
       },
       {
         "models": [
@@ -4177,12 +4289,12 @@
           "Grok 4.3"
         ],
         "size": 4,
-        "signals": 31,
-        "signals_per_day": 1.19,
-        "correct": 24,
-        "accuracy": 0.7742,
-        "accuracy_lower_bound": 0.6019,
-        "avg_return_pct": 2.2034
+        "signals": 34,
+        "signals_per_day": 1.26,
+        "correct": 27,
+        "accuracy": 0.7941,
+        "accuracy_lower_bound": 0.632,
+        "avg_return_pct": 2.2513
       }
     ],
     "min_committee_signals": 10

@@ -1,5 +1,5 @@
 {
-  "balance": 32453.21,
+  "balance": 32669.84,
   "starting_balance": 25000,
   "trades": [
     {
@@ -549,11 +549,11 @@
       "date": "2026-12-07",
       "ticker": "TSLA",
       "direction": "down",
-      "entry_price": null,
-      "exit_price": null,
-      "shares": null,
-      "pnl": null,
-      "pnl_pct": null,
+      "entry_price": 370.61,
+      "exit_price": 368.12,
+      "shares": 87,
+      "pnl": 216.63,
+      "pnl_pct": 0.67,
       "models": [
         "Kimi K3.1 Pro",
         "Hermes 4 405B",
@@ -565,7 +565,7 @@
         "GPT-5.6 Terra"
       ],
       "confidence": 0.7588,
-      "status": "OPEN"
+      "status": "CLOSED"
     }
   ]
 }
