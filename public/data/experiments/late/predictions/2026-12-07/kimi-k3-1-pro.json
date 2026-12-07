@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "slug": "kimi-k3-1-pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "model_display_name": "Kimi K3.1 Pro",
+  "generated_at": "2026-12-07T15:01:31.147742+00:00",
+  "market_context": "The selloff is concentrated in AI/chips and Tesla rather than the whole market: AP reports most stocks rising and the Dow slightly positive even as Nvidia drags the Nasdaq lower (apnews.com). Nvidia's delayed 10-Q and Tesla's terminated SpaceX talks are fresh overhangs, while VIX at 22.95 and the 10-year yield at 5.02% keep risk appetite fragile. Today's calendar is comparatively quiet, with attention already turning to Wednesday's Fed decision and Thursday's CPI (finance.yahoo.com).",
+  "predictions": [
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_001",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 508.8,
+      "model_reported_price": 507.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "Positive breadth favors the Dow: AP says a majority of stocks are advancing, while Verizon led Dow gainers and AAPL and MSFT are each up 1.40% in the live snapshot ([proactiveinvestors.com). With DIA near the lower end of its narrow $507.28-$509.27 opening range, modest defensive rotation should lift it above the baseline by the close.",
+      "current_price_at_prediction": 507.96,
+      "prev_close": 507.56,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 641.5,
+      "model_reported_price": 644.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "The Nasdaq's loss deepened from approximately 1.10% at the open to 1.45% at 10 ET, while Nvidia remains down 7.10% after missing its quarterly filing deadline (streetinsider.com, themarketpulse.vercel.app). Persistent chip weakness and pre-Fed de-risking favor a marginal break of the $642.15 session low rather than a durable recovery.",
+      "current_price_at_prediction": 644.95,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 355.5,
+      "model_reported_price": 360.24,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Tesla's decline intensified from the initially reported 8.7% drop to 12.28% at 10 ET after merger talks with SpaceX ended over terms including valuation (proactiveinvestors.com). The live price remains close to the $357.70 session low, indicating sustained liquidation and making a modest new low more likely than a full reversal.",
+      "current_price_at_prediction": 360.24,
+      "prev_close": 410.65,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_kimi-k3-1-pro_20261207_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 45800.0,
+      "model_reported_price": 46494.51,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Bitcoin has fallen back to $46494 after failing to hold its $48650 intraday rebound and remains down 21% over five days; the broader selloff was linked to AI and quantum-computing security concerns (finance.yahoo.com). Weekend reassurances may limit panic, but the rejected rebound and fragile equity risk appetite favor a retest of today's $45856 low by 4 PM ET.",
+      "current_price_at_prediction": 46494.51,
+      "prev_close": 46408.95,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    }
+  ],
+  "run": {
+    "provider": "InferenceNet",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia/",
+      "https://getxbots.com/open",
+      "https://www.proactiveinvestors.com/companies/news/1103035/markets-live-dow-edges-higher-as-nasdaq-and-s-p-500-fall-at-the-open-1103035.html",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+      "https://themarketpulse.vercel.app/",
+      "https://aichats.me/market-tracker",
+      "https://www.streetinsider.com/Reuters/Nasdaq+falls+1%25+at+open+as+AI+jitters+linger%3B+Tesla+drops/27443306.html",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 81.4,
+    "prompt_tokens": 5268,
+    "completion_tokens": 7175,
+    "cost_usd": 0.1180861,
+    "finished_at": "2026-12-07T15:01:31.147742+00:00",
+    "normalization_issues": []
+  }
+}

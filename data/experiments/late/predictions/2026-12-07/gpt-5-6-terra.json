@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-07T15:00:31.237543+00:00",
+  "market_context": "Risk appetite remains weak ahead of the December 9 Federal Reserve decision and December 10 CPI release, with the VIX up 5.9% and the 10-year yield at 5.02%. Nvidia's delayed 10-Q and disclosed internal-control weaknesses are keeping pressure on semiconductors, while Tesla is digesting the terminated SpaceX merger talks; however, the 10:00 ET lows in SPY, QQQ and NVDA suggest some scope for a modest late-session stabilization from the snapshot levels.",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261207_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 723.75,
+      "model_reported_price": 723.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "The broad market is lower for the day, but SPY at $723.16 is only modestly above its $722.08 intraday low at 10:00 ET. The primary drag is concentrated in AI and semiconductors rather than the Dow-oriented cyclicals, so a limited rebound toward roughly a 0.6% daily decline is more likely than a renewed sharp leg down.",
+      "current_price_at_prediction": 723.16,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261207_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 645.9,
+      "model_reported_price": 644.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "QQQ is down 1.45% and trading just above its $642.15 session low after the Nvidia-driven technology selloff. Nvidia's filing issue remains a negative overhang, but Alphabet, Meta, Apple and Microsoft are green intraday, which should cushion the index and support a modest bounce from 10:00 ET levels.",
+      "current_price_at_prediction": 644.95,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261207_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 129.7,
+      "model_reported_price": 128.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "NVDA has already fallen 7.1% today following Friday's 7.8% decline, while the company says it intends to file within its extension period despite the disclosed material weaknesses in internal controls. With the stock holding above its $126.54 intraday low, the heavily oversold move is likely to see a small closing recovery, though it should remain deeply negative for the day.",
+      "current_price_at_prediction": 128.95,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 23.8,
+    "prompt_tokens": 29207,
+    "completion_tokens": 1411,
+    "cost_usd": 0.108256,
+    "finished_at": "2026-12-07T15:00:31.237543+00:00",
+    "normalization_issues": []
+  }
+}

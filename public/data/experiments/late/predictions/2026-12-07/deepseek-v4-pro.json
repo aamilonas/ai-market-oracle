@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-07T15:01:01.647121+00:00",
+  "market_context": "US stocks opened mixed as AI chip stocks sold off sharply, with Nvidia down 7% on internal control issues and Tesla plunging 12% after SpaceX merger talks collapsed. The Dow edged higher on rotation into defensive names, while the Nasdaq dropped over 1%. Elevated VIX above 22 indicates heightened fear ahead of Wednesday's Fed decision.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261207_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 638.5,
+      "model_reported_price": 644.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "The Nasdaq 100 is pressured by a sharp sell-off in Nvidia (-7%) and Tesla (-12%) driven by governance scandals and the SpaceX merger collapse [cnbc.com]. Chip stocks broadly decline, and the index likely extends losses as AI growth concerns persist.",
+      "current_price_at_prediction": 644.95,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261207_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 719.5,
+      "model_reported_price": 723.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Despite gains in a few mega-cap tech names, the S&P 500 is dragged down by plunging semiconductor and EV stocks [finance.yahoo.com]. With VIX spiking over 22, uncertainty and bearish sentiment are likely to push the index lower into the close.",
+      "current_price_at_prediction": 723.16,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261207_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 125.5,
+      "model_reported_price": 128.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nvidia delayed its 10-Q filing due to material weaknesses in internal controls, compounding allegations of improper chip flows to China [cnbc.com]. The 7% morning drop and ongoing negative headlines will likely drive further selling.",
+      "current_price_at_prediction": 128.95,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261207_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 355.0,
+      "model_reported_price": 360.24,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Tesla tumbled 12% after merger talks with SpaceX ended over valuation disagreements [proactiveinvestors.com]. The collapse of a major strategic deal is a strong negative catalyst that should continue to weigh on the stock throughout the session.",
+      "current_price_at_prediction": 360.24,
+      "prev_close": 410.65,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Relace",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision",
+      "https://getxbots.com/open",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "https://www.proactiveinvestors.com/companies/news/1103035/markets-live-dow-edges-higher-as-nasdaq-and-s-p-500-fall-at-the-open-1103035.html",
+      "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+      "https://themarketpulse.vercel.app/",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html",
+      "https://aichats.me/market-tracker"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 54.3,
+    "prompt_tokens": 5314,
+    "completion_tokens": 5205,
+    "cost_usd": 0.01948542532,
+    "finished_at": "2026-12-07T15:01:01.647121+00:00",
+    "normalization_issues": []
+  }
+}

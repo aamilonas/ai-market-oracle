@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-07T15:00:22.032346+00:00",
+  "market_context": "Markets opened mixed with tech under pressure from Nvidia's delayed filing and Tesla's failed SpaceX merger, while Dow holds steady ahead of Wednesday's Fed decision. Overnight trading expansion and AI security concerns add to volatility.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261207_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 720.5,
+      "model_reported_price": 723.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "S&P 500 faces downward pressure from tech sector weakness (NVDA -7.1%, TSLA -12.3%) and elevated VIX (+5.91%). With Nvidia's accounting issues and Tesla's merger collapse weighing on sentiment, SPY likely extends morning losses toward session lows.",
+      "current_price_at_prediction": 723.16,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261207_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 640.0,
+      "model_reported_price": 644.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Nasdaq ETF shows significant underperformance (-1.45%) driven by major tech declines. With Nvidia delaying earnings and Tesla's deal failure, QQQ should test lower support levels as AI growth concerns persist.",
+      "current_price_at_prediction": 644.95,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261207_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 125.0,
+      "model_reported_price": 128.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.85,
+      "reasoning": "Nvidia faces dual pressures: delayed 10-Q filing revealing internal control weaknesses and ongoing DOJ scrutiny over China exports. With shares already down 7.1% and 15.3% over 5 days, downward momentum should continue toward $125 support.",
+      "current_price_at_prediction": 128.95,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261207_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 350.0,
+      "model_reported_price": 360.24,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Terminated SpaceX merger talks have triggered a 12.3% plunge with no immediate positive catalyst. Negative sentiment around deal failure should push shares toward $350 psychological support level.",
+      "current_price_at_prediction": 360.24,
+      "prev_close": 410.65,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+      "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision",
+      "https://getxbots.com/open",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "https://www.proactiveinvestors.com/companies/news/1103035/markets-live-dow-edges-higher-as-nasdaq-and-s-p-500-fall-at-the-open-1103035.html",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-tesla-drops-nvidia-130405883.html",
+      "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+      "https://themarketpulse.vercel.app/",
+      "https://news.openbell.live/news/spy-sp-500-etf-spy-is-trading-07-down-as-ai-investment-doubts-weigh-on-tech-shares-2026-12-07"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 14.6,
+    "prompt_tokens": 4761,
+    "completion_tokens": 516,
+    "cost_usd": 0.013309,
+    "finished_at": "2026-12-07T15:00:22.032346+00:00",
+    "normalization_issues": []
+  }
+}

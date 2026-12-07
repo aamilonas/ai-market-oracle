@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-07T14:03:17.889397+00:00",
+  "updated_at": "2026-12-07T15:02:33.941071+00:00",
   "arms": {
     "premarket": {
       "balance": 23648.96,
@@ -526,6 +526,31 @@
           "pnl": -53.12,
           "pnl_pct": -0.23,
           "balance_after": 23008.78
+        },
+        {
+          "date": "2026-12-07",
+          "ticker": "NVDA",
+          "signal_ticker": "NVDA",
+          "direction": "down",
+          "models": [
+            "Hermes 4 405B",
+            "Gemini 3.8 Flash",
+            "Grok 4.3",
+            "DeepSeek V4 Pro",
+            "Perplexity Sonar Pro"
+          ],
+          "model_count": 5,
+          "confidence": 0.666,
+          "picked_at": "2026-12-07T10:02:33-05:00",
+          "entry_price": 129.95,
+          "entry_rule": "pick_time",
+          "entry_at": "2026-12-07T10:02:33-05:00",
+          "exit_price": null,
+          "status": "OPEN",
+          "shares": 177,
+          "pnl": null,
+          "pnl_pct": null,
+          "balance_after": null
         }
       ],
       "skipped": []

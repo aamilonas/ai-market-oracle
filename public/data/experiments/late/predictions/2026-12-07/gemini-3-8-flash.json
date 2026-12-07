@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-07T15:00:47.893984+00:00",
+  "market_context": "U.S. markets are under pressure as heavy losses in tech frontrunners Nvidia and Tesla weigh on broader risk sentiment. Semiconductor and AI sentiment remains rattled by Nvidia's delayed regulatory filing and OpenAI growth concerns, while Tesla tumbled after calling off merger discussions with SpaceX. Adding to headwinds, the 10-year Treasury yield sits elevated above 5.02% ahead of Wednesday's expected Federal Reserve interest rate hike.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261207_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 641.5,
+      "model_reported_price": 644.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "The Nasdaq-100 faces persistent intraday pressure from severe drops in mega-cap constituents Tesla and Nvidia. With the 10-year Treasury yield above 5% and the Federal Reserve expected to tighten rates this week, high-multiple growth equities remain vulnerable to afternoon de-risking. The index is likely to test and break below morning session lows toward the close.",
+      "current_price_at_prediction": 644.95,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261207_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 127.2,
+      "model_reported_price": 128.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nvidia is facing intense selling after missing its quarterly financial filing deadline due to material weaknesses in internal controls. Adding to investor caution, CEO Jensen Huang is scheduled to testify before the House Intelligence Committee in a classified hearing this week. With sentiment around AI hardware already cooling from OpenAI revenue slowdown reports, selling pressure is poised to persist into the close.",
+      "current_price_at_prediction": 128.95,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261207_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 355.0,
+      "model_reported_price": 360.24,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Tesla shares dropped sharply after calling off potential merger talks with SpaceX, unwinding significant speculative premium. Given the magnitude of institutional distribution and the broader rise in market volatility (VIX near 23), dip-buyers remain hesitant. The stock is positioned to drift toward session lows as afternoon liquidity thins.",
+      "current_price_at_prediction": 360.24,
+      "prev_close": 410.65,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261207_004",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 720.5,
+      "model_reported_price": 723.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Despite pockets of stability in defensive sectors, the S&P 500 is weighed down by substantial losses in leading tech components. Macro headwinds from elevated Treasury yields and pre-FOMC caution limit upside follow-through. Broad market indices are likely to experience modest additional drift lower through the final hour.",
+      "current_price_at_prediction": 723.16,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuwC9C9N8n-f-51wJIRPJIeM-tkLpkCyEHykX7c6F25YX6xsiZRIQD7AOpuMnhryIqtJ8HImoLJhOKE6_FsN7o4B3uiHjInRRe2lMU26-3WPI2xGK9ruGTH-MhnuqWyQhunwNFe7jsqTPSvMgUK8OVnmz_iJ-vcShUHHjJhyRATx9iyPPSsEI217rrPk8YstwHMLJJxXFlG_oYdRGzELZ7Hx9NiIyDYaW8tA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2IC6XaQe8MHqWeN9LHFrmG55ivE-BBlCycJ4RKAifUVm_ZsvCxqZ0QzuMagjhYqm-3xM3fbbSuyr876MqzHLncT5JeDNmtTn2luTpY2bfxo6vljUSkxQKLkbcpft-ZPdg4LDZwmAZSlFjlgYVqy5z8lZKxpySwVtrPHuFMXDtdQ9W2PMEDxLYWR1R-__5cvXZ8aLXGUiFRwUjBy2m941TImjP0rmEqUn6PzP9PUh43Mj5ZQugnmKWRpdGCInDbyIQ"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 40.5,
+    "prompt_tokens": 1679,
+    "completion_tokens": 4257,
+    "cost_usd": 0.045223,
+    "finished_at": "2026-12-07T15:00:47.893984+00:00",
+    "normalization_issues": []
+  }
+}

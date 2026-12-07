@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-07T15:00:18.001590+00:00",
+  "market_context": "Tech and AI stocks are selling off. Nvidia is down about 7% after delaying its quarterly filing and after news of a DOJ probe involving a former Megaspeed executive. Tesla is down about 12% after merger talks with SpaceX ended. The Nasdaq is in correction territory, the Dow is flat to slightly up, and the VIX is near 23. The Fed decision (a hike is widely expected) comes Wednesday and November CPI comes Thursday, so there is no major scheduled catalyst today. The 10-year yield is about 5%.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 642.5,
+      "model_reported_price": 644.95,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "The AI and tech selloff is continuing, with Nvidia down 7%, chip stocks weak, and renewed AI-regulation worries. With a rate hike expected Wednesday and 10-year yields near 5%, dip-buying before the Fed looks limited. QQQ is already down 1.45% and trades near its day low, so I expect only a modest further decline.",
+      "current_price_at_prediction": 644.95,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_002",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 509.0,
+      "model_reported_price": 507.96,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "The Dow is holding gains while the Nasdaq falls, and most non-tech stocks are rising as money rotates out of AI names. DIA has little exposure to Nvidia and Tesla. It is trading near the low end of a tight range with futures positive, which favors a slight upward drift.",
+      "current_price_at_prediction": 507.96,
+      "prev_close": 507.56,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261207_003",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 721.5,
+      "model_reported_price": 723.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "SPY is down 0.68% and trades near its low of $722.08. The index is weighed down by heavy mega-cap tech weakness (Nvidia, Tesla), and the VIX is rising. Caution before Wednesday's Fed hike and Thursday's CPI should cap any rebound.",
+      "current_price_at_prediction": 723.16,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-07T10:00:03.868721-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 10.7,
+    "prompt_tokens": 22758,
+    "completion_tokens": 1100,
+    "cost_usd": 0.066516,
+    "finished_at": "2026-12-07T15:00:18.001590+00:00",
+    "normalization_issues": []
+  }
+}
