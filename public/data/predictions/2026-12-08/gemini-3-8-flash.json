@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-08",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-08T14:00:48.079496+00:00",
+  "market_context": "U.S. equity index futures are pointing toward a moderate rebound following two consecutive sessions of steep tech-led declines, though market upside is constrained ahead of the FOMC's two-day policy meeting and the 10-year Treasury yield reaching 5.00%. Tech futures are leading with Nasdaq 100 contracts up nearly 0.9% and S&P futures up roughly 0.5% as bargain hunters step into battered mega-caps. Meanwhile, Tesla continues to bleed in extended trading following the formal collapse of its mega-merger talks with SpaceX, and Nvidia shows tentative stabilization near $132 in pre-market action.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 724.5,
+      "model_reported_price": 721.14,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "S&P 500 futures are trading up roughly 0.5% heading into Tuesday's open as dip buyers step in following Friday and Monday's heavy losses. Heavy dealer put concentrations at the 7200 level provide near-term technical support, though gains should be capped ahead of Wednesday's Fed decision. Expect SPY to push back toward the 724.50 zone into the close as systemic selling pauses.",
+      "current_price_at_prediction": 721.14,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 649.0,
+      "model_reported_price": 644.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.68,
+      "reasoning": "Nasdaq 100 futures rebounded between 0.8% and 0.9% premarket, outpacing broader benchmarks as oversold tech names find relief. After a 2.1% 5-day drop and stabilizing mega-cap semiconductor sentiment, systematic dip buying is supporting a morning rebound. QQQ is positioned to reclaim the $648-$650 range by the 4:00 PM close.",
+      "current_price_at_prediction": 644.16,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261208_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 132.5,
+      "model_reported_price": 130.87,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "Nvidia shares traded higher to $132.26 in early pre-market action after sliding 5.7% Monday and over 14% across the past five sessions. Although concerns regarding its delayed 10-Q filing and internal control disclosures persist, extreme short-term oversold conditions are driving a relief bounce. NVDA is likely to consolidate today's early bounce and close near $132.50.",
+      "current_price_at_prediction": 130.87,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261208_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 361.5,
+      "model_reported_price": 368.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "TSLA slid further in pre-market trading to around $362.35 (-1.5%) following Monday's 10.36% collapse after Tesla and SpaceX officially abandoned their merger talks over valuation disagreements. Wall Street analysts have initiated downgrades and price target cuts as the multi-week deal premium completely unwinds ahead of SpaceX's post-IPO lockup expiration. Downward momentum is expected to press shares down toward the $361-$362 support band by the closing bell.",
+      "current_price_at_prediction": 368.12,
+      "prev_close": 410.65,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 39.4,
+    "prompt_tokens": 1361,
+    "completion_tokens": 2781,
+    "cost_usd": 0.0674495,
+    "finished_at": "2026-12-08T14:00:48.079496+00:00",
+    "normalization_issues": []
+  }
+}

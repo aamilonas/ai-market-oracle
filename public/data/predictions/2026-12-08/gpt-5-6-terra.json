@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "slug": "gpt-5-6-terra",
+  "model": "openai/gpt-5.6-terra",
+  "model_display_name": "GPT-5.6 Terra",
+  "generated_at": "2026-12-08T14:00:28.459474+00:00",
+  "market_context": "U.S. equity futures were modestly higher before the open after Monday's tech-led selloff, while Nvidia was reported up about 1.6% pre-market after its 5.7% decline tied to a delayed quarterly filing. The December 8-9 FOMC meeting begins today, leaving investors cautious ahead of Wednesday's decision; the 5.00% 10-year yield remains a restraint despite the lower VIX and early risk-on rebound. (apnews.com)",
+  "predictions": [
+    {
+      "id": "pred_gpt-5-6-terra_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 725.2,
+      "model_reported_price": 721.14,
+      "timeframe": "end_of_day",
+      "confidence": 0.61,
+      "reasoning": "Pre-market indications showed the S&P complex recovering roughly 0.4% after the prior session's broad technology-driven decline, and the VIX had eased to 22.58 in the supplied snapshot. With no FOMC decision until Wednesday, a partial oversold rebound is more likely than another full-session risk liquidation, though the 5.00% 10-year yield should cap upside. ([apnews.com)",
+      "current_price_at_prediction": 721.14,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 649.0,
+      "model_reported_price": 644.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nasdaq-linked futures were leading the pre-market rebound, and reports placed QQQ around $648.38 before the open after Monday's 1.57% loss. Nvidia's reported pre-market recovery following its outsized drop should support a tech-sector bounce, albeit with elevated event risk ahead of the Fed decision. (apnews.com)",
+      "current_price_at_prediction": 644.16,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261208_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 133.4,
+      "model_reported_price": 130.87,
+      "timeframe": "end_of_day",
+      "confidence": 0.58,
+      "reasoning": "Nvidia fell 5.72% in the reference session after delaying its quarterly-report filing, but was reported 1.6% higher pre-market Tuesday. That setup favors a limited relief bounce from a deeply extended four-session decline rather than a complete reversal of the recent drawdown. (apnews.com)",
+      "current_price_at_prediction": 130.87,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_gpt-5-6-terra_20261208_004",
+      "ticker": "DIA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 506.1,
+      "model_reported_price": 504.42,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Dow futures were positive but lagged Nasdaq futures in pre-market trading, consistent with a modest broad-market recovery rather than a strong cyclical rotation. The start of the two-day FOMC meeting and high Treasury yields should keep defensively tilted blue chips from moving as much as technology. (reddit.com)",
+      "current_price_at_prediction": 504.42,
+      "prev_close": 507.56,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    }
+  ],
+  "run": {
+    "provider": "OpenAI",
+    "web_search": "native",
+    "citations": [
+      "https://apnews.com/article/b144145fdb7bc332a6b5bb1b7820dd50?utm_source=openai",
+      "https://www.reddit.com/r/DayTradeFutures/comments/1yfudbl/premarket_prep_tue_dec_8_es_03_nq_05_ym_01_rty_02/?utm_source=openai"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 17.4,
+    "prompt_tokens": 14204,
+    "completion_tokens": 1372,
+    "cost_usd": 0.057656,
+    "finished_at": "2026-12-08T14:00:28.459474+00:00",
+    "normalization_issues": []
+  }
+}

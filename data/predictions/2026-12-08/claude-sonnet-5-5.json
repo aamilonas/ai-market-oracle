@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-08T14:00:18.839192+00:00",
+  "market_context": "The S&P 500 fell 1.02% and the Nasdaq fell 1.49% on Monday. Nvidia (-16% over 4 sessions on its delayed 10-Q) and Tesla (-10% after the SpaceX merger talks collapsed) led the drop. Pre-market futures are up about 0.4-0.5% for the S&P 500 and 0.7-0.9% for the Nasdaq 100, as chips rebound. The Fed starts a two-day meeting today and is expected to hike 25bp on Wednesday. November CPI is due Thursday, and Nvidia's 10-Q and Broadcom earnings come Wednesday. Today's data calendar is light.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 724.5,
+      "model_reported_price": 721.14,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "S&P 500 futures are up roughly 0.4-0.55% pre-market, with oversold chips rebounding after two down sessions. The VIX is easing to about 22.5. A hawkish Fed and CPI risk could cap gains before Wednesday's decision, so the target is a modest gain.",
+      "current_price_at_prediction": 721.14,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 649.0,
+      "model_reported_price": 644.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nasdaq 100 futures are up about 0.7-0.9% on a rebound in semis. AMD, MU, INTC and MRVL are each up 2% or more pre-market. Dip-buying after a 1.6% drop supports a partial recovery, though the Fed and AI-spending jitters add risk.",
+      "current_price_at_prediction": 644.16,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261208_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 134.0,
+      "model_reported_price": 130.87,
+      "timeframe": "end_of_day",
+      "confidence": 0.57,
+      "reasoning": "NVDA is up 1.4-2.4% pre-market after a 16% four-day slide, with oversold bounce buying. It is expected to file its delayed 10-Q Wednesday. The congressional hearing on Dec 10 and the accounting-control overhang keep the move uncertain.",
+      "current_price_at_prediction": 130.87,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 10.3,
+    "prompt_tokens": 42207,
+    "completion_tokens": 1153,
+    "cost_usd": 0.115944,
+    "finished_at": "2026-12-08T14:00:18.839192+00:00",
+    "normalization_issues": []
+  }
+}

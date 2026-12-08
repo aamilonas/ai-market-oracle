@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-07T22:30:07.981310+00:00",
+  "updated_at": "2026-12-08T14:02:03.922521+00:00",
   "arms": {
     "premarket": {
       "balance": 23805.83,
@@ -287,6 +287,30 @@
           "pnl": 156.87,
           "pnl_pct": 0.67,
           "balance_after": 23805.83
+        },
+        {
+          "date": "2026-12-08",
+          "ticker": "TSLA",
+          "signal_ticker": "TSLA",
+          "direction": "down",
+          "models": [
+            "Hermes 4 405B",
+            "Gemini 3.8 Flash",
+            "Grok 4.3",
+            "Perplexity Sonar Pro"
+          ],
+          "model_count": 4,
+          "confidence": 0.65,
+          "picked_at": "2026-12-08T09:02:03-05:00",
+          "entry_price": null,
+          "entry_rule": "open",
+          "entry_at": null,
+          "exit_price": null,
+          "status": "OPEN",
+          "shares": null,
+          "pnl": null,
+          "pnl_pct": null,
+          "balance_after": null
         }
       ],
       "skipped": []

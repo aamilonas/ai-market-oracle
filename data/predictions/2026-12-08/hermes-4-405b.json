@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-08",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-08T14:00:33.956196+00:00",
+  "market_context": "Pre-market futures show modest gains led by tech stocks, with Nasdaq 100 futures up 0.47% and S&P 500 futures up 0.33% at 8:31 AM ET. This follows two straight losing sessions amid skepticism over AI-led growth, though chip stocks like Nvidia are rebounding after recent steep declines. The Federal Reserve begins its two-day meeting today, with markets expecting a 25-basis-point rate hike tomorrow.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 725.0,
+      "model_reported_price": 721.14,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "S&P 500 futures were up 0.33% in pre-market trading at 8:31 AM ET, indicating a positive open. The broader market is showing signs of a rebound after recent losses, with tech stocks leading the recovery ahead of the Fed meeting.",
+      "current_price_at_prediction": 721.14,
+      "prev_close": 728.08,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 650.0,
+      "model_reported_price": 644.16,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nasdaq 100 futures gained 0.47% in pre-market trading, with chip stocks like Nvidia rebounding after recent steep declines. The tech-heavy index is expected to benefit from the broader market rebound and improved sentiment in the AI sector.",
+      "current_price_at_prediction": 644.16,
+      "prev_close": 654.41,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261208_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 134.0,
+      "model_reported_price": 130.87,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Nvidia was up 1.2% in pre-market trading after losing more than 16% over the previous four sessions. The chip giant is expected to recover some ground as investors reassess the recent selloff and sentiment improves ahead of CEO Jensen Huang's upcoming congressional testimony.",
+      "current_price_at_prediction": 130.87,
+      "prev_close": 138.81,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261208_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 360.0,
+      "model_reported_price": 368.12,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Tesla was down 1.4% in pre-market trading, extending Monday's 10.4% drop after merger talks with SpaceX collapsed. The stock is likely to remain under pressure as investors digest the news and analysts express caution.",
+      "current_price_at_prediction": 368.12,
+      "prev_close": 410.65,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T09:00:05.973576-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://prebell.laldinsoft.com/market/2026-12-07",
+      "https://tradepatternlab.com/briefing",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/",
+      "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-edge-ai-110211920.html",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-rebounds-cogent-124404439.html",
+      "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-nvidia-and-tesla-troubles-sour-mood-on-wall-street-08-12-2026",
+      "https://forensics.us/briefing/today",
+      "https://tradealmanac.com/en/markets/us",
+      "https://unusualwhales.com/news/premarket-brief-stocks-toll-brothers-autozone-2026-12-08",
+      "https://daytradingprep.com/"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 15.7,
+    "prompt_tokens": 4734,
+    "completion_tokens": 581,
+    "cost_usd": 0.013477,
+    "finished_at": "2026-12-08T14:00:33.956196+00:00",
+    "normalization_issues": []
+  }
+}
