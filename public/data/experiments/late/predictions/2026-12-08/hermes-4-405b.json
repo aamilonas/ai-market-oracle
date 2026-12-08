@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-08",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-08T15:00:24.893785+00:00",
+  "market_context": "The market is showing a mixed recovery attempt with tech stocks (QQQ) leading gains while small caps (IWM) lag, amid the Fed's two-day policy meeting. Chip stocks like NVDA are rebounding slightly from Monday's losses, though TSLA continues to slide on merger collapse news.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 724.5,
+      "model_reported_price": 723.23,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "The S&P 500 ETF (SPY) is showing modest gains as the Fed meeting begins, with tech stocks rebounding. The pre-market bounce and positive market sentiment from the Fed's meeting should support further gains through the session.",
+      "current_price_at_prediction": 723.23,
+      "prev_close": 721.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 650.25,
+      "model_reported_price": 647.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Nasdaq 100 (QQQ) is leading the market higher with strong tech performance, including gains in MSFT and AAPL. The pre-market bounce in chip stocks and positive momentum should drive QQQ to outperform with continued gains.",
+      "current_price_at_prediction": 647.99,
+      "prev_close": 644.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261208_003",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 352.0,
+      "model_reported_price": 356.66,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Tesla continues to slide after the SpaceX merger talks collapsed, with pre-market losses extending into the session. The negative sentiment and lack of positive catalysts suggest further downside pressure through the close.",
+      "current_price_at_prediction": 356.66,
+      "prev_close": 368.12,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261208_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 132.0,
+      "model_reported_price": 130.84,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nvidia is rebounding slightly from Monday's steep losses, with pre-market gains and positive chip sector sentiment. The stock should recover further as investors anticipate its 10-Q filing on Wednesday.",
+      "current_price_at_prediction": 130.84,
+      "prev_close": 130.87,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-nvda-tesla-tsla/",
+      "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
+      "https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/",
+      "https://getxbots.com/open",
+      "https://stockmarketwatch.com/live/stock-market-today",
+      "https://tradepatternlab.com/briefing",
+      "https://www.newsquawk.com/daily/us-market-open",
+      "https://forensics.us/briefing/today",
+      "https://www.journalarta.com/en/2026/12/08/us-stock-market-today-sp-500-nasdaq-edge-higher-at-the-open-as-the-fed-meeting-continues/",
+      "https://candorwire.com/traders-corner/traders-corner-2026-12-08/"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 17.6,
+    "prompt_tokens": 5144,
+    "completion_tokens": 517,
+    "cost_usd": 0.013695,
+    "finished_at": "2026-12-08T15:00:24.893785+00:00",
+    "normalization_issues": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-08T15:00:17.229490+00:00",
+  "market_context": "Stocks are rebounding after two tech-led selloffs. Monday's closes were S&P 500 -1.0% and Nasdaq -1.5%, with Nvidia down 5.7% and Tesla down 10% after the SpaceX merger talks collapsed. Today is the first day of a two-day Fed meeting, and a 25bp hike is about 95% priced in for Wednesday. Other risks: the 10Y yield is near 5%, Nvidia's delayed 10-Q is due, and the Treasury sells $39B of 10Y notes at 1pm. Chips are leading the bounce, but breadth is thin and the NFIB small business index missed.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 725.0,
+      "model_reported_price": 723.23,
+      "timeframe": "end_of_day",
+      "confidence": 0.56,
+      "reasoning": "Futures and chips are rebounding after two sharp down days, and a hike is already priced in, which tends to produce mild pre-FOMC drift higher. The 10Y auction, the Nvidia 10-Q headline risk and thin breadth cap the upside, so I expect a modest gain.",
+      "current_price_at_prediction": 723.23,
+      "prev_close": 721.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 650.5,
+      "model_reported_price": 647.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.54,
+      "reasoning": "The Nasdaq-100 led the overnight bounce and chip stocks are broadly higher (53 of 62 in Yahoo's basket). Megacaps such as MSFT and META are carrying the index after the 3.3% five-day drop. The Nvidia filing is a binary risk, so confidence stays low.",
+      "current_price_at_prediction": 647.99,
+      "prev_close": 644.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261208_003",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 45800.0,
+      "model_reported_price": 46698.45,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Bitcoin is down about 11.5% over five days and has failed to hold gains above $48K. The NSA warning about AI threats to crypto security is still weighing on it, and the 5% 10Y yield with a likely Fed hike is a headwind for risk assets.",
+      "current_price_at_prediction": 46698.45,
+      "prev_close": 47403.43,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 9.9,
+    "prompt_tokens": 38127,
+    "completion_tokens": 1117,
+    "cost_usd": 0.107424,
+    "finished_at": "2026-12-08T15:00:17.229490+00:00",
+    "normalization_issues": []
+  }
+}

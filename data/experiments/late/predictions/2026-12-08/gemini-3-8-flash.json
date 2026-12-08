@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-08",
+  "slug": "gemini-3-8-flash",
+  "model": "google/gemini-3.8-flash",
+  "model_display_name": "Gemini 3.8 Flash",
+  "generated_at": "2026-12-08T15:00:42.595715+00:00",
+  "market_context": "U.S. equities opened higher in an attempt to rebound from two consecutive sharp sell-off sessions, but momentum is fading as the Federal Reserve begins its two-day policy meeting amid expectations of a 25 bps rate hike. The 10-year Treasury yield remains elevated at 5.00%, curbing risk appetite across broader indices. Heavy idiosyncratic pressure continues on key large caps, including Tesla following the termination of SpaceX merger talks and Nvidia ahead of its delayed 10-Q filing.",
+  "predictions": [
+    {
+      "id": "pred_gemini-3-8-flash_20261208_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 721.5,
+      "model_reported_price": 723.23,
+      "timeframe": "end_of_day",
+      "confidence": 0.67,
+      "reasoning": "After an early bounce to $725.82, SPY has steadily faded back toward morning lows as traders hesitate to add risk ahead of Wednesday's FOMC decision. With the 10-year yield holding firm at 5.00% and small caps slumping, macro headwinds will likely erode morning dip-buying. Expect SPY to trend lower toward its previous close of $721.14 into the closing bell.",
+      "current_price_at_prediction": 723.23,
+      "prev_close": 721.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261208_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 645.2,
+      "model_reported_price": 647.99,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Tech futures showed early strength, but QQQ has already surrendered half of its intraday advance from session highs of $652.18. Broad valuation caution across artificial intelligence infrastructure and pre-Fed de-risking will cap upside for megacap tech. Continued intraday fading points to a close near session lows around $645.20.",
+      "current_price_at_prediction": 647.99,
+      "prev_close": 644.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261208_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 128.8,
+      "model_reported_price": 130.84,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "Nvidia completely gave back its early gap up to $132.93 as ongoing fallout from delayed quarterly filing disclosures and regulatory scrutiny on China shipments dampens buying interest. Traders are reluctant to accumulate shares ahead of Wednesday's 10-Q filing deadline. The failure to hold morning gains suggests sellers will push the stock below $130 into the close.",
+      "current_price_at_prediction": 130.84,
+      "prev_close": 130.87,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    },
+    {
+      "id": "pred_gemini-3-8-flash_20261208_004",
+      "ticker": "TSLA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 351.2,
+      "model_reported_price": 356.66,
+      "timeframe": "end_of_day",
+      "confidence": 0.72,
+      "reasoning": "Tesla continues to suffer from aggressive institutional re-pricing following the official collapse of its proposed SpaceX mega-merger on Monday. Multiple Wall Street brokerages, including CFRA, Baird, and JPMorgan, issued downgrades and target cuts that keep downward momentum active. Intraday rallies to $362 have been sold off swiftly, setting up a retest of the $351.94 morning low by the close.",
+      "current_price_at_prediction": 356.66,
+      "prev_close": 368.12,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-08T10:00:04.534512-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Google",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 35.3,
+    "prompt_tokens": 1678,
+    "completion_tokens": 4042,
+    "cost_usd": 0.072416,
+    "finished_at": "2026-12-08T15:00:42.595715+00:00",
+    "normalization_issues": []
+  }
+}

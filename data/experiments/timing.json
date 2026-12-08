@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-08T14:02:03.922521+00:00",
+  "updated_at": "2026-12-08T15:01:05.599049+00:00",
   "arms": {
     "premarket": {
       "balance": 23805.83,
@@ -577,7 +577,12 @@
           "balance_after": 22845.94
         }
       ],
-      "skipped": []
+      "skipped": [
+        {
+          "date": "2026-12-08",
+          "reason": "No consensus: no stock had enough models agreeing"
+        }
+      ]
     },
     "spy": {
       "balance": 25672.23,
