@@ -1,5 +1,5 @@
 {
-  "balance": 32669.84,
+  "balance": 32206.34,
   "starting_balance": 25000,
   "trades": [
     {
@@ -571,11 +571,11 @@
       "date": "2026-12-08",
       "ticker": "TSLA",
       "direction": "down",
-      "entry_price": null,
-      "exit_price": null,
-      "shares": null,
-      "pnl": null,
-      "pnl_pct": null,
+      "entry_price": 359.55,
+      "exit_price": 364.7,
+      "shares": 90,
+      "pnl": -463.5,
+      "pnl_pct": -1.43,
       "models": [
         "Hermes 4 405B",
         "Gemini 3.8 Flash",
@@ -583,7 +583,7 @@
         "Perplexity Sonar Pro"
       ],
       "confidence": 0.65,
-      "status": "OPEN"
+      "status": "CLOSED"
     }
   ]
 }

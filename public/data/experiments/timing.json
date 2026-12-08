@@ -2,10 +2,10 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-08T15:01:05.599049+00:00",
+  "updated_at": "2026-12-08T22:30:08.613924+00:00",
   "arms": {
     "premarket": {
-      "balance": 23805.83,
+      "balance": 23465.93,
       "trades": [
         {
           "date": "2026-11-23",
@@ -302,15 +302,15 @@
           "model_count": 4,
           "confidence": 0.65,
           "picked_at": "2026-12-08T09:02:03-05:00",
-          "entry_price": null,
+          "entry_price": 359.55,
           "entry_rule": "open",
-          "entry_at": null,
-          "exit_price": null,
-          "status": "OPEN",
-          "shares": null,
-          "pnl": null,
-          "pnl_pct": null,
-          "balance_after": null
+          "entry_at": "2026-12-08T09:30:00-05:00",
+          "exit_price": 364.7,
+          "status": "CLOSED",
+          "shares": 66,
+          "pnl": -339.9,
+          "pnl_pct": -1.43,
+          "balance_after": 23465.93
         }
       ],
       "skipped": []
@@ -585,7 +585,7 @@
       ]
     },
     "spy": {
-      "balance": 25672.23,
+      "balance": 25727.18,
       "trades": [
         {
           "date": "2026-11-23",
@@ -706,12 +706,24 @@
           "pnl": -130.2,
           "pnl_pct": -0.51,
           "balance_after": 25672.23
+        },
+        {
+          "date": "2026-12-08",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 722.79,
+          "exit_price": 724.36,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": 54.95,
+          "pnl_pct": 0.22,
+          "balance_after": 25727.18
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 23370.89,
+      "balance": 23036.14,
       "trades": [
         {
           "date": "2026-11-23",
@@ -842,6 +854,19 @@
           "pnl": -231.14,
           "pnl_pct": -0.98,
           "balance_after": 23370.89
+        },
+        {
+          "date": "2026-12-08",
+          "ticker": "TSLA",
+          "direction": "down",
+          "signal": "TSLA -10.36% the day before",
+          "entry_price": 359.55,
+          "exit_price": 364.7,
+          "status": "CLOSED",
+          "shares": 65,
+          "pnl": -334.75,
+          "pnl_pct": -1.43,
+          "balance_after": 23036.14
         }
       ],
       "skipped": []
@@ -1103,7 +1128,7 @@
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0396
+          "ret": -0.0408
         },
         "grok-4-3": {
           "n": 3,
@@ -1276,47 +1301,79 @@
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": -0.0585
+          "ret": -0.0055
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "grok-4-3": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
         },
         "sonar-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6134
+          "ret": 0.7199
+        }
+      },
+      "2026-12-08": {
+        "claude-sonnet-5-5": {
+          "n": 3,
+          "hits": 2,
+          "ret": 0.1237
+        },
+        "gemini-3-8-flash": {
+          "n": 4,
+          "hits": 2,
+          "ret": -1.3086
+        },
+        "gpt-5-6-terra": {
+          "n": 4,
+          "hits": 3,
+          "ret": 0.4995
+        },
+        "grok-4-3": {
+          "n": 4,
+          "hits": 2,
+          "ret": -1.3086
+        },
+        "hermes-4-405b": {
+          "n": 4,
+          "hits": 2,
+          "ret": -1.3086
+        },
+        "sonar-pro": {
+          "n": 4,
+          "hits": 2,
+          "ret": -1.3086
         }
       }
     },
@@ -1528,7 +1585,7 @@
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 0,
-          "ret": -6.9141
+          "ret": -6.8329
         },
         "hermes-4-405b": {
           "n": 3,
@@ -1538,17 +1595,17 @@
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": 1.6647
+          "ret": 1.5835
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 2,
-          "ret": 2.2319
+          "ret": 2.1507
         },
         "sonar-pro": {
           "n": 5,
           "hits": 3,
-          "ret": 3.1168
+          "ret": 3.0356
         }
       },
       "2026-12-01": {
@@ -1784,6 +1841,28 @@
           "n": 4,
           "hits": 2,
           "ret": -2.5104
+        }
+      },
+      "2026-12-08": {
+        "claude-sonnet-5-5": {
+          "n": 2,
+          "hits": 2,
+          "ret": 0.4199
+        },
+        "gemini-3-8-flash": {
+          "n": 4,
+          "hits": 1,
+          "ret": -1.7969
+        },
+        "grok-4-3": {
+          "n": 4,
+          "hits": 2,
+          "ret": -2.6371
+        },
+        "hermes-4-405b": {
+          "n": 4,
+          "hits": 2,
+          "ret": -2.6371
         }
       }
     }
