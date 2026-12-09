@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-09",
+  "slug": "claude-sonnet-5-5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "model_display_name": "Claude Sonnet 5.5",
+  "generated_at": "2026-12-09T14:00:18.303652+00:00",
+  "market_context": "US futures are lower before today's FOMC decision. S&P 500 futures are down about 0.4-0.6% and Nasdaq-100 futures are down 0.8-1.1%. Markets price a ~95% chance of a 25bp hike, with the 10-year yield near 4.98%. Tech is pressured by AI worries, Nvidia's delayed 10-Q (it has fallen five straight days) and Broadcom earnings after the close. Yesterday's rally was led by Microsoft (+4%) and software.",
+  "predictions": [
+    {
+      "id": "pred_claude-sonnet-5-5_20261209_001",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 642.0,
+      "model_reported_price": 649.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.66,
+      "reasoning": "Nasdaq-100 futures are down roughly 0.8-1.1% pre-market. AI-trade worries, Nvidia's delayed filing and Broadcom earnings after the close all weigh on the index. The Fed's hike is priced in, so the dot plot is a hawkish risk, and the Nasdaq has less room to extend yesterday's bounce.",
+      "current_price_at_prediction": 649.73,
+      "prev_close": 644.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261209_002",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 720.5,
+      "model_reported_price": 724.36,
+      "timeframe": "end_of_day",
+      "confidence": 0.62,
+      "reasoning": "S&P futures are down about 0.4-0.6% pre-market after Tuesday's 0.48% gain to 7257. The 10-year is near 5% and money markets price about 79bp more tightening by June. A hawkish dot plot or press conference is a risk, though a relief rally after the event could limit losses.",
+      "current_price_at_prediction": 724.36,
+      "prev_close": 721.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261209_003",
+      "ticker": "MSFT",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 470.0,
+      "model_reported_price": 476.88,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Microsoft jumped about 4% on Tuesday during a software-led rally, and one report has it down about 3% in pre-market trading today. All Magnificent Seven stocks are lower pre-market. Some giveback is likely before a hawkish Fed event.",
+      "current_price_at_prediction": 476.88,
+      "prev_close": 458.57,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    },
+    {
+      "id": "pred_claude-sonnet-5-5_20261209_004",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 127.5,
+      "model_reported_price": 129.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Nvidia is on a sixth straight day of losses and is down about 17% over five days. Its 10-Q is delayed because of a board investigation and a review of internal controls. Memory and chip names are weak, and the stock could still bounce if the filing arrives cleanly.",
+      "current_price_at_prediction": 129.86,
+      "prev_close": 130.87,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Claude Platform on AWS",
+    "web_search": "native",
+    "citations": [],
+    "json_repaired": false,
+    "latency_seconds": 10.5,
+    "prompt_tokens": 25360,
+    "completion_tokens": 1224,
+    "cost_usd": 0.07296,
+    "finished_at": "2026-12-09T14:00:18.303652+00:00",
+    "normalization_issues": []
+  }
+}

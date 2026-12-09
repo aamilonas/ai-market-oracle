@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T14:00:38.828013+00:00",
+  "narrator": "anthropic/claude-haiku-5.5",
+  "headline": "Models Lean Bearish on QQQ and SPY; Verdicts Await Today's Close",
+  "summary": "Hermes 4 405B stood out with its highest-conviction call of the morning, a QQQ down prediction at 80%, though it will not be scored until after the close. Claude Sonnet 5.5 and Hermes 4 405B agreed that both QQQ and SPY would fall, while they split on NVDA, with one calling it down and the other up. Across eight predictions from the two reporting models, no outcomes have been scored yet, so the day's results remain pending.",
+  "consensus_picks": [
+    {
+      "ticker": "QQQ",
+      "models_agreeing": [
+        "Claude Sonnet 5.5",
+        "Hermes 4 405B"
+      ],
+      "agreed_direction": "down",
+      "outcome": "pending",
+      "note": "2 models called QQQ down."
+    },
+    {
+      "ticker": "SPY",
+      "models_agreeing": [
+        "Claude Sonnet 5.5",
+        "Hermes 4 405B"
+      ],
+      "agreed_direction": "down",
+      "outcome": "pending",
+      "note": "2 models called SPY down."
+    },
+    {
+      "ticker": "NVDA",
+      "models_agreeing": [],
+      "agreed_direction": "disagree",
+      "outcome": "split",
+      "note": "1 down, 1 up across 2 models."
+    }
+  ],
+  "best_call": {
+    "prediction_id": "pred_hermes-4-405b_20261209_003",
+    "model_display_name": "Hermes 4 405B",
+    "ticker": "QQQ",
+    "score": null,
+    "summary": "Highest-conviction call of the morning (80%). Scored after the close."
+  },
+  "worst_call": null
+}

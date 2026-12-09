@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-09",
+  "slug": "hermes-4-405b",
+  "model": "nousresearch/hermes-4-405b",
+  "model_display_name": "Hermes 4 405B",
+  "generated_at": "2026-12-09T14:00:34.982836+00:00",
+  "market_context": "Pre-market futures show modest declines across major indices (SPY -0.11%, QQQ -0.28%, DIA -0.25%) ahead of the Fed's 2:00 PM rate decision, where a 25 basis point hike is widely expected. Tech stocks including NVDA (+2.21% pre-market) and MSFT (-2.81% pre-market) display mixed performance amid ongoing sector volatility and NVDA's pending 10-Q filing deadline.",
+  "predictions": [
+    {
+      "id": "pred_hermes-4-405b_20261209_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 722.5,
+      "model_reported_price": 724.36,
+      "timeframe": "end_of_day",
+      "confidence": 0.75,
+      "reasoning": "Futures indicate a slightly negative open (SPY -0.11%) and the market is likely to remain cautious ahead of the Fed's rate decision and press conference. With the Fed expected to hike rates and provide guidance that may signal further tightening, the S&P 500 is expected to close modestly lower.",
+      "current_price_at_prediction": 724.36,
+      "prev_close": 721.14,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261209_002",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 132.5,
+      "model_reported_price": 129.86,
+      "timeframe": "end_of_day",
+      "confidence": 0.7,
+      "reasoning": "NVDA is showing strong pre-market gains (+2.21%) as traders anticipate the company meeting its 10-Q filing deadline later today. Positive resolution of this filing uncertainty could provide a relief rally, though the stock remains vulnerable to any negative surprises in the filing or Fed-related market weakness.",
+      "current_price_at_prediction": 129.86,
+      "prev_close": 130.87,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261209_003",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 647.0,
+      "model_reported_price": 649.73,
+      "timeframe": "end_of_day",
+      "confidence": 0.8,
+      "reasoning": "Nasdaq futures are down -0.28% in pre-market trading, reflecting ongoing pressure in tech stocks amid Fed uncertainty. With key tech names like MSFT showing pre-market declines and the Fed decision likely to weigh on growth stocks, QQQ is expected to close lower.",
+      "current_price_at_prediction": 649.73,
+      "prev_close": 644.16,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    },
+    {
+      "id": "pred_hermes-4-405b_20261209_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 50000.0,
+      "model_reported_price": 49540.01,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Bitcoin has shown strong momentum (+4.74% today) and is approaching the key $50000 psychological level. Positive crypto sentiment and potential short-covering ahead of the Fed decision could push BTC to test this resistance level by the close.",
+      "current_price_at_prediction": 49540.01,
+      "prev_close": 47297.52,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T09:00:05.288792-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Nebius",
+    "web_search": "exa",
+    "citations": [
+      "https://probabli.ai/live",
+      "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
+      "https://www.nakag.ai/briefs/2026-12-08",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/",
+      "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954",
+      "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+      "https://daytradingprep.com/",
+      "https://finance.yahoo.com/economy/policy/articles/dow-p-500-nasdaq-futures-035253819.html",
+      "https://www.investing.com/equities/pre-market",
+      "https://www.fxstreet.com/news/dow-jones-futures-decline-as-traders-brace-for-fed-rate-decision-202612090846"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 17.7,
+    "prompt_tokens": 4784,
+    "completion_tokens": 610,
+    "cost_usd": 0.013614,
+    "finished_at": "2026-12-09T14:00:34.982836+00:00",
+    "normalization_issues": []
+  }
+}
