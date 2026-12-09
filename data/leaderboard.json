@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T14:00:39.820098+00:00",
+  "last_updated": "2026-12-09T22:30:05.757250+00:00",
   "trading_days": 29,
   "models": [
     {
@@ -7,12 +7,12 @@
       "model_id": "anthropic/claude-sonnet-5.5",
       "model_display_name": "Claude Sonnet 5.5",
       "active": true,
-      "total_predictions": 95,
-      "correct_directions": 56,
-      "direction_accuracy": 0.5895,
-      "total_score": 32.03,
-      "avg_score": 0.3372,
-      "avg_confidence": 0.6157,
+      "total_predictions": 99,
+      "correct_directions": 57,
+      "direction_accuracy": 0.5758,
+      "total_score": 30.8,
+      "avg_score": 0.3111,
+      "avg_confidence": 0.6154,
       "days_predicted": 29,
       "current_streak": -1,
       "best_streak": 15,
@@ -56,9 +56,9 @@
         },
         {
           "week": "2026-W50",
-          "score": 4.07,
-          "predictions": 7,
-          "accuracy": 0.7143
+          "score": 2.84,
+          "predictions": 11,
+          "accuracy": 0.5455
         }
       ]
     },
@@ -427,12 +427,12 @@
       "model_id": "nousresearch/hermes-4-405b",
       "model_display_name": "Hermes 4 405B",
       "active": true,
-      "total_predictions": 99,
-      "correct_directions": 49,
-      "direction_accuracy": 0.4949,
-      "total_score": 15.05,
-      "avg_score": 0.152,
-      "avg_confidence": 0.748,
+      "total_predictions": 103,
+      "correct_directions": 51,
+      "direction_accuracy": 0.4951,
+      "total_score": 15.85,
+      "avg_score": 0.1539,
+      "avg_confidence": 0.7471,
       "days_predicted": 29,
       "current_streak": 1,
       "best_streak": 12,
@@ -476,9 +476,9 @@
         },
         {
           "week": "2026-W50",
-          "score": 7.1,
-          "predictions": 8,
-          "accuracy": 0.875
+          "score": 7.9,
+          "predictions": 12,
+          "accuracy": 0.75
         }
       ]
     },

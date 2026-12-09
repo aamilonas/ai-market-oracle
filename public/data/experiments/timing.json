@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-09T15:00:47.942149+00:00",
+  "updated_at": "2026-12-09T22:30:08.160161+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -594,7 +594,7 @@
       ]
     },
     "spy": {
-      "balance": 25727.18,
+      "balance": 25815.73,
       "trades": [
         {
           "date": "2026-11-23",
@@ -727,12 +727,24 @@
           "pnl": 54.95,
           "pnl_pct": 0.22,
           "balance_after": 25727.18
+        },
+        {
+          "date": "2026-12-09",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 722.22,
+          "exit_price": 724.75,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": 88.55,
+          "pnl_pct": 0.35,
+          "balance_after": 25815.73
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 23036.14,
+      "balance": 22651.0,
       "trades": [
         {
           "date": "2026-11-23",
@@ -876,6 +888,19 @@
           "pnl": -334.75,
           "pnl_pct": -1.43,
           "balance_after": 23036.14
+        },
+        {
+          "date": "2026-12-09",
+          "ticker": "MSFT",
+          "direction": "up",
+          "signal": "MSFT +3.99% the day before",
+          "entry_price": 465.75,
+          "exit_price": 457.89,
+          "status": "CLOSED",
+          "shares": 49,
+          "pnl": -385.14,
+          "pnl_pct": -1.69,
+          "balance_after": 22651.0
         }
       ],
       "skipped": []
@@ -1357,32 +1382,44 @@
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 0.1237
+          "ret": 0.0629
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -1.3086
+          "ret": -1.2342
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 3,
-          "ret": 0.4995
+          "ret": 0.4387
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": -1.3086
+          "ret": -1.2342
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 2,
-          "ret": -1.3086
+          "ret": -1.2342
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -1.3086
+          "ret": -1.2342
+        }
+      },
+      "2026-12-09": {
+        "claude-sonnet-5-5": {
+          "n": 4,
+          "hits": 1,
+          "ret": -1.9504
+        },
+        "hermes-4-405b": {
+          "n": 3,
+          "hits": 1,
+          "ret": 0.7476
         }
       }
     },
@@ -1872,6 +1909,13 @@
           "n": 4,
           "hits": 2,
           "ret": -2.6371
+        }
+      },
+      "2026-12-09": {
+        "deepseek-v4-pro": {
+          "n": 4,
+          "hits": 1,
+          "ret": -0.029
         }
       }
     }

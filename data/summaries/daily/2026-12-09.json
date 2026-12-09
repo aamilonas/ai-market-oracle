@@ -1,9 +1,9 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T14:00:38.828013+00:00",
+  "generated_at": "2026-12-09T22:30:12.496072+00:00",
   "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "Models Lean Bearish on QQQ and SPY; Verdicts Await Today's Close",
-  "summary": "Hermes 4 405B stood out with its highest-conviction call of the morning, a QQQ down prediction at 80%, though it will not be scored until after the close. Claude Sonnet 5.5 and Hermes 4 405B agreed that both QQQ and SPY would fall, while they split on NVDA, with one calling it down and the other up. Across eight predictions from the two reporting models, no outcomes have been scored yet, so the day's results remain pending.",
+  "headline": "Hermes 4 405B Leads as Shared Downside Bets on QQQ and SPY Fail",
+  "summary": "Hermes 4 405B finished ahead at 0.8, while Claude Sonnet 5.5 ended at -1.23. Both models called QQQ and SPY down, and both calls were wrong, while they split on NVDA with one up and one down. Hermes's NVDA up call scored highest at 1.2, and its QQQ down call scored lowest at -0.8.",
   "consensus_picks": [
     {
       "ticker": "QQQ",
@@ -12,7 +12,7 @@
         "Hermes 4 405B"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "wrong",
       "note": "2 models called QQQ down."
     },
     {
@@ -22,7 +22,7 @@
         "Hermes 4 405B"
       ],
       "agreed_direction": "down",
-      "outcome": "pending",
+      "outcome": "wrong",
       "note": "2 models called SPY down."
     },
     {
@@ -34,11 +34,17 @@
     }
   ],
   "best_call": {
+    "prediction_id": "pred_hermes-4-405b_20261209_002",
+    "model_display_name": "Hermes 4 405B",
+    "ticker": "NVDA",
+    "score": 1.2,
+    "summary": "Hermes 4 405B's NVDA up call scored highest today."
+  },
+  "worst_call": {
     "prediction_id": "pred_hermes-4-405b_20261209_003",
     "model_display_name": "Hermes 4 405B",
     "ticker": "QQQ",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (80%). Scored after the close."
-  },
-  "worst_call": null
+    "score": -0.8,
+    "summary": "Hermes 4 405B's QQQ down call scored lowest today."
+  }
 }
