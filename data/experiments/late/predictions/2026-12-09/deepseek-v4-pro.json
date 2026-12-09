@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-09",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-09T15:00:46.099836+00:00",
+  "market_context": "U.S. stocks opened mixed but turned positive by 10:00 AM ET, with SPY +0.37%, QQQ +0.58%, and IWM +0.81%. The Fed is widely expected to hike 25bps today at 2 PM, with a 95% probability [proactiveinvestors.com]. Nvidia's 10-Q filing deadline is also today, adding event risk; the stock is up 1.68% pre-deadline [themarketpulse.vercel.app]. The 10-year yield slipped below 5% [finance.yahoo.com].",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261209_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 728.5,
+      "model_reported_price": 727.03,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Despite premarket volatility, SPY is holding gains and the 10-year yield has dipped below 5%. With a 25bps hike fully priced in and Nvidia's 10-Q potentially providing a positive catalyst, I expect a modest rally into the close.",
+      "current_price_at_prediction": 727.03,
+      "prev_close": 724.36,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T10:00:03.768108-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261209_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 655.0,
+      "model_reported_price": 653.47,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "The tech-heavy QQQ is benefiting from lower bond yields and Nvidia's premarket strength. A clean Nvidia 10-Q filing would further boost semiconductor stocks and carry QQQ higher through the afternoon.",
+      "current_price_at_prediction": 653.47,
+      "prev_close": 649.73,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T10:00:03.768108-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261209_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 135.0,
+      "model_reported_price": 132.04,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Nvidia faces a 10-Q filing deadline today; the market assigns a 40% chance to a clean report triggering a 4% rally [themarketpulse.vercel.app]. Despite binary risk, premarket momentum and relief expectations tilt the odds slightly upward.",
+      "current_price_at_prediction": 132.04,
+      "prev_close": 129.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T10:00:03.768108-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261209_004",
+      "ticker": "IWM",
+      "prediction_type": "price_direction",
+      "direction": "up",
+      "target_price": 274.0,
+      "model_reported_price": 272.68,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Small caps are outperforming as the market broadens, with IWM up 0.81% at 10 AM. If the Fed signals a cautious pace after today's expected hike, rate-sensitive small caps may extend gains into the close.",
+      "current_price_at_prediction": 272.68,
+      "prev_close": 270.49,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-09T10:00:03.768108-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Relace",
+    "web_search": "exa",
+    "citations": [
+      "https://www.benzinga.com/markets/market-summary/26/12/63991499/us-stocks-mixed-campbells-earnings-top-views",
+      "https://getxbots.com/open",
+      "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html",
+      "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/",
+      "https://themarketpulse.vercel.app/",
+      "https://tradytics.com/markets?snapshot=1",
+      "https://in.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5747492",
+      "https://stockmarketwatch.com/live/stock-market-today",
+      "https://www.proactiveinvestors.com/companies/news/1103204/markets-live-us-futures-fall-ahead-of-nvidia-filing-and-broadcom-earnings-1103204.html",
+      "https://www.sharecast.com/news/market-report-us/wall-street-nyse-dow-jones-nasdaq-stocks-equities-fomc-decision-fed-federal-reserve--24422258.html"
+    ],
+    "json_repaired": false,
+    "latency_seconds": 39.8,
+    "prompt_tokens": 5094,
+    "completion_tokens": 3346,
+    "cost_usd": 0.01640949452,
+    "finished_at": "2026-12-09T15:00:46.099836+00:00",
+    "normalization_issues": []
+  }
+}
