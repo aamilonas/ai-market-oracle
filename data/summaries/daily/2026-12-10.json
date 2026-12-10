@@ -1,16 +1,22 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T14:01:35.523854+00:00",
+  "generated_at": "2026-12-10T22:30:10.676746+00:00",
   "narrator": "anthropic/claude-haiku-5.5",
-  "headline": "DeepSeek V4 Pro Leads Alone; SPY Call Awaits Today's Close",
-  "summary": "DeepSeek V4 Pro was the only model reporting today, logging four predictions. Its highest-conviction call was on SPY at 65%, and it will be scored after the close. With no other models reporting and nothing scored yet, there is no consensus pick and no worst call.",
+  "headline": "DeepSeek V4 Pro Sole Reporter; Bearish BTC Call Leads Scored Day",
+  "summary": "DeepSeek V4 Pro was the only model reporting on December 10, 2026, with four scored predictions totaling 2.95. Its best call was a down call on BTC-USD, which scored 1.05, while its weakest was a down call on NVDA, which scored 0.60. With no other models reporting, there were no consensus picks or cross-model disagreements to compare.",
   "consensus_picks": [],
   "best_call": {
-    "prediction_id": "pred_deepseek-v4-pro_20261210_001",
+    "prediction_id": "pred_deepseek-v4-pro_20261210_004",
     "model_display_name": "DeepSeek V4 Pro",
-    "ticker": "SPY",
-    "score": null,
-    "summary": "Highest-conviction call of the morning (65%). Scored after the close."
+    "ticker": "BTC-USD",
+    "score": 1.05,
+    "summary": "DeepSeek V4 Pro's BTC-USD down call scored highest today."
   },
-  "worst_call": null
+  "worst_call": {
+    "prediction_id": "pred_deepseek-v4-pro_20261210_003",
+    "model_display_name": "DeepSeek V4 Pro",
+    "ticker": "NVDA",
+    "score": 0.6,
+    "summary": "DeepSeek V4 Pro's NVDA down call scored lowest today."
+  }
 }

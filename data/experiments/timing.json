@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-10T14:01:31.817615+00:00",
+  "updated_at": "2026-12-10T22:30:06.827926+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -594,11 +594,15 @@
         {
           "date": "2026-12-09",
           "reason": "No consensus: no stock had enough models agreeing"
+        },
+        {
+          "date": "2026-12-10",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
     "spy": {
-      "balance": 25815.73,
+      "balance": 25309.63,
       "trades": [
         {
           "date": "2026-11-23",
@@ -743,12 +747,24 @@
           "pnl": 88.55,
           "pnl_pct": 0.35,
           "balance_after": 25815.73
+        },
+        {
+          "date": "2026-12-10",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 717.96,
+          "exit_price": 703.5,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": -506.1,
+          "pnl_pct": -2.01,
+          "balance_after": 25309.63
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 22651.0,
+      "balance": 22745.72,
       "trades": [
         {
           "date": "2026-11-23",
@@ -905,6 +921,19 @@
           "pnl": -385.14,
           "pnl_pct": -1.69,
           "balance_after": 22651.0
+        },
+        {
+          "date": "2026-12-10",
+          "ticker": "TSLA",
+          "direction": "down",
+          "signal": "TSLA -4.30% the day before",
+          "entry_price": 349.35,
+          "exit_price": 347.87,
+          "status": "CLOSED",
+          "shares": 64,
+          "pnl": 94.72,
+          "pnl_pct": 0.42,
+          "balance_after": 22745.72
         }
       ],
       "skipped": []
@@ -1418,12 +1447,19 @@
         "claude-sonnet-5-5": {
           "n": 4,
           "hits": 1,
-          "ret": -1.9504
+          "ret": -1.9474
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 1,
-          "ret": 0.7476
+          "ret": 0.7664
+        }
+      },
+      "2026-12-10": {
+        "deepseek-v4-pro": {
+          "n": 3,
+          "hits": 3,
+          "ret": 8.1964
         }
       }
     },
