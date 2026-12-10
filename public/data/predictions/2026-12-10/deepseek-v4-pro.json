@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-10",
+  "slug": "deepseek-v4-pro",
+  "model": "deepseek/deepseek-v4-pro",
+  "model_display_name": "DeepSeek V4 Pro",
+  "generated_at": "2026-12-10T14:01:31.807432+00:00",
+  "market_context": "Post-Fed hawkish rate hike and sticky November CPI at 3.7% drove pre-market declines, with SPY down 0.6% and tech underperforming due to Nvidia risks. VIX spiked 4.7%, signaling elevated fear and potential for continued selling through the session.",
+  "predictions": [
+    {
+      "id": "pred_deepseek-v4-pro_20261210_001",
+      "ticker": "SPY",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 715.0,
+      "model_reported_price": 724.75,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Futures fell after hawkish Fed hike and CPI held at 3.7%; pre-market SPY at $720.37, down 0.6%. With VIX up 4.7% and no positive catalysts, selling pressure likely continues. (Sources: tradepatternlab.com, unusualwhales.com)",
+      "current_price_at_prediction": 724.75,
+      "prev_close": 724.36,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-10T09:00:05.415988-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261210_002",
+      "ticker": "QQQ",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 645.0,
+      "model_reported_price": 653.69,
+      "timeframe": "end_of_day",
+      "confidence": 0.65,
+      "reasoning": "Tech under pressure from Nvidia’s delayed 10-Q and AI funding worries, with QQQ pre-market down 0.8%. Nasdaq futures indicated -1% before CPI, and sticky core inflation adds to headwinds. (Sources: finance.yahoo.com, unusualwhales.com)",
+      "current_price_at_prediction": 653.69,
+      "prev_close": 649.73,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-10T09:00:05.415988-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261210_003",
+      "ticker": "NVDA",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 130.0,
+      "model_reported_price": 132.82,
+      "timeframe": "end_of_day",
+      "confidence": 0.6,
+      "reasoning": "Nvidia faced fresh headwinds from delayed 10-Q filing and CEO Huang’s closed-door congressional hearing. Pre-market moved lower amid broader tech sell-off, and negative sentiment likely persists. (Source: finance.yahoo.com)",
+      "current_price_at_prediction": 132.82,
+      "prev_close": 129.86,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-10T09:00:05.415988-05:00"
+    },
+    {
+      "id": "pred_deepseek-v4-pro_20261210_004",
+      "ticker": "BTC-USD",
+      "prediction_type": "price_direction",
+      "direction": "down",
+      "target_price": 47500.0,
+      "model_reported_price": 48105.05,
+      "timeframe": "end_of_day",
+      "confidence": 0.55,
+      "reasoning": "Bitcoin already down 4.6% in 24h as risk sentiment soured after the Fed. With stock futures pointing to a weak open, crypto is likely to extend losses during the US session. (Sources: market data, tradepatternlab.com)",
+      "current_price_at_prediction": 48105.05,
+      "prev_close": 50420.13,
+      "price_source": "shared_snapshot",
+      "price_fetched_at": "2026-12-10T09:00:05.415988-05:00"
+    }
+  ],
+  "run": {
+    "provider": "Relace",
+    "web_search": "exa",
+    "citations": [
+      "https://tradepatternlab.com/briefing",
+      "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+      "https://www.investors.com/news/cpi-inflation-hawkish-federal-reserve-sp-500/",
+      "https://asleepace.com/daily-report",
+      "https://sigmarange.com/",
+      "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026",
+      "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data",
+      "https://candorwire.com/traders-corner/traders-corner-2026-12-10/",
+      "https://forensics.us/briefing/today"
+    ],
+    "json_repaired": true,
+    "latency_seconds": 81.0,
+    "prompt_tokens": 4980,
+    "completion_tokens": 2968,
+    "cost_usd": 0.01564452,
+    "finished_at": "2026-12-10T14:01:31.807432+00:00",
+    "normalization_issues": []
+  }
+}
