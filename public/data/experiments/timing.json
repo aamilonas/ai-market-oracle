@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-10T22:30:06.827926+00:00",
+  "updated_at": "2026-12-11T22:30:05.939208+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -321,6 +321,10 @@
         {
           "date": "2026-12-10",
           "reason": "No consensus: no stock had enough models agreeing"
+        },
+        {
+          "date": "2026-12-11",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
@@ -598,11 +602,15 @@
         {
           "date": "2026-12-10",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-11",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
     "spy": {
-      "balance": 25309.63,
+      "balance": 25397.83,
       "trades": [
         {
           "date": "2026-11-23",
@@ -759,12 +767,24 @@
           "pnl": -506.1,
           "pnl_pct": -2.01,
           "balance_after": 25309.63
+        },
+        {
+          "date": "2026-12-11",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 702.84,
+          "exit_price": 705.29,
+          "status": "CLOSED",
+          "shares": 36,
+          "pnl": 88.2,
+          "pnl_pct": 0.35,
+          "balance_after": 25397.83
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 22745.72,
+      "balance": 22347.52,
       "trades": [
         {
           "date": "2026-11-23",
@@ -934,6 +954,19 @@
           "pnl": 94.72,
           "pnl_pct": 0.42,
           "balance_after": 22745.72
+        },
+        {
+          "date": "2026-12-11",
+          "ticker": "NVDA",
+          "direction": "down",
+          "signal": "NVDA -5.46% the day before",
+          "entry_price": 125.33,
+          "exit_price": 127.53,
+          "status": "CLOSED",
+          "shares": 181,
+          "pnl": -398.2,
+          "pnl_pct": -1.76,
+          "balance_after": 22347.52
         }
       ],
       "skipped": []
@@ -1459,7 +1492,7 @@
         "deepseek-v4-pro": {
           "n": 3,
           "hits": 3,
-          "ret": 8.1964
+          "ret": 8.1502
         }
       }
     },
