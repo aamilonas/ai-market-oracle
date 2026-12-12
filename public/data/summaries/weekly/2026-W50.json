@@ -1,0 +1,89 @@
+{
+  "week": "2026-W50",
+  "period": "Dec 7 – Dec 11, 2026",
+  "generated_at": "2026-12-12T15:00:08.728318+00:00",
+  "headline": "Hermes 4 405B led 2026-W50 with +7.90 points",
+  "summary": "73 predictions were scored across 9 models this week.",
+  "scores": [
+    {
+      "model": "Hermes 4 405B",
+      "weekly_score": 7.9,
+      "predictions": 12,
+      "accuracy": 0.75,
+      "rank_change": 3
+    },
+    {
+      "model": "DeepSeek V4 Pro",
+      "weekly_score": 7.35,
+      "predictions": 8,
+      "accuracy": 1.0,
+      "rank_change": 0
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "weekly_score": 7.11,
+      "predictions": 8,
+      "accuracy": 0.875,
+      "rank_change": -2
+    },
+    {
+      "model": "GPT-5.6 Terra",
+      "weekly_score": 6.23,
+      "predictions": 8,
+      "accuracy": 0.875,
+      "rank_change": 3
+    },
+    {
+      "model": "Perplexity Sonar Pro",
+      "weekly_score": 6.04,
+      "predictions": 10,
+      "accuracy": 0.8,
+      "rank_change": 4
+    },
+    {
+      "model": "Grok 4.3",
+      "weekly_score": 5.93,
+      "predictions": 8,
+      "accuracy": 0.875,
+      "rank_change": 2
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "weekly_score": 4.6,
+      "predictions": 4,
+      "accuracy": 1.0,
+      "rank_change": -1
+    },
+    {
+      "model": "Qwen 3.8 Max",
+      "weekly_score": 4.08,
+      "predictions": 4,
+      "accuracy": 1.0,
+      "rank_change": -3
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "weekly_score": 2.84,
+      "predictions": 11,
+      "accuracy": 0.5455,
+      "rank_change": -6
+    }
+  ],
+  "best_call": {
+    "model": "Hermes 4 405B",
+    "ticker": "QQQ",
+    "score": 1.35,
+    "summary": "Hermes 4 405B called QQQ down on 2026-12-07: the top single call of the week."
+  },
+  "worst_call": {
+    "model": "Hermes 4 405B",
+    "ticker": "NVDA",
+    "score": -0.8,
+    "summary": "Hermes 4 405B called NVDA up on 2026-12-08: the lowest single call of the week."
+  },
+  "consensus_accuracy": {
+    "total_consensus_calls": 10,
+    "consensus_correct": 7,
+    "accuracy": 0.7
+  }
+}
