@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-14T22:30:05.766442+00:00",
+  "updated_at": "2026-12-15T22:30:05.916384+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -329,6 +329,10 @@
         {
           "date": "2026-12-14",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
@@ -614,11 +618,15 @@
         {
           "date": "2026-12-14",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
     "spy": {
-      "balance": 25043.63,
+      "balance": 24603.33,
       "trades": [
         {
           "date": "2026-11-23",
@@ -799,12 +807,24 @@
           "pnl": -354.2,
           "pnl_pct": -1.43,
           "balance_after": 25043.63
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 701.15,
+          "exit_price": 688.57,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": -440.3,
+          "pnl_pct": -1.79,
+          "balance_after": 24603.33
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 21453.44,
+      "balance": 21945.72,
       "trades": [
         {
           "date": "2026-11-23",
@@ -1000,6 +1020,19 @@
           "pnl": -894.08,
           "pnl_pct": -4.07,
           "balance_after": 21453.44
+        },
+        {
+          "date": "2026-12-15",
+          "ticker": "META",
+          "direction": "down",
+          "signal": "META -4.03% the day before",
+          "entry_price": 673.6,
+          "exit_price": 657.72,
+          "status": "CLOSED",
+          "shares": 31,
+          "pnl": 492.28,
+          "pnl_pct": 2.36,
+          "balance_after": 21945.72
         }
       ],
       "skipped": []
@@ -1011,7 +1044,7 @@
         "claude-sonnet-5-5": {
           "n": 5,
           "hits": 2,
-          "ret": -0.9101
+          "ret": -0.911
         },
         "deepseek-v4-pro": {
           "n": 5,
@@ -1199,7 +1232,7 @@
         "claude-sonnet-5-5": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6165
+          "ret": 0.6168
         },
         "deepseek-v4-pro": {
           "n": 4,
@@ -1658,7 +1691,7 @@
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -2.5448
+          "ret": -2.6252
         },
         "qwen-3-8-max": {
           "n": 3,
@@ -1804,7 +1837,7 @@
         "sonar-pro": {
           "n": 5,
           "hits": 2,
-          "ret": -0.0714
+          "ret": 0.0046
         }
       },
       "2026-12-02": {
@@ -1898,7 +1931,7 @@
         "sonar-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -3.0691
+          "ret": -2.9924
         }
       },
       "2026-12-04": {
