@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-15T22:30:05.916384+00:00",
+  "updated_at": "2026-12-16T22:30:05.739849+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -333,6 +333,10 @@
         {
           "date": "2026-12-15",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-16",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
@@ -622,11 +626,15 @@
         {
           "date": "2026-12-15",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-16",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
     "spy": {
-      "balance": 24603.33,
+      "balance": 24752.08,
       "trades": [
         {
           "date": "2026-11-23",
@@ -819,12 +827,24 @@
           "pnl": -440.3,
           "pnl_pct": -1.79,
           "balance_after": 24603.33
+        },
+        {
+          "date": "2026-12-16",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 691.9,
+          "exit_price": 696.15,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": 148.75,
+          "pnl_pct": 0.61,
+          "balance_after": 24752.08
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 21945.72,
+      "balance": 21630.72,
       "trades": [
         {
           "date": "2026-11-23",
@@ -1033,6 +1053,19 @@
           "pnl": 492.28,
           "pnl_pct": 2.36,
           "balance_after": 21945.72
+        },
+        {
+          "date": "2026-12-16",
+          "ticker": "NVDA",
+          "direction": "down",
+          "signal": "NVDA -3.56% the day before",
+          "entry_price": 121.53,
+          "exit_price": 123.28,
+          "status": "CLOSED",
+          "shares": 180,
+          "pnl": -315.0,
+          "pnl_pct": -1.44,
+          "balance_after": 21630.72
         }
       ],
       "skipped": []
@@ -1049,7 +1082,7 @@
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 1,
-          "ret": -2.0166
+          "ret": -2.017
         },
         "gemini-3-8-flash": {
           "n": 4,
@@ -1121,7 +1154,7 @@
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 0.9556
+          "ret": 0.9546
         },
         "qwen-3-8-max": {
           "n": 4,
@@ -1168,7 +1201,7 @@
         "kimi-k3-1-pro": {
           "n": 5,
           "hits": 0,
-          "ret": -12.279
+          "ret": -12.2762
         },
         "qwen-3-8-max": {
           "n": 3,
@@ -1284,7 +1317,7 @@
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 3,
-          "ret": 1.2249
+          "ret": 1.223
         },
         "gemini-3-8-flash": {
           "n": 4,
@@ -1619,7 +1652,7 @@
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 3,
-          "ret": 0.9268
+          "ret": 0.5226
         },
         "gemini-3-8-flash": {
           "n": 4,
@@ -1708,7 +1741,7 @@
         "claude-sonnet-5-5": {
           "n": 2,
           "hits": 2,
-          "ret": 2.0375
+          "ret": 1.6281
         },
         "deepseek-v4-pro": {
           "n": 4,
@@ -1738,7 +1771,7 @@
         "kimi-k3-1-pro": {
           "n": 5,
           "hits": 2,
-          "ret": -4.251
+          "ret": -4.6604
         },
         "qwen-3-8-max": {
           "n": 2,
@@ -1760,7 +1793,7 @@
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 3,
-          "ret": -1.7288
+          "ret": -1.3234
         },
         "gemini-3-8-flash": {
           "n": 3,
@@ -1802,7 +1835,7 @@
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -3.0065
+          "ret": -2.6005
         },
         "gemini-3-8-flash": {
           "n": 4,
@@ -1827,7 +1860,7 @@
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -1.0177
+          "ret": -0.6117
         },
         "qwen-3-8-max": {
           "n": 3,
@@ -1938,12 +1971,12 @@
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 1,
-          "ret": -0.5868
+          "ret": -0.9876
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 0.2784
+          "ret": -0.1224
         },
         "gemini-3-8-flash": {
           "n": 4,
@@ -2054,7 +2087,7 @@
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -0.029
+          "ret": -0.4324
         }
       }
     }
