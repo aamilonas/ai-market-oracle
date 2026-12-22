@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-21T22:30:05.711684+00:00",
+  "updated_at": "2026-12-22T22:30:06.288098+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -349,6 +349,10 @@
         {
           "date": "2026-12-21",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-22",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
@@ -654,11 +658,15 @@
         {
           "date": "2026-12-21",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-22",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
     "spy": {
-      "balance": 25619.73,
+      "balance": 25612.73,
       "trades": [
         {
           "date": "2026-11-23",
@@ -899,12 +907,24 @@
           "pnl": 4.9,
           "pnl_pct": 0.02,
           "balance_after": 25619.73
+        },
+        {
+          "date": "2026-12-22",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 728.9,
+          "exit_price": 728.7,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": -7.0,
+          "pnl_pct": -0.03,
+          "balance_after": 25612.73
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 22855.33,
+      "balance": 23035.45,
       "trades": [
         {
           "date": "2026-11-23",
@@ -1165,6 +1185,19 @@
           "pnl": -578.84,
           "pnl_pct": -2.49,
           "balance_after": 22855.33
+        },
+        {
+          "date": "2026-12-22",
+          "ticker": "GOOGL",
+          "direction": "up",
+          "signal": "GOOGL +2.72% the day before",
+          "entry_price": 287.64,
+          "exit_price": 289.92,
+          "status": "CLOSED",
+          "shares": 79,
+          "pnl": 180.12,
+          "pnl_pct": 0.79,
+          "balance_after": 23035.45
         }
       ],
       "skipped": []
@@ -1176,521 +1209,521 @@
         "claude-sonnet-5-5": {
           "n": 5,
           "hits": 2,
-          "ret": -0.9113
+          "ret": -0.9111
         },
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 1,
-          "ret": -2.0173
+          "ret": -2.0171
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 1,
-          "ret": -1.9041
+          "ret": -1.9039
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 1,
-          "ret": 0.6362
+          "ret": 0.6364
         },
         "grok-4-3": {
           "n": 3,
           "hits": 0,
-          "ret": -2.2245
+          "ret": -2.2243
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 0,
-          "ret": -2.2245
+          "ret": -2.2243
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -1.9041
+          "ret": -1.9039
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 1,
-          "ret": -1.9041
+          "ret": -1.9039
         },
         "sonar-pro": {
           "n": 4,
           "hits": 1,
-          "ret": 0.6362
+          "ret": 0.6364
         }
       },
       "2026-11-24": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 2.1385
+          "ret": 2.1375
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 0.8814
+          "ret": 0.8804
         },
         "gemini-3-8-flash": {
           "n": 3,
           "hits": 2,
-          "ret": 2.1385
+          "ret": 2.1375
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 2,
-          "ret": 2.1385
+          "ret": 2.1375
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": 0.8814
+          "ret": 0.8804
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 2,
-          "ret": 2.1385
+          "ret": 2.1375
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 0.9558
+          "ret": 0.9548
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 2,
-          "ret": 0.8814
+          "ret": 0.8804
         },
         "sonar-pro": {
           "n": 3,
           "hits": 2,
-          "ret": 2.1385
+          "ret": 2.1375
         }
       },
       "2026-11-25": {
         "claude-sonnet-5-5": {
           "n": 4,
           "hits": 0,
-          "ret": -10.1372
+          "ret": -10.1387
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -10.1372
+          "ret": -10.1387
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 0,
-          "ret": -10.1372
+          "ret": -10.1387
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 0,
-          "ret": -8.2839
+          "ret": -8.2854
         },
         "grok-4-3": {
           "n": 4,
           "hits": 0,
-          "ret": -10.1372
+          "ret": -10.1387
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 0,
-          "ret": -8.2839
+          "ret": -8.2854
         },
         "kimi-k3-1-pro": {
           "n": 5,
           "hits": 0,
-          "ret": -12.277
+          "ret": -12.2785
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 0,
-          "ret": -6.501
+          "ret": -6.5025
         },
         "sonar-pro": {
           "n": 3,
           "hits": 1,
-          "ret": -4.4431
+          "ret": -4.4446
         }
       },
       "2026-11-27": {
         "claude-sonnet-5-5": {
           "n": 5,
           "hits": 3,
-          "ret": 0.3077
+          "ret": 0.3076
         },
         "deepseek-v4-pro": {
           "n": 3,
           "hits": 2,
-          "ret": 0.225
+          "ret": 0.2249
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6904
+          "ret": 1.6903
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6904
+          "ret": 1.6903
         },
         "grok-4-3": {
           "n": 3,
           "hits": 2,
-          "ret": 0.225
+          "ret": 0.2249
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 2,
-          "ret": 0.225
+          "ret": 0.2249
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.3931
+          "ret": 0.393
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 2,
-          "ret": 0.225
+          "ret": 0.2249
         },
         "sonar-pro": {
           "n": 5,
           "hits": 4,
-          "ret": 1.8585
+          "ret": 1.8584
         }
       },
       "2026-11-30": {
         "claude-sonnet-5-5": {
           "n": 4,
           "hits": 3,
-          "ret": 0.6173
+          "ret": 0.6164
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -0.1852
+          "ret": -0.1861
         },
         "gemini-3-8-flash": {
           "n": 3,
           "hits": 3,
-          "ret": 4.0652
+          "ret": 4.0643
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 2,
-          "ret": -3.4303
+          "ret": -3.4312
         },
         "grok-4-3": {
           "n": 3,
           "hits": 2,
-          "ret": 0.1985
+          "ret": 0.1976
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 2,
-          "ret": -3.0466
+          "ret": -3.0475
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -3.3574
+          "ret": -3.3583
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 2,
-          "ret": -3.4303
+          "ret": -3.4312
         },
         "sonar-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.4364
+          "ret": 0.4355
         }
       },
       "2026-12-01": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 1.5489
+          "ret": 1.5482
         },
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 3,
-          "ret": 1.2236
+          "ret": 1.2229
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0573
+          "ret": -0.058
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0406
+          "ret": -0.0413
         },
         "grok-4-3": {
           "n": 3,
           "hits": 2,
-          "ret": 1.5489
+          "ret": 1.5482
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 3,
-          "ret": 1.7106
+          "ret": 1.7099
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 1.7106
+          "ret": 1.7099
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 3,
-          "ret": 1.7106
+          "ret": 1.7099
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0573
+          "ret": -0.058
         }
       },
       "2026-12-02": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 1.2823
+          "ret": 1.2821
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 1.1586
+          "ret": 1.1584
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": 1.1586
+          "ret": 1.1584
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 1,
-          "ret": 0.5335
+          "ret": 0.5333
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": 1.1586
+          "ret": 1.1584
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 2,
-          "ret": 0.9049
+          "ret": 0.9047
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 1.406
+          "ret": 1.4058
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 2,
-          "ret": 1.2823
+          "ret": 1.2821
         },
         "sonar-pro": {
           "n": 5,
           "hits": 1,
-          "ret": -0.4679
+          "ret": -0.4682
         }
       },
       "2026-12-03": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 0,
-          "ret": -5.1401
+          "ret": -5.1409
         },
         "deepseek-v4-pro": {
           "n": 3,
           "hits": 0,
-          "ret": -2.9176
+          "ret": -2.9184
         },
         "gemini-3-8-flash": {
           "n": 3,
           "hits": 0,
-          "ret": -5.1401
+          "ret": -5.1409
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 0,
-          "ret": -5.1401
+          "ret": -5.1409
         },
         "grok-4-3": {
           "n": 3,
           "hits": 0,
-          "ret": -5.1401
+          "ret": -5.1409
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 0,
-          "ret": -5.1401
+          "ret": -5.1409
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -5.9278
+          "ret": -5.9286
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 0,
-          "ret": -5.9278
+          "ret": -5.9286
         },
         "sonar-pro": {
           "n": 3,
           "hits": 0,
-          "ret": -5.1401
+          "ret": -5.1409
         }
       },
       "2026-12-04": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 3,
-          "ret": 2.6678
+          "ret": 2.668
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6146
+          "ret": 1.6148
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6146
+          "ret": 1.6148
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 3,
-          "ret": 2.6678
+          "ret": 2.668
         },
         "grok-4-3": {
           "n": 3,
           "hits": 0,
-          "ret": -2.6678
+          "ret": -2.668
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 3,
-          "ret": 2.6678
+          "ret": 2.668
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6146
+          "ret": 1.6148
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6146
+          "ret": 1.6148
         },
         "sonar-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 1.6146
+          "ret": 1.6148
         }
       },
       "2026-12-07": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": -0.0066
+          "ret": -0.0074
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "grok-4-3": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         },
         "sonar-pro": {
           "n": 4,
           "hits": 3,
-          "ret": 0.7188
+          "ret": 0.718
         }
       },
       "2026-12-08": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 0.0636
+          "ret": 0.0646
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -1.2335
+          "ret": -1.2325
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 3,
-          "ret": 0.4383
+          "ret": 0.4393
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": -1.2335
+          "ret": -1.2325
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 2,
-          "ret": -1.2335
+          "ret": -1.2325
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -1.2335
+          "ret": -1.2325
         }
       },
       "2026-12-09": {
         "claude-sonnet-5-5": {
           "n": 4,
           "hits": 1,
-          "ret": -1.9472
+          "ret": -1.9475
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 1,
-          "ret": 0.7666
+          "ret": 0.7663
         }
       },
       "2026-12-10": {
         "deepseek-v4-pro": {
           "n": 3,
           "hits": 3,
-          "ret": 8.1512
+          "ret": 8.1504
         }
       }
     },
@@ -1703,28 +1736,28 @@
         },
         "deepseek-v4-pro": {
           "n": 4,
-          "hits": 2,
-          "ret": -0.1707
+          "hits": 3,
+          "ret": 0.0032
         },
         "gemini-3-8-flash": {
           "n": 4,
-          "hits": 3,
-          "ret": 2.1209
+          "hits": 4,
+          "ret": 2.2948
         },
         "gpt-5-6-terra": {
           "n": 4,
-          "hits": 3,
-          "ret": 2.1209
+          "hits": 4,
+          "ret": 2.2948
         },
         "grok-4-3": {
           "n": 3,
-          "hits": 1,
-          "ret": -1.2211
+          "hits": 0,
+          "ret": -1.395
         },
         "hermes-4-405b": {
           "n": 4,
-          "hits": 2,
-          "ret": -1.1199
+          "hits": 1,
+          "ret": -1.2938
         },
         "kimi-k3-1-pro": {
           "n": 4,
@@ -1738,8 +1771,8 @@
         },
         "sonar-pro": {
           "n": 4,
-          "hits": 3,
-          "ret": 2.1209
+          "hits": 4,
+          "ret": 2.2948
         }
       },
       "2026-11-24": {
@@ -1751,89 +1784,89 @@
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 2,
-          "ret": 0.6149
+          "ret": 0.7878
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": 1.0378
+          "ret": 1.2107
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 2,
-          "ret": 1.0378
+          "ret": 1.2107
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": 1.0378
+          "ret": 1.2107
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 3,
-          "ret": 1.3058
+          "ret": 1.4787
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -0.0256
+          "ret": 0.1473
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 2,
-          "ret": 1.0442
+          "ret": 1.2171
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 1.0378
+          "ret": 1.2107
         }
       },
       "2026-11-25": {
         "claude-sonnet-5-5": {
           "n": 2,
           "hits": 2,
-          "ret": 4.1756
+          "ret": 3.9976
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -8.0653
+          "ret": -7.8873
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 0,
-          "ret": -8.0653
+          "ret": -7.8873
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 3,
-          "ret": 6.5449
+          "ret": 6.3669
         },
         "grok-4-3": {
           "n": 3,
           "hits": 0,
-          "ret": -6.5449
+          "ret": -6.3669
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 0,
-          "ret": -6.5449
+          "ret": -6.3669
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -2.2939
+          "ret": -2.1159
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 0,
-          "ret": -6.5449
+          "ret": -6.3669
         },
         "sonar-pro": {
           "n": 3,
           "hits": 1,
-          "ret": -3.4055
+          "ret": -3.2275
         }
       },
       "2026-11-27": {
@@ -1845,22 +1878,22 @@
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -5.9664
+          "ret": -5.7892
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 1,
-          "ret": -3.8247
+          "ret": -3.6475
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 0,
-          "ret": -7.7551
+          "ret": -7.5779
         },
         "grok-4-3": {
           "n": 4,
           "hits": 3,
-          "ret": 3.3449
+          "ret": 3.1677
         },
         "hermes-4-405b": {
           "n": 3,
@@ -1870,49 +1903,49 @@
         "kimi-k3-1-pro": {
           "n": 5,
           "hits": 2,
-          "ret": -4.5656
+          "ret": -4.3884
         },
         "qwen-3-8-max": {
           "n": 2,
           "hits": 0,
-          "ret": -2.7658
+          "ret": -2.5886
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 2.2235
+          "ret": 2.4007
         }
       },
       "2026-11-30": {
         "claude-sonnet-5-5": {
           "n": 2,
           "hits": 1,
-          "ret": 0.0917
+          "ret": -0.0835
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -1.6486
+          "ret": -1.8238
         },
         "gemini-3-8-flash": {
           "n": 3,
           "hits": 1,
-          "ret": -1.0598
+          "ret": -1.235
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 1,
-          "ret": -6.5077
+          "ret": -6.3325
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 1,
-          "ret": -2.1161
+          "ret": -2.2913
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 1.9087
+          "ret": 2.0839
         },
         "qwen-3-8-max": {
           "n": 3,
@@ -1922,7 +1955,7 @@
         "sonar-pro": {
           "n": 5,
           "hits": 2,
-          "ret": 2.7104
+          "ret": 2.8856
         }
       },
       "2026-12-01": {
@@ -1934,22 +1967,22 @@
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -2.2746
+          "ret": -2.0982
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 1,
-          "ret": -2.5636
+          "ret": -2.3872
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 4,
-          "ret": 3.0225
+          "ret": 2.8461
         },
         "grok-4-3": {
           "n": 3,
           "hits": 2,
-          "ret": 0.1843
+          "ret": 0.0079
         },
         "hermes-4-405b": {
           "n": 1,
@@ -1959,101 +1992,101 @@
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -0.2858
+          "ret": -0.1094
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 1,
-          "ret": -0.1843
+          "ret": -0.0079
         },
         "sonar-pro": {
           "n": 5,
           "hits": 2,
-          "ret": -0.3213
+          "ret": -0.4977
         }
       },
       "2026-12-02": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 1,
-          "ret": -1.1063
+          "ret": -0.9325
         },
         "deepseek-v4-pro": {
           "n": 5,
           "hits": 3,
-          "ret": -0.5227
+          "ret": -0.3489
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -0.5768
+          "ret": -0.403
         },
         "gpt-5-6-terra": {
           "n": 4,
           "hits": 2,
-          "ret": -0.1216
+          "ret": 0.0522
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": -0.5768
+          "ret": -0.403
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 1,
-          "ret": -1.6358
+          "ret": -1.462
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -1.6358
+          "ret": -1.462
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 1,
-          "ret": -1.6358
+          "ret": -1.462
         },
         "sonar-pro": {
           "n": 5,
           "hits": 1,
-          "ret": -2.4482
+          "ret": -2.2744
         }
       },
       "2026-12-03": {
         "claude-sonnet-5-5": {
           "n": 2,
           "hits": 2,
-          "ret": 1.0385
+          "ret": 0.8629
         },
         "deepseek-v4-pro": {
           "n": 3,
           "hits": 0,
-          "ret": -2.5144
+          "ret": -2.3388
         },
         "gemini-3-8-flash": {
           "n": 3,
           "hits": 0,
-          "ret": -2.5144
+          "ret": -2.3388
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 0,
-          "ret": -1.5223
+          "ret": -1.3467
         },
         "grok-4-3": {
           "n": 3,
           "hits": 1,
-          "ret": -0.7282
+          "ret": -0.9038
         },
         "hermes-4-405b": {
           "n": 3,
           "hits": 0,
-          "ret": -2.5144
+          "ret": -2.3388
         },
         "kimi-k3-1-pro": {
           "n": 3,
           "hits": 1,
-          "ret": 0.2639
+          "ret": 0.0883
         },
         "qwen-3-8-max": {
           "n": 2,
@@ -2063,130 +2096,130 @@
         "sonar-pro": {
           "n": 4,
           "hits": 0,
-          "ret": -2.6661
+          "ret": -2.4905
         }
       },
       "2026-12-04": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 1,
-          "ret": -0.9876
+          "ret": -1.161
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": 0.2015
+          "ret": 0.3749
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0848
+          "ret": 0.0886
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 2,
-          "ret": -0.1692
+          "ret": 0.0042
         },
         "grok-4-3": {
           "n": 3,
           "hits": 1,
-          "ret": -0.6314
+          "ret": -0.458
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0848
+          "ret": 0.0886
         },
         "kimi-k3-1-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -0.0848
+          "ret": 0.0886
         },
         "qwen-3-8-max": {
           "n": 3,
           "hits": 2,
-          "ret": 0.1463
+          "ret": 0.3197
         },
         "sonar-pro": {
           "n": 3,
           "hits": 2,
-          "ret": 1.0032
+          "ret": 1.1766
         }
       },
       "2026-12-07": {
         "claude-sonnet-5-5": {
           "n": 3,
           "hits": 2,
-          "ret": 0.0718
+          "ret": 0.2451
         },
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -2.1871
+          "ret": -2.0138
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -2.1871
+          "ret": -2.0138
         },
         "gpt-5-6-terra": {
           "n": 3,
           "hits": 1,
-          "ret": -0.1765
+          "ret": -0.3498
         },
         "grok-4-3": {
           "n": 4,
           "hits": 2,
-          "ret": -2.1871
+          "ret": -2.0138
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 2,
-          "ret": -2.1871
+          "ret": -2.0138
         },
         "kimi-k3-1-pro": {
           "n": 3,
           "hits": 1,
-          "ret": -2.9675
+          "ret": -2.7942
         },
         "qwen-3-8-max": {
           "n": 4,
           "hits": 2,
-          "ret": -2.2918
+          "ret": -2.1185
         },
         "sonar-pro": {
           "n": 4,
           "hits": 2,
-          "ret": -2.1871
+          "ret": -2.0138
         }
       },
       "2026-12-08": {
         "claude-sonnet-5-5": {
           "n": 2,
           "hits": 1,
-          "ret": 0.095
+          "ret": -0.0793
         },
         "gemini-3-8-flash": {
           "n": 4,
           "hits": 2,
-          "ret": -1.472
+          "ret": -1.2977
         },
         "grok-4-3": {
           "n": 4,
           "hits": 1,
-          "ret": -2.962
+          "ret": -3.1363
         },
         "hermes-4-405b": {
           "n": 4,
           "hits": 1,
-          "ret": -2.962
+          "ret": -3.1363
         }
       },
       "2026-12-09": {
         "deepseek-v4-pro": {
           "n": 4,
           "hits": 1,
-          "ret": -0.757
+          "ret": -0.9313
         }
       }
     }
