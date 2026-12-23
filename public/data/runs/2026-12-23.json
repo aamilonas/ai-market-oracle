@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-23",
+  "prompted_at_et": "Wednesday 2026-12-23 09:00 AM",
+  "models": {
+    "claude-sonnet-5-5": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 1580. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "deepseek-v4-pro": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 4052. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "gemini-3-8-flash": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 4214. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "gpt-5-6-terra": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 1317. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "grok-4-3": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 6322. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "hermes-4-405b": {
+      "ok": false,
+      "error": "Error code: 404 - nousresearch/hermes-4-405b is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    "kimi-k3-1-pro": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 1580. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "qwen-3-8-max": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 12000 tokens, but can only afford 2634. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    },
+    "sonar-pro": {
+      "ok": false,
+      "error": "Error code: 402 - This request requires more credits, or fewer max_tokens. You requested up to 8000 tokens, but can only afford 1053. To increase, visit https://openrouter.ai/settings/credits and add more credits"
+    }
+  },
+  "market_snapshot": {
+    "fetched_at": "2026-12-23T09:00:04.548967-05:00",
+    "session": "pre",
+    "trading_day": "2026-12-23",
+    "quotes": {
+      "SPY": {
+        "last": 731.48,
+        "prev_close": 727.39,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 0.56,
+        "pct_5d": 5.22
+      },
+      "QQQ": {
+        "last": 677.99,
+        "prev_close": 676.72,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 0.19,
+        "pct_5d": 7.5
+      },
+      "DIA": {
+        "last": 497.38,
+        "prev_close": 495.34,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 0.41,
+        "pct_5d": 2.73
+      },
+      "IWM": {
+        "last": 267.59,
+        "prev_close": 266.81,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 0.29,
+        "pct_5d": 2.97
+      },
+      "AAPL": {
+        "last": 342.01,
+        "prev_close": 337.76,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 1.26,
+        "pct_5d": 2.81
+      },
+      "MSFT": {
+        "last": 458.76,
+        "prev_close": 452.15,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 1.46,
+        "pct_5d": 7.14
+      },
+      "NVDA": {
+        "last": 141.44,
+        "prev_close": 141.22,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 0.16,
+        "pct_5d": 14.42
+      },
+      "TSLA": {
+        "last": 391.54,
+        "prev_close": 393.33,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": -0.46,
+        "pct_5d": 7.99
+      },
+      "AMZN": {
+        "last": 269.62,
+        "prev_close": 264.38,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 1.98,
+        "pct_5d": 6.45
+      },
+      "GOOGL": {
+        "last": 290.16,
+        "prev_close": 282.49,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 2.72,
+        "pct_5d": 8.84
+      },
+      "META": {
+        "last": 722.49,
+        "prev_close": 712.46,
+        "is_intraday": false,
+        "as_of_date": "2026-12-21",
+        "pct_today": 1.41,
+        "pct_5d": 9.61
+      },
+      "^VIX": {
+        "last": 17.31,
+        "prev_close": 17.0,
+        "is_intraday": true,
+        "as_of_date": "2026-12-23",
+        "pct_today": 1.82,
+        "open": 17.26,
+        "high": 17.38,
+        "low": 16.99,
+        "pct_5d": -31.85
+      },
+      "^TNX": {
+        "last": 5.02,
+        "prev_close": 5.01,
+        "is_intraday": true,
+        "as_of_date": "2026-12-23",
+        "pct_today": 0.2,
+        "open": 5.02,
+        "high": 5.03,
+        "low": 5.02,
+        "pct_5d": 3.74
+      },
+      "BTC-USD": {
+        "last": 46834.34,
+        "prev_close": 47983.52,
+        "is_intraday": true,
+        "as_of_date": "2026-12-23",
+        "pct_today": -2.39,
+        "open": 47973.51,
+        "high": 47973.51,
+        "low": 46731.74,
+        "pct_5d": 2.48
+      },
+      "ETH-USD": {
+        "last": 1507.03,
+        "prev_close": 1545.01,
+        "is_intraday": true,
+        "as_of_date": "2026-12-23",
+        "pct_today": -2.46,
+        "open": 1544.79,
+        "high": 1544.79,
+        "low": 1504.2,
+        "pct_5d": -0.51
+      }
+    }
+  },
+  "market_context": "=== MARKET DATA (Yahoo Finance, 09:00 ET — PRE-MARKET, regular session not yet open) ===\n\nPrices are the most recent regular-session closes. Today's session has not started.\n\nINDICES / ETFs:\n  SPY: $731.48  |  prior close $727.39 (+0.56%)  |  5-day +5.2%\n  QQQ: $677.99  |  prior close $676.72 (+0.19%)  |  5-day +7.5%\n  DIA: $497.38  |  prior close $495.34 (+0.41%)  |  5-day +2.7%\n  IWM: $267.59  |  prior close $266.81 (+0.29%)  |  5-day +3.0%\n\nKEY STOCKS:\n  AAPL: $342.01  |  prior close $337.76 (+1.26%)  |  5-day +2.8%\n  MSFT: $458.76  |  prior close $452.15 (+1.46%)  |  5-day +7.1%\n  NVDA: $141.44  |  prior close $141.22 (+0.16%)  |  5-day +14.4%\n  TSLA: $391.54  |  prior close $393.33 (-0.46%)  |  5-day +8.0%\n  AMZN: $269.62  |  prior close $264.38 (+1.98%)  |  5-day +6.5%\n  GOOGL: $290.16  |  prior close $282.49 (+2.72%)  |  5-day +8.8%\n  META: $722.49  |  prior close $712.46 (+1.41%)  |  5-day +9.6%\n\nCRYPTO (24h market):\n  BTC-USD: $46,834.34  |  prev close $47,983.52  |  -2.39% today  |  day range $46,731.74-$47,973.51  |  5-day +2.5%\n  ETH-USD: $1,507.03  |  prev close $1,545.01  |  -2.46% today  |  day range $1,504.20-$1,544.79  |  5-day -0.5%\n\nMARKET INDICATORS:\n  VIX: 17.31  (+1.82% today)\n  10Y Treasury Yield: 5.02%\n\nUse these as your reference prices; do not invent prices.\n==="
+}

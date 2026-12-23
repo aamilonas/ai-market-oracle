@@ -2,7 +2,7 @@
   "start_date": "2026-11-23",
   "starting_balance": 25000,
   "target_trades": 25,
-  "updated_at": "2026-12-22T22:30:06.288098+00:00",
+  "updated_at": "2026-12-23T22:30:05.532027+00:00",
   "arms": {
     "premarket": {
       "balance": 23465.93,
@@ -353,6 +353,10 @@
         {
           "date": "2026-12-22",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-23",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
@@ -662,11 +666,15 @@
         {
           "date": "2026-12-22",
           "reason": "No pick recorded: the run failed or never ran"
+        },
+        {
+          "date": "2026-12-23",
+          "reason": "No pick recorded: the run failed or never ran"
         }
       ]
     },
     "spy": {
-      "balance": 25612.73,
+      "balance": 25820.28,
       "trades": [
         {
           "date": "2026-11-23",
@@ -919,12 +927,24 @@
           "pnl": -7.0,
           "pnl_pct": -0.03,
           "balance_after": 25612.73
+        },
+        {
+          "date": "2026-12-23",
+          "ticker": "SPY",
+          "direction": "up",
+          "entry_price": 728.51,
+          "exit_price": 734.44,
+          "status": "CLOSED",
+          "shares": 35,
+          "pnl": 207.55,
+          "pnl_pct": 0.81,
+          "balance_after": 25820.28
         }
       ],
       "skipped": []
     },
     "trend": {
-      "balance": 23035.45,
+      "balance": 23011.75,
       "trades": [
         {
           "date": "2026-11-23",
@@ -1198,6 +1218,19 @@
           "pnl": 180.12,
           "pnl_pct": 0.79,
           "balance_after": 23035.45
+        },
+        {
+          "date": "2026-12-23",
+          "ticker": "GOOGL",
+          "direction": "up",
+          "signal": "GOOGL +2.72% the day before",
+          "entry_price": 289.72,
+          "exit_price": 289.42,
+          "status": "CLOSED",
+          "shares": 79,
+          "pnl": -23.7,
+          "pnl_pct": -0.1,
+          "balance_after": 23011.75
         }
       ],
       "skipped": []
